@@ -1,0 +1,2 @@
+# Conexiones v2
+Reference: https://geoconnections.net/about and https://geoconnections.net/faq. 16 tiles, four groups, four mistakes, daily and practice. 56 engine checks executed before commit. Seven editorial boards; semantic ambiguity and browser/mobile tests still pending. No independent agents available.
