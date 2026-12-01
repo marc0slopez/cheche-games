@@ -1,1 +1,144 @@
-import {boards,fresh,evaluate,finished} from './engine.mjs?v=3';const $=s=>document.querySelector(s),day=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Argentina/Buenos_Aires'}).format(new Date()),index=Math.floor(Date.parse(day)/86400000)%boards.length,key='conexiones:v3:'+day;let mode,board,state,selected=new Set(),practiceIndex=index;function read(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}function write(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}function mix(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}function save(){if(mode==='daily'){write(key,state);if(finished(state)){let scores=read('conexiones:v3:scores',{});scores[day]=state.solved.length===4;write('conexiones:v2:scores',scores)}}}function render(){let end=finished(state),root=$('#solved');root.replaceChildren();for(let i of (end?Array.from(new Set([...state.solved,0,1,2,3])):state.solved)){let box=document.createElement('div');box.className='group g'+i;let title=document.createElement('strong');title.textContent=board[i][0]+(end&&!state.solved.includes(i)?' · solución':'');box.append(title,board[i].slice(1).join(' · '));root.append(box)}$('#board').replaceChildren();if(!end)for(let w of state.order.filter(w=>!state.solved.some(i=>board[i].slice(1).includes(w)))){let b=document.createElement('button');b.className='tile';b.textContent=w;b.setAttribute('aria-pressed',selected.has(w));b.onclick=()=>{if(selected.has(w))selected.delete(w);else if(selected.size<4)selected.add(w);render();[...$('#board').children].find(x=>x.textContent===w)?.focus()};$('#board').append(b)}$('#lives').textContent='Errores restantes: '+ '●'.repeat(4-state.errors)+'○'.repeat(state.errors);$('#submit').disabled=end||selected.size!==4;$('#clear').disabled=end||!selected.size;$('#shuffle').disabled=end;$('#end').hidden=!end;if(end)$('#status').textContent=state.solved.length===4?'¡Encontraste todos los grupos!':'Fin del desafío. Estas eran las conexiones.';let scores=Object.values(read('conexiones:v2:scores',{}));$('#stats').textContent='Desafíos diarios: '+scores.length+' · Victorias: '+scores.filter(Boolean).length}function start(m){mode=m;board=boards[m==='daily'?index:practiceIndex=(practiceIndex+1)%boards.length];state=m==='daily'?read(key,fresh()):fresh();if(!state.order.length)state.order=mix(board.flatMap(g=>g.slice(1)));selected.clear();$('#status').textContent='';$('#date').textContent=m==='daily'?day:'Práctica libre';$('#daily').classList.toggle('active',m==='daily');$('#practice').classList.toggle('active',m==='practice');save();render()}$('#daily').onclick=()=>start('daily');$('#practice').onclick=$('#again').onclick=()=>start('practice');$('#shuffle').onclick=()=>{state.order=mix(state.order);save();render()};$('#clear').onclick=()=>{selected.clear();render()};$('#submit').onclick=()=>{let r=evaluate(board,state,[...selected]);state=r.state;$('#status').textContent={correct:'¡Grupo correcto!',near:'¡Te faltó una sola ficha!',wrong:'No forman un grupo.',repeat:'Ya probaste esa combinación.',invalid:'Seleccioná cuatro fichas.'}[r.kind];selected.clear();save();render()};$('#share').onclick=async()=>{let icons=['🟨','🟩','🟦','🟪'],t='Conexiones 🇦🇷 '+(mode==='daily'?day:'Práctica')+' '+state.solved.length+'/4\n'+state.history.map(h=>h.groups.map(i=>icons[i]).join('')).join('\n')+'\n'+location.href;try{if(navigator.share)await navigator.share({text:t});else await navigator.clipboard.writeText(t)}catch{prompt('Copiá tu resultado',t)}};start('daily');
+import {boards, evaluate, finished, fresh, restore} from './engine.mjs';
+import {boardFor, indexFor} from './schedule.mjs';
+import {prefix, mergedScores, recoverScores} from './scores.mjs';
+import {dayKey, onDayChange, read, shareResult, shuffle, write} from '../daily.js';
+
+const $ = selector => document.querySelector(selector);
+
+const icons = ['🟨','🟩','🟦','🟪'];
+const selected = new Set();
+let mode, day = dayKey(), board, state, practiceIndex;
+const dailyIndex = () => indexFor(day);
+
+function scores() {
+  try { return mergedScores(localStorage); }
+  catch { return {}; }
+}
+try { recoverScores(localStorage); }
+catch { /* The daily game remains available if storage is disabled. */ }
+function save() {
+  if (mode !== 'daily') return;
+  write(prefix+day, state);
+  if (finished(state)) write(prefix+'scores',{...scores(),[day]:state.solved.length === 4});
+}
+
+function controls() {
+  const end = finished(state);
+  $('#submit').disabled = end || selected.size !== 4;
+  $('#clear').disabled = end || !selected.size;
+  $('#shuffle').disabled = end;
+  $('#selection').textContent = end ? '' : selected.size+' de 4 seleccionadas';
+  for (const button of $('#board').children) {
+    button.setAttribute('aria-pressed',String(selected.has(button.textContent)));
+  }
+}
+
+function render() {
+  const end = finished(state);
+  const solved = $('#solved');
+  solved.replaceChildren();
+  const show = end ? [...new Set([...state.solved,0,1,2,3])] : state.solved;
+  for (const group of show) {
+    const box = document.createElement('div'), title = document.createElement('strong');
+    box.className = 'group g'+group;
+    title.textContent = board[group][0] + (state.solved.includes(group) ? '' : ' · solución');
+    box.append(title,board[group].slice(1).join(' · '));
+    solved.append(box);
+  }
+
+  const grid = $('#board');
+  grid.replaceChildren();
+  const removed = new Set(state.solved.flatMap(index => board[index].slice(1)));
+  if (!end) for (const word of state.order.filter(word => !removed.has(word))) {
+    const button = document.createElement('button');
+    button.className = 'tile';
+    button.textContent = word;
+    button.onclick = () => {
+      if (selected.has(word)) selected.delete(word);
+      else if (selected.size < 4) selected.add(word);
+      else {
+        $('#status').textContent = 'Ya elegiste cuatro. Deseleccioná una para cambiarla.';
+        return;
+      }
+      controls();
+    };
+    grid.append(button);
+  }
+  $('#lives').textContent = 'Errores restantes: '+(4-state.errors)+' de 4';
+  $('#end').hidden = !end;
+  controls();
+  if (end) $('#status').textContent = state.solved.length === 4
+    ? '¡Encontraste todos los grupos!' : 'Fin del desafío. Estas eran las conexiones.';
+  const history = $('#history');
+  history.replaceChildren();
+  for (const move of state.history) {
+    const entry = document.createElement('li');
+    entry.textContent = move.signature.split('|').join(' · ');
+    const count = Math.max(...[0,1,2,3].map(i=>move.groups.filter(g=>g === i).length));
+    entry.append(' — '+({4:'Grupo correcto',3:'Faltó una ficha'}[count] ?? 'Sin conexión'));
+    history.append(entry);
+  }
+  $('#attempts').hidden = !state.history.length;
+  const results = Object.values(scores());
+  $('#stats').textContent = 'Desafíos diarios: '+results.length+' · Victorias: '+results.filter(Boolean).length;
+}
+
+function start(next) {
+  mode = next;
+  if (mode === 'daily') {
+    day = dayKey();
+    const saved = read(prefix+day,null);
+    board = boardFor(day,saved);
+    state = restore(board,saved);
+  } else {
+    practiceIndex = ((practiceIndex ?? dailyIndex())+1) % boards.length;
+    if (practiceIndex === dailyIndex()) practiceIndex = (practiceIndex+1) % boards.length;
+    board = boards[practiceIndex];
+    state = fresh();
+  }
+  if (!state.order.length) state.order = shuffle(board.flatMap(group => group.slice(1)));
+  selected.clear();
+  $('#status').textContent = '';
+  $('#date').textContent = mode === 'daily' ? day : 'Práctica libre';
+  for (const id of ['daily','practice']) {
+    $('#'+id).classList.toggle('active',id === mode);
+    $('#'+id).setAttribute('aria-pressed',String(id === mode));
+  }
+  save();
+  render();
+}
+
+$('#daily').onclick = () => start('daily');
+$('#practice').onclick = $('#again').onclick = () => start('practice');
+$('#shuffle').onclick = () => {
+  state.order = shuffle(state.order);
+  save();
+  render();
+  $('#status').textContent = 'Fichas mezcladas.';
+};
+$('#clear').onclick = () => {
+  selected.clear();
+  controls();
+  $('#board button')?.focus();
+};
+$('#submit').onclick = () => {
+  const result = evaluate(board,state,[...selected]);
+  state = result.state;
+  const messages = {
+    correct:'¡Grupo correcto! '+(board[state.solved.at(-1)]?.[0] ?? '')+'.',
+    near:'¡Te faltó una sola ficha!', wrong:'No forman un grupo.',
+    repeat:'Ya probaste esa combinación.', invalid:'Seleccioná cuatro fichas.'
+  };
+  $('#status').textContent = messages[result.kind];
+  selected.clear();
+  save();
+  render();
+  (finished(state) ? $('#share') : $('#board button'))?.focus();
+};
+$('#share').onclick = () => {
+  const label = mode === 'daily' ? day : 'Práctica';
+  const grid = state.history.map(move=>move.groups.map(group=>icons[group]).join(''));
+  shareResult(['Conexiones 🇦🇷 '+label+' '+state.solved.length+'/4',...grid,location.href].join('\n'),$('#status'));
+};
+onDayChange(today => { day = today; if (mode === 'daily') start('daily'); });
+start('daily');
