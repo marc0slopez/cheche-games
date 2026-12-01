@@ -1,0 +1,482 @@
+[
+  {
+    "category": "Historia",
+    "prompt": "¿En qué ciudad se izó la bandera de Belgrano el 27 de febrero de 1812?",
+    "answer": "Rosario",
+    "distractors": [
+      "Paraná",
+      "La Plata",
+      "Santa Fe"
+    ],
+    "why": "Belgrano la presentó a orillas del Paraná en el paraje que hoy es Rosario.",
+    "source": "https://www.argentina.gob.ar/pais/simbolos/bandera"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿Quién presidió la Primera Junta de 1810?",
+    "answer": "Cornelio Saavedra",
+    "distractors": [
+      "Mariano Moreno",
+      "Juan José Paso",
+      "Manuel Belgrano"
+    ],
+    "why": "Saavedra ocupó la presidencia. Moreno y Paso fueron los secretarios.",
+    "source": "https://www.argentina.gob.ar/node/431366"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿Qué combate recuerda el Día de la Soberanía Nacional?",
+    "answer": "Vuelta de Obligado",
+    "distractors": [
+      "San Lorenzo",
+      "Caseros",
+      "Tucumán"
+    ],
+    "why": "El 20 de noviembre de 1845 se intentó impedir el avance de la flota anglo-francesa por el Paraná.",
+    "source": "https://www.argentina.gob.ar/normativa/nacional/ley-20770-174390/texto"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿En qué provincia sesionó el Congreso que declaró la Independencia en 1816?",
+    "answer": "Tucumán",
+    "distractors": [
+      "Salta",
+      "Córdoba",
+      "Mendoza"
+    ],
+    "why": "La declaración se firmó el 9 de julio en la casa de Francisca Bazán de Laguna.",
+    "source": "https://www.argentina.gob.ar/node/412295"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿Qué figura se conmemora en Argentina el 17 de junio?",
+    "answer": "Martín Miguel de Güemes",
+    "distractors": [
+      "Manuel Belgrano",
+      "José de San Martín",
+      "Domingo F. Sarmiento"
+    ],
+    "why": "La fecha recuerda la muerte de Güemes, jefe de la defensa del norte durante la guerra de independencia.",
+    "source": "https://www.argentina.gob.ar/normativa/nacional/decreto-1584-2010-174389/actualizacion"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿En qué año se sancionó en Santa Fe la Constitución histórica argentina?",
+    "answer": "1853",
+    "distractors": [
+      "1810",
+      "1816",
+      "1880"
+    ],
+    "why": "La Convención Constituyente aprobó el texto el 1 de mayo de 1853.",
+    "source": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_argentina_de_1853"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿Quién asumió la presidencia argentina el 10 de diciembre de 1983?",
+    "answer": "Raúl Alfonsín",
+    "distractors": [
+      "Arturo Illia",
+      "Arturo Frondizi",
+      "Carlos Menem"
+    ],
+    "why": "La asunción de Alfonsín marcó la recuperación del gobierno constitucional tras la dictadura.",
+    "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿Qué ley reconoció en 1947 los derechos políticos de las mujeres en Argentina?",
+    "answer": "Ley 13.010",
+    "distractors": [
+      "Ley 1.420",
+      "Ley 8.871",
+      "Ley 24.156"
+    ],
+    "why": "La Ley 13.010 estableció para las mujeres los mismos derechos y obligaciones políticos que para los varones.",
+    "source": "https://www.argentina.gob.ar/normativa/nacional/ley-13010-47353/texto"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿Qué medio utilizó el Ejército de los Andes para llegar a Chile en 1817?",
+    "answer": "El cruce de la cordillera",
+    "distractors": [
+      "Una flota por el Beagle",
+      "El tren trasandino",
+      "Un puente sobre el Paraná"
+    ],
+    "why": "La campaña de San Martín organizó el paso de diversas columnas por la cordillera de los Andes.",
+    "source": "https://es.wikipedia.org/wiki/Cruce_de_los_Andes"
+  },
+  {
+    "category": "Historia",
+    "prompt": "¿Qué edificio de Buenos Aires fue escenario del cabildo abierto del 22 de mayo de 1810?",
+    "answer": "El Cabildo",
+    "distractors": [
+      "El Teatro Colón",
+      "El Congreso Nacional",
+      "El Palacio de Aguas Corrientes"
+    ],
+    "why": "La reunión discutió la continuidad del virrey Cisneros, en los días previos a la Primera Junta.",
+    "source": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_Mayo"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Quién escribió El gaucho Martín Fierro?",
+    "answer": "José Hernández",
+    "distractors": [
+      "Estanislao del Campo",
+      "Hilario Ascasubi",
+      "Ricardo Güiraldes"
+    ],
+    "why": "Hernández publicó la primera parte de su poema gauchesco en 1872.",
+    "source": "https://www.argentina.gob.ar/noticias/150-anos-de-la-publicacion-de-el-gaucho-martin-fierro"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Qué novela de Julio Cortázar ofrece un «tablero de dirección» para leer sus capítulos?",
+    "answer": "Rayuela",
+    "distractors": [
+      "Los siete locos",
+      "Sobre héroes y tumbas",
+      "Don Segundo Sombra"
+    ],
+    "why": "La novela publicada en 1963 propone distintos recorridos de lectura.",
+    "source": "https://es.wikipedia.org/wiki/Rayuela_(novela)"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Quién creó la historieta Mafalda?",
+    "answer": "Quino",
+    "distractors": [
+      "Caloi",
+      "Fontanarrosa",
+      "Liniers"
+    ],
+    "why": "Quino era el seudónimo del dibujante mendocino Joaquín Salvador Lavado Tejón.",
+    "source": "https://es.wikipedia.org/wiki/Quino"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Qué escritor imaginó el punto que contiene todos los puntos en «El Aleph»?",
+    "answer": "Jorge Luis Borges",
+    "distractors": [
+      "Leopoldo Lugones",
+      "Julio Cortázar",
+      "Adolfo Bioy Casares"
+    ],
+    "why": "En el relato, el narrador descubre el Aleph en un sótano de la calle Garay.",
+    "source": "https://es.wikipedia.org/wiki/El_Aleph_(cuento)"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Qué instrumento identifica a Ástor Piazzolla?",
+    "answer": "Bandoneón",
+    "distractors": [
+      "Charango",
+      "Arpa",
+      "Clarinete"
+    ],
+    "why": "Piazzolla compuso e interpretó en bandoneón piezas como Adiós Nonino.",
+    "source": "https://es.wikipedia.org/wiki/Astor_Piazzolla"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Quién escribió y compuso «Manuelita la tortuga»?",
+    "answer": "María Elena Walsh",
+    "distractors": [
+      "Silvina Ocampo",
+      "Alicia Moreau",
+      "Alfonsina Storni"
+    ],
+    "why": "Walsh hizo viajar a su personaje desde Pehuajó hasta París.",
+    "source": "https://es.wikipedia.org/wiki/Manuelita_(canci%C3%B3n)"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Qué artista pintó las series dedicadas a Juanito Laguna?",
+    "answer": "Antonio Berni",
+    "distractors": [
+      "Xul Solar",
+      "Benito Quinquela Martín",
+      "Emilio Pettoruti"
+    ],
+    "why": "Berni contó la vida de Juanito utilizando, entre otros materiales, objetos de descarte.",
+    "source": "https://es.wikipedia.org/wiki/Antonio_Berni"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Quién escribió la novela La invención de Morel?",
+    "answer": "Adolfo Bioy Casares",
+    "distractors": [
+      "Roberto Arlt",
+      "Manuel Puig",
+      "Ernesto Sabato"
+    ],
+    "why": "El fugitivo de la novela de Bioy Casares descubre una máquina en una isla.",
+    "source": "https://es.wikipedia.org/wiki/La_invenci%C3%B3n_de_Morel"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Quién dibujó la primera versión de El Eternauta, escrita por Héctor Oesterheld?",
+    "answer": "Francisco Solano López",
+    "distractors": [
+      "Alberto Breccia",
+      "Quino",
+      "Hugo Pratt"
+    ],
+    "why": "Solano López ilustró la serie original publicada desde 1957 en Hora Cero Semanal.",
+    "source": "https://es.wikipedia.org/wiki/El_Eternauta"
+  },
+  {
+    "category": "Letras y artes",
+    "prompt": "¿Qué novela de Ricardo Güiraldes lleva por título el nombre de un gaucho?",
+    "answer": "Don Segundo Sombra",
+    "distractors": [
+      "El juguete rabioso",
+      "Zama",
+      "Amalia"
+    ],
+    "why": "El joven narrador aprende de don Segundo en la pampa bonaerense.",
+    "source": "https://es.wikipedia.org/wiki/Don_Segundo_Sombra"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué argentino ganó el Nobel de Química de 1970 por investigar azúcares?",
+    "answer": "Luis Federico Leloir",
+    "distractors": [
+      "Bernardo Houssay",
+      "César Milstein",
+      "René Favaloro"
+    ],
+    "why": "Leloir investigó los nucleótidos de azúcar y su papel en la formación de carbohidratos.",
+    "source": "https://www.nobelprize.org/prizes/chemistry/1970/leloir/facts/"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué científico nacido en Bahía Blanca compartió el Nobel de Medicina de 1984?",
+    "answer": "César Milstein",
+    "distractors": [
+      "Luis Federico Leloir",
+      "Bernardo Houssay",
+      "Florentino Ameghino"
+    ],
+    "why": "Milstein y Georges Köhler desarrollaron un método para producir anticuerpos monoclonales.",
+    "source": "https://www.nobelprize.org/prizes/medicine/1984/milstein/facts/"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué glándula estudió Bernardo Houssay en el trabajo reconocido con el Nobel?",
+    "answer": "La hipófisis",
+    "distractors": [
+      "La tiroides",
+      "La parótida",
+      "La pineal"
+    ],
+    "why": "Investigó cómo las hormonas de la hipófisis intervienen en el metabolismo del azúcar.",
+    "source": "https://www.nobelprize.org/prizes/medicine/1947/houssay/facts/"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué gran felino nativo tiene el nombre científico Panthera onca?",
+    "answer": "Yaguareté",
+    "distractors": [
+      "Puma",
+      "Ocelote",
+      "Gato andino"
+    ],
+    "why": "El yaguareté es el mayor felino americano y habita, entre otras regiones, la selva misionera.",
+    "source": "https://es.wikipedia.org/wiki/Panthera_onca"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué es un pehuén?",
+    "answer": "Una conífera",
+    "distractors": [
+      "Un camélido",
+      "Un volcán",
+      "Una laguna"
+    ],
+    "why": "La araucaria araucana, o pehuén, produce piñones y crece en los Andes patagónicos.",
+    "source": "https://es.wikipedia.org/wiki/Araucaria_araucana"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué animal nativo es un roedor semiacuático de gran tamaño?",
+    "answer": "Carpincho",
+    "distractors": [
+      "Guanaco",
+      "Aguará guazú",
+      "Tapir"
+    ],
+    "why": "El carpincho vive asociado a humedales y es el roedor de mayor tamaño del mundo.",
+    "source": "https://es.wikipedia.org/wiki/Hydrochoerus_hydrochaeris"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué tipo de radiación estudia el Observatorio Pierre Auger en Mendoza?",
+    "answer": "Rayos cósmicos",
+    "distractors": [
+      "Microondas de hornos",
+      "Ondas sonoras",
+      "Infrarrojo de estufas"
+    ],
+    "why": "El observatorio cerca de Malargüe estudia las cascadas producidas por partículas cósmicas de muy alta energía.",
+    "source": "https://www.auger.org/"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué ave marina forma una gran colonia en Punta Tombo?",
+    "answer": "Pingüino de Magallanes",
+    "distractors": [
+      "Pingüino emperador",
+      "Albatros real",
+      "Flamenco andino"
+    ],
+    "why": "La reserva costera chubutense protege una zona de cría del pingüino de Magallanes.",
+    "source": "https://es.wikipedia.org/wiki/Punta_Tombo"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Qué ballena se observa en la zona de Península Valdés durante su temporada de cría?",
+    "answer": "Franca austral",
+    "distractors": [
+      "Boreal",
+      "Gris del Pacífico",
+      "Franca del Atlántico norte"
+    ],
+    "why": "La franca austral utiliza estas aguas patagónicas para reproducirse y criar a sus ballenatos.",
+    "source": "https://whc.unesco.org/en/list/937/"
+  },
+  {
+    "category": "Ciencia y naturaleza",
+    "prompt": "¿Cuál de estos animales pertenece a la familia de los camélidos?",
+    "answer": "Vicuña",
+    "distractors": [
+      "Huemul",
+      "Corzuela",
+      "Venado de las pampas"
+    ],
+    "why": "La vicuña comparte familia con el guanaco, la llama y la alpaca.",
+    "source": "https://es.wikipedia.org/wiki/Vicugna_vicugna"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿Qué deporte le dio a Paula Pareto el oro olímpico en Río 2016?",
+    "answer": "Judo",
+    "distractors": [
+      "Taekwondo",
+      "Esgrima",
+      "Lucha"
+    ],
+    "why": "La Peque ganó la categoría de hasta 48 kilos y fue la primera argentina campeona olímpica.",
+    "source": "https://es.wikipedia.org/wiki/Paula_Pareto"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿Qué selección venció a Italia en la final olímpica de básquet masculino en Atenas 2004?",
+    "answer": "Argentina",
+    "distractors": [
+      "España",
+      "Estados Unidos",
+      "Serbia y Montenegro"
+    ],
+    "why": "La Generación Dorada obtuvo el primer oro olímpico del básquet argentino.",
+    "source": "https://es.wikipedia.org/wiki/Argentina_en_los_Juegos_Ol%C3%ADmpicos_de_Atenas_2004"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿En qué disciplina lograron el oro Santiago Lange y Cecilia Carranza en Río 2016?",
+    "answer": "Vela",
+    "distractors": [
+      "Remo",
+      "Canotaje",
+      "Natación"
+    ],
+    "why": "La dupla argentina compitió en el catamarán mixto Nacra 17.",
+    "source": "https://es.wikipedia.org/wiki/Cecilia_Carranza"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿Qué argentino obtuvo cinco títulos mundiales de Fórmula 1?",
+    "answer": "Juan Manuel Fangio",
+    "distractors": [
+      "Carlos Reutemann",
+      "José Froilán González",
+      "Oscar Gálvez"
+    ],
+    "why": "Fangio, nacido en Balcarce, fue campeón en 1951 y de 1954 a 1957.",
+    "source": "https://es.wikipedia.org/wiki/Juan_Manuel_Fangio"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿Qué tenista argentina ganó el Abierto de Estados Unidos de singles en 1990?",
+    "answer": "Gabriela Sabatini",
+    "distractors": [
+      "Paola Suárez",
+      "Gisela Dulko",
+      "Inés Gorrochategui"
+    ],
+    "why": "En la final venció a Steffi Graf y consiguió su único Grand Slam individual.",
+    "source": "https://es.wikipedia.org/wiki/Gabriela_Sabatini"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿Con qué apodo se conoce a la selección femenina argentina de hockey sobre césped?",
+    "answer": "Las Leonas",
+    "distractors": [
+      "Las Panteras",
+      "Las Guerreras",
+      "Las Gigantes"
+    ],
+    "why": "El león se convirtió en emblema del seleccionado en los Juegos de Sídney 2000.",
+    "source": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_femenina_de_hockey_sobre_c%C3%A9sped_de_Argentina"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿En qué deporte compiten internacionalmente Los Pumas?",
+    "answer": "Rugby",
+    "distractors": [
+      "Vóleibol",
+      "Hándbol",
+      "Waterpolo"
+    ],
+    "why": "Los Pumas es el nombre con que se conoce a la selección argentina masculina de rugby union.",
+    "source": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Argentina"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿Qué país venció Argentina en la final del Mundial masculino de fútbol de 1978?",
+    "answer": "Países Bajos",
+    "distractors": [
+      "Alemania Federal",
+      "Francia",
+      "Brasil"
+    ],
+    "why": "La final del Monumental terminó 3 a 1 para Argentina después del alargue.",
+    "source": "https://es.wikipedia.org/wiki/Final_de_la_Copa_Mundial_de_F%C3%BAtbol_de_1978"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿En qué deporte obtuvieron el oro olímpico de Pekín 2008 Juan Curuchet y Walter Pérez?",
+    "answer": "Ciclismo en pista",
+    "distractors": [
+      "Remo doble",
+      "Canotaje",
+      "Vela"
+    ],
+    "why": "Ganaron juntos la prueba americana, también llamada madison.",
+    "source": "https://es.wikipedia.org/wiki/Juan_Curuchet"
+  },
+  {
+    "category": "Deportes",
+    "prompt": "¿Qué disciplina practica quien disputa la Copa Davis?",
+    "answer": "Tenis",
+    "distractors": [
+      "Golf",
+      "Polo",
+      "Squash"
+    ],
+    "why": "En 2016 el equipo argentino ganó por primera vez el torneo al vencer a Croacia en Zagreb.",
+    "source": "https://es.wikipedia.org/wiki/Copa_Davis_2016"
+  }
+]

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Angulito · Cheche Games</title>
+    <link rel="stylesheet" href="../visual.css" />
+  </head>
+  <body>
+    <header><a href="../../">cheche games</a><a href="../../">Todos los juegos</a></header>
+    <main>
+      <h1>Angulito</h1>
+      <p class="intro">Estimá en grados el ángulo marcado. Tenés cuatro intentos.</p>
+      <div class="tabs">
+        <button id="daily">Diario</button><button id="practice">Práctica</button>
+      </div>
+      <section class="panel">
+        <p id="edition"></p>
+        <details>
+          <summary>Cómo jugar</summary>
+          <p>
+            Leé el sector sombreado desde el rayo con un punto hasta el rayo con dos puntos, en
+            sentido antihorario. El desafío puede medir entre 1° y 359°. Ingresá un entero de 0 a
+            359. Ganás si acertás el grado exacto. El primer intento vale cuatro puntos y cada
+            intento posterior vale un punto menos. Un intento repetido o inválido conserva tus
+            turnos.
+          </p>
+        </details>
+        <svg
+          class="stage"
+          id="diagram"
+          viewBox="0 0 300 300"
+          role="img"
+          aria-label="Ángulo que hay que estimar"
+          aria-describedby="description"
+        >
+          <defs>
+            <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+              <path d="M25 0H0V25" fill="none" stroke="#d8ddd0" stroke-width="1" />
+            </pattern>
+          </defs>
+          <rect width="300" height="300" fill="url(#grid)" />
+          <path id="sector" fill="#edb35d" stroke="#8f550f" stroke-width="2" />
+          <path id="rays" fill="none" stroke="#184a45" stroke-width="4" stroke-linecap="round" />
+          <g id="dots" fill="#184a45"></g>
+          <circle cx="150" cy="150" r="5" fill="#184a45" />
+        </svg>
+        <details>
+          <summary>Descripción de la figura</summary>
+          <p id="description"></p>
+        </details>
+        <form id="form" novalidate>
+          <label for="guess">Tu estimación (°)</label
+          ><input
+            id="guess"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            max="359"
+            step="1"
+            autocomplete="off"
+            required
+          /><button type="button" id="minus" aria-label="Restar un grado">−</button
+          ><button type="button" id="plus" aria-label="Sumar un grado">+</button
+          ><button class="primary">Probar</button>
+        </form>
+        <p id="status" role="status"></p>
+        <p id="remaining"></p>
+        <ol id="history" aria-label="Intentos"></ol>
+        <section id="result" hidden>
+          <h2 id="answer"></h2>
+          <p id="score"></p>
+          <div class="actions">
+            <button id="share">Compartir resultado</button><button id="again">Otra práctica</button>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

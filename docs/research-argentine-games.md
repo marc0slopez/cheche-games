@@ -1,4 +1,7 @@
 # Investigación — juegos argentinos, 1 diciembre 2026
+
+> Registro de una iteración anterior. Los [criterios de producto revisados](especificaciones-catalogo.md) y los [resultados de la auditoría en navegador](qa/catalogo.md) documentan la versión propuesta en las pull requests.
+
 ## Evidencia
 - https://boludle.sotlucas.dev/ entrega únicamente aviso de JavaScript a la lectura web; no se pudo observar UI ni reglas.
 - https://www.boludle.com/ presenta la misma limitación.
