@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #152f3c;
+  background: #f4f6f2;
+  font:
+    1rem/1.44 system-ui,
+    sans-serif;
+}
+header,
+main,
+footer {
+  width: min(calc(100% - 28px), 600px);
+  margin: auto;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #b7c5bb;
+}
+a {
+  color: #125c5e;
+}
+header a {
+  font-weight: 750;
+  text-decoration: none;
+}
+main {
+  padding: 20px 0;
+}
+h1 {
+  font-size: clamp(2rem, 7vw, 3.2rem);
+  line-height: 1.1;
+  margin: 0.26em 0;
+}
+h2 {
+  font-size: 1.2rem;
+}
+p {
+  margin: 0.5em 0;
+}
+.intro {
+  margin-bottom: 14px;
+}
+.tabs,
+.actions,
+form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.tabs {
+  margin: 12px 0;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #9bb1a5;
+  border-radius: 9px;
+  padding: 9px 12px;
+  min-height: 44px;
+  background: white;
+}
+button {
+  font-weight: 650;
+  cursor: pointer;
+}
+button[aria-pressed='true'],
+.primary {
+  background: #124f49;
+  color: white;
+  border-color: #124f49;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #bd4b13;
+  outline-offset: 2px;
+}
+.panel {
+  background: white;
+  border: 1px solid #c6d1c8;
+  border-radius: 15px;
+  padding: clamp(12px, 3vw, 22px);
+}
+.stage {
+  display: block;
+  width: min(100%, 350px);
+  margin: 10px auto;
+  background: #f7f7ed;
+  border: 1px solid #c5cfbf;
+  border-radius: 10px;
+}
+details {
+  margin: 12px 0;
+}
+summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+#edition {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #426359;
+}
+#status {
+  min-height: 1.5em;
+  color: #274e52;
+  font-weight: 650;
+}
+ol {
+  padding-left: 26px;
+}
+ol li {
+  padding: 5px 0;
+}
+#result {
+  margin: 14px 0 0;
+  padding: 14px;
+  border-left: 4px solid #ba713b;
+  background: #fff5df;
+}
+#result h2 {
+  margin: 0 0 6px;
+}
+footer {
+  font-size: 0.84rem;
+  padding: 12px 0 24px;
+  color: #4c655f;
+}
+.hidden,
+[hidden] {
+  display: none !important;
+}
+label {
+  font-weight: 650;
+}
+input[type='number'] {
+  width: 6em;
+}

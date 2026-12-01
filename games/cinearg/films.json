@@ -1,0 +1,230 @@
+[
+  {
+    "name": "Nueve reinas",
+    "year": 2000,
+    "director": "Fabián Bielinsky",
+    "symbols": "🃏 🤝 ✉️ 👑",
+    "alt": "Cartas, apretón de manos, sobre y corona",
+    "clue": "Dos estafadores intentan vender unas estampillas en una sola jornada.",
+    "why": "Una serie de sellos llamada las Nueve Reinas pone en marcha el engaño.",
+    "aliases": [
+      "9 reinas"
+    ],
+    "source": "https://cinenacional.com/pelicula/nueve-reinas"
+  },
+  {
+    "name": "Esperando la carroza",
+    "year": 1985,
+    "director": "Alejandro Doria",
+    "symbols": "👵 🔎 🚗 🥟",
+    "alt": "Abuela, lupa, auto y empanada",
+    "clue": "Una familia busca a Mamá Cora por el barrio.",
+    "why": "La desaparición desata el enredo familiar que todos recuerdan por las tres empanadas.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/esperando-la-carroza"
+  },
+  {
+    "name": "El secreto de sus ojos",
+    "year": 2009,
+    "director": "Juan José Campanella",
+    "symbols": "📖 🔍 ⚽ 🚉",
+    "alt": "Libro, lupa, pelota y estación",
+    "clue": "Un empleado judicial jubilado escribe sobre un caso sin cerrar.",
+    "why": "La novela, la persecución en la cancha y la estación acompañan la investigación.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/el-secreto-de-sus-ojos"
+  },
+  {
+    "name": "El hijo de la novia",
+    "year": 2001,
+    "director": "Juan José Campanella",
+    "symbols": "🍽️ 👵 💍 ⛪",
+    "alt": "Restaurante, madre, anillo e iglesia",
+    "clue": "El padre de un restaurador quiere cumplir el sueño de su esposa.",
+    "why": "El hijo reparte su tiempo entre su restaurante y el casamiento de sus padres.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/el-hijo-de-la-novia"
+  },
+  {
+    "name": "Relatos salvajes",
+    "year": 2014,
+    "director": "Damián Szifron",
+    "symbols": "✈️ 🚗 💣 💒",
+    "alt": "Avión, auto, bomba y boda",
+    "clue": "Seis historias independientes llevan a sus personajes hasta el límite.",
+    "why": "El avión, la pelea en la ruta, Bombita y el casamiento identifican cuatro episodios.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/relatos-salvajes"
+  },
+  {
+    "name": "La historia oficial",
+    "year": 1985,
+    "director": "Luis Puenzo",
+    "symbols": "🏫 📚 👧 🔎",
+    "alt": "Escuela, libros, niña y lupa",
+    "clue": "Una profesora se pregunta por el origen de su hija adoptiva.",
+    "why": "La investigación personal de la docente cuestiona lo que enseña y lo que su familia le contó.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/la-historia-oficial"
+  },
+  {
+    "name": "Argentina, 1985",
+    "year": 2022,
+    "director": "Santiago Mitre",
+    "symbols": "⚖️ 📂 🎙️ 🏛️",
+    "alt": "Balanza, expediente, micrófono y tribunal",
+    "clue": "Un equipo de fiscales prepara el Juicio a las Juntas.",
+    "why": "Los expedientes y testimonios sostienen la acusación que encabeza Julio Strassera.",
+    "aliases": [
+      "Argentina 1985"
+    ],
+    "source": "https://cinenacional.com/pelicula/argentina-1985"
+  },
+  {
+    "name": "Metegol",
+    "year": 2013,
+    "director": "Juan José Campanella",
+    "symbols": "⚽ 🪵 ✨ 🏟️",
+    "alt": "Fútbol, madera, magia y estadio",
+    "clue": "Los jugadores diminutos de una mesa cobran vida.",
+    "why": "Amadeo encuentra aliados en las figuras de su metegol para defender el pueblo.",
+    "aliases": [
+      "Futbolín"
+    ],
+    "source": "https://cinenacional.com/pelicula/metegol"
+  },
+  {
+    "name": "El aura",
+    "year": 2005,
+    "director": "Fabián Bielinsky",
+    "symbols": "🦌 🌲 🧠 💼",
+    "alt": "Ciervo, bosque, cerebro y maletín",
+    "clue": "Un taxidermista imagina el delito perfecto durante una salida de caza.",
+    "why": "Su memoria y los hechos en el bosque lo acercan a un robo verdadero.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/el-aura"
+  },
+  {
+    "name": "Un cuento chino",
+    "year": 2011,
+    "director": "Sebastián Borensztein",
+    "symbols": "🐄 ✈️ 🔧 🏠",
+    "alt": "Vaca, avión, herramienta y casa",
+    "clue": "Un ferretero porteño aloja a un extranjero con quien apenas puede comunicarse.",
+    "why": "Una vaca caída del cielo enlaza a Jun con la historia del ferretero.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/un-cuento-chino"
+  },
+  {
+    "name": "Luna de Avellaneda",
+    "year": 2004,
+    "director": "Juan José Campanella",
+    "symbols": "🌙 🏀 🎉 🏚️",
+    "alt": "Luna, básquet, fiesta y edificio",
+    "clue": "Los socios discuten cómo salvar un club de barrio endeudado.",
+    "why": "El club social y deportivo que lleva ese nombre atraviesa una crisis.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/luna-de-avellaneda"
+  },
+  {
+    "name": "Tiempo de revancha",
+    "year": 1981,
+    "director": "Adolfo Aristarain",
+    "symbols": "⛏️ 💥 🤐 ⚖️",
+    "alt": "Pico, explosión, silencio y justicia",
+    "clue": "Un obrero simula perder el habla tras una explosión en una cantera.",
+    "why": "El silencio de Bengoa es el centro de su enfrentamiento con la empresa.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/tiempo-de-revancha"
+  },
+  {
+    "name": "Plata quemada",
+    "year": 2000,
+    "director": "Marcelo Piñeyro",
+    "symbols": "💵 🏃 🇺🇾 🔥",
+    "alt": "Billetes, fuga, Uruguay y fuego",
+    "clue": "Tras un asalto, los protagonistas cruzan el Río de la Plata.",
+    "why": "El dinero, la huida a Uruguay y el desenlace dan sentido al título.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/plata-quemada"
+  },
+  {
+    "name": "Camila",
+    "year": 1984,
+    "director": "María Luisa Bemberg",
+    "symbols": "💌 ⛪ 🐎 ⛓️",
+    "alt": "Carta, iglesia, caballo y cadenas",
+    "clue": "Una joven se fuga con un sacerdote durante el gobierno de Rosas.",
+    "why": "La película reconstruye la historia de Camila O’Gorman y Ladislao Gutiérrez.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/camila"
+  },
+  {
+    "name": "La ciénaga",
+    "year": 2001,
+    "director": "Lucrecia Martel",
+    "symbols": "🌧️ 🏊 🍷 🏚️",
+    "alt": "Lluvia, pileta, vino y casona",
+    "clue": "Dos familias pasan un verano sofocante en Salta.",
+    "why": "El clima, la casa y la pileta deteriorada sitúan el mundo de Mecha.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/la-cienaga"
+  },
+  {
+    "name": "La odisea de los giles",
+    "year": 2019,
+    "director": "Sebastián Borensztein",
+    "symbols": "🏦 🌾 💰 🕳️",
+    "alt": "Banco, trigo, dinero y pozo",
+    "clue": "Un grupo de vecinos pierde los ahorros de su proyecto cooperativo.",
+    "why": "La crisis de 2001 empuja a los socios a recuperar el dinero escondido.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/la-odisea-de-los-giles"
+  },
+  {
+    "name": "El clan",
+    "year": 2015,
+    "director": "Pablo Trapero",
+    "symbols": "🏉 🏠 🔒 ☎️",
+    "alt": "Rugby, casa, candado y teléfono",
+    "clue": "Los secuestros de una familia de San Isidro se ocultan tras una vida ordinaria.",
+    "why": "La casa de los Puccio, los rescates y la carrera deportiva del hijo articulan la trama.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/el-clan"
+  },
+  {
+    "name": "Pizza, birra, faso",
+    "year": 1998,
+    "director": "Bruno Stagnaro y Adrián Caetano",
+    "symbols": "🍕 🍺 🚬 🏙️",
+    "alt": "Pizza, cerveza, cigarrillo y ciudad",
+    "clue": "Una banda de jóvenes sobrevive en Buenos Aires con pequeños delitos.",
+    "why": "Las tres primeras imágenes traducen el título en su registro callejero.",
+    "aliases": [
+      "Pizza birra y faso"
+    ],
+    "source": "https://cinenacional.com/pelicula/pizza-birra-faso"
+  },
+  {
+    "name": "Un lugar en el mundo",
+    "year": 1992,
+    "director": "Adolfo Aristarain",
+    "symbols": "🐑 🏔️ 🪨 🏫",
+    "alt": "Oveja, montaña, rocas y escuela",
+    "clue": "Un geólogo llega a un valle de San Luis donde funciona una cooperativa lanera.",
+    "why": "El valle, los criadores de ovejas y la investigación geológica sostienen el conflicto.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/un-lugar-en-el-mundo"
+  },
+  {
+    "name": "El ciudadano ilustre",
+    "year": 2016,
+    "director": "Mariano Cohn y Gastón Duprat",
+    "symbols": "✒️ 🏅 🛬 🏘️",
+    "alt": "Pluma, medalla, avión y pueblo",
+    "clue": "Un Nobel de Literatura regresa al pueblo argentino donde nació.",
+    "why": "El homenaje al escritor Daniel Mantovani pone a prueba su relación con Salas.",
+    "aliases": [],
+    "source": "https://cinenacional.com/pelicula/el-ciudadano-ilustre"
+  }
+]

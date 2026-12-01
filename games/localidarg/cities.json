@@ -1,0 +1,1126 @@
+[
+  {
+    "name": "Mar del Plata",
+    "province": "Buenos Aires",
+    "id": "06357110",
+    "lat": -37.998,
+    "lon": -57.548,
+    "landmark": "En su rambla hay dos lobos marinos de piedra.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Mar_del_Plata"
+  },
+  {
+    "name": "Tandil",
+    "province": "Buenos Aires",
+    "id": "06791050",
+    "lat": -37.329,
+    "lon": -59.137,
+    "landmark": "Conserva el recuerdo de la Piedra Movediza en un cerro.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Tandil"
+  },
+  {
+    "name": "Bahía Blanca",
+    "province": "Buenos Aires",
+    "id": "06056010",
+    "lat": -38.718,
+    "lon": -62.265,
+    "landmark": "Su puerto de Ingeniero White tiene un museo que cuenta la historia de los trabajadores portuarios.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Bah%C3%ADa_Blanca"
+  },
+  {
+    "name": "La Plata",
+    "province": "Buenos Aires",
+    "id": "06441030",
+    "lat": -34.921,
+    "lon": -57.955,
+    "landmark": "Sus diagonales confluyen en plazas y frente a su catedral está la plaza Moreno.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/La_Plata"
+  },
+  {
+    "name": "Luján",
+    "province": "Buenos Aires",
+    "id": "06497060",
+    "lat": -34.563,
+    "lon": -59.121,
+    "landmark": "La gran basílica neogótica es el destino de una peregrinación multitudinaria.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Luj%C3%A1n"
+  },
+  {
+    "name": "Chascomús",
+    "province": "Buenos Aires",
+    "id": "06218010",
+    "lat": -35.579,
+    "lon": -58.014,
+    "landmark": "Su laguna forma parte del sistema de las Encadenadas del Salado.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Chascom%C3%BAs"
+  },
+  {
+    "name": "San Antonio de Areco",
+    "province": "Buenos Aires",
+    "id": "06735020",
+    "lat": -34.244,
+    "lon": -59.474,
+    "landmark": "El parque criollo Ricardo Güiraldes guarda la memoria de la literatura gauchesca.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Antonio_de_Areco"
+  },
+  {
+    "name": "San Nicolás de los Arroyos",
+    "province": "Buenos Aires",
+    "id": "06763050",
+    "lat": -33.328,
+    "lon": -60.217,
+    "landmark": "En la Casa del Acuerdo se firmó el pacto de 1852 que convocó al Congreso Constituyente.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Nicol%C3%A1s_de_los_Arroyos"
+  },
+  {
+    "name": "Necochea",
+    "province": "Buenos Aires",
+    "id": "0658104001",
+    "lat": -38.571,
+    "lon": -58.726,
+    "landmark": "El Quequén Grande la separa de la localidad portuaria de Quequén.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Necochea"
+  },
+  {
+    "name": "Olavarría",
+    "province": "Buenos Aires",
+    "id": "06595070",
+    "lat": -36.894,
+    "lon": -60.323,
+    "landmark": "El cemento y las canteras de las sierras de Tandilia marcaron su desarrollo.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Olavarr%C3%ADa"
+  },
+  {
+    "name": "San Fernando del Valle de Catamarca",
+    "province": "Catamarca",
+    "id": "10049030",
+    "lat": -28.469,
+    "lon": -65.779,
+    "landmark": "Su catedral resguarda la imagen de la Virgen del Valle.",
+    "aliases": [
+      "Catamarca"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Fernando_del_Valle_de_Catamarca"
+  },
+  {
+    "name": "Belén",
+    "province": "Catamarca",
+    "id": "10035020",
+    "lat": -27.65,
+    "lon": -67.026,
+    "landmark": "A orillas del río del mismo nombre, es conocida como la Cuna del Poncho.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Bel%C3%A9n_(Catamarca)"
+  },
+  {
+    "name": "Tinogasta",
+    "province": "Catamarca",
+    "id": "10105180",
+    "lat": -28.066,
+    "lon": -67.564,
+    "landmark": "Es un punto de partida de la Ruta del Adobe hacia Fiambalá.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Tinogasta"
+  },
+  {
+    "name": "Fiambalá",
+    "province": "Catamarca",
+    "id": "10105110",
+    "lat": -27.692,
+    "lon": -67.619,
+    "landmark": "Sus termas están en la ladera montañosa, camino al paso de San Francisco.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Fiambal%C3%A1"
+  },
+  {
+    "name": "Resistencia",
+    "province": "Chaco",
+    "id": "22140060",
+    "lat": -27.451,
+    "lon": -58.986,
+    "landmark": "Es célebre por las esculturas que se exhiben en sus calles y por su bienal.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Resistencia_(ciudad)"
+  },
+  {
+    "name": "Presidencia Roque Sáenz Peña",
+    "province": "Chaco",
+    "id": "22021010",
+    "lat": -26.791,
+    "lon": -60.441,
+    "landmark": "Se la conoce como Ciudad Termal y se encuentra en el centro chaqueño.",
+    "aliases": [
+      "Sáenz Peña"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Presidencia_Roque_S%C3%A1enz_Pe%C3%B1a"
+  },
+  {
+    "name": "Villa Ángela",
+    "province": "Chaco",
+    "id": "22098030",
+    "lat": -27.577,
+    "lon": -60.711,
+    "landmark": "Sus comparsas tienen una larga tradición en los carnavales del sudoeste chaqueño.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_%C3%81ngela"
+  },
+  {
+    "name": "Puerto Madryn",
+    "province": "Chubut",
+    "id": "26007020",
+    "lat": -42.767,
+    "lon": -65.037,
+    "landmark": "Sobre el Golfo Nuevo, recibe a quienes viajan a observar ballenas en Península Valdés.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Puerto_Madryn"
+  },
+  {
+    "name": "Trelew",
+    "province": "Chubut",
+    "id": "26077040",
+    "lat": -43.253,
+    "lon": -65.309,
+    "landmark": "El Museo Paleontológico Egidio Feruglio exhibe fósiles patagónicos.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Trelew"
+  },
+  {
+    "name": "Gaiman",
+    "province": "Chubut",
+    "id": "26042030",
+    "lat": -43.292,
+    "lon": -65.498,
+    "landmark": "Las casas de té recuerdan a los colonos galeses del valle inferior del río Chubut.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Gaiman"
+  },
+  {
+    "name": "Esquel",
+    "province": "Chubut",
+    "id": "26035030",
+    "lat": -42.917,
+    "lon": -71.322,
+    "landmark": "Desde su estación parte el Viejo Expreso Patagónico, conocido como La Trochita.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Esquel"
+  },
+  {
+    "name": "Rawson",
+    "province": "Chubut",
+    "id": "26077030",
+    "lat": -43.305,
+    "lon": -65.104,
+    "landmark": "Su balneario Playa Unión está próximo a la desembocadura del río Chubut.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Rawson"
+  },
+  {
+    "name": "Comodoro Rivadavia",
+    "province": "Chubut",
+    "id": "26021030",
+    "lat": -45.865,
+    "lon": -67.482,
+    "landmark": "El cerro Chenque domina la ciudad vinculada al descubrimiento de petróleo en 1907.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Comodoro_Rivadavia"
+  },
+  {
+    "name": "Córdoba",
+    "province": "Córdoba",
+    "id": "14014010",
+    "lat": -31.417,
+    "lon": -64.184,
+    "landmark": "La Manzana Jesuítica y La Cañada son dos hitos de su centro.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)"
+  },
+  {
+    "name": "Villa Carlos Paz",
+    "province": "Córdoba",
+    "id": "14091250",
+    "lat": -31.418,
+    "lon": -64.494,
+    "landmark": "Un reloj cucú y el lago San Roque son sus postales serranas.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_Carlos_Paz"
+  },
+  {
+    "name": "Cosquín",
+    "province": "Córdoba",
+    "id": "14091070",
+    "lat": -31.244,
+    "lon": -64.465,
+    "landmark": "La plaza Próspero Molina recibe el Festival Nacional de Folklore.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Cosqu%C3%ADn"
+  },
+  {
+    "name": "Alta Gracia",
+    "province": "Córdoba",
+    "id": "14147010",
+    "lat": -31.65,
+    "lon": -64.43,
+    "landmark": "Su estancia jesuítica y el Tajamar forman parte del mismo conjunto histórico.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Alta_Gracia"
+  },
+  {
+    "name": "Villa General Belgrano",
+    "province": "Córdoba",
+    "id": "14007310",
+    "lat": -31.976,
+    "lon": -64.559,
+    "landmark": "La Fiesta Nacional de la Cerveza se celebra en esta localidad de Calamuchita.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_General_Belgrano"
+  },
+  {
+    "name": "Jesús María",
+    "province": "Córdoba",
+    "id": "14021140",
+    "lat": -30.976,
+    "lon": -64.096,
+    "landmark": "El anfiteatro José Hernández recibe su festival de doma y folklore.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Jes%C3%BAs_Mar%C3%ADa_(Argentina)"
+  },
+  {
+    "name": "Villa María",
+    "province": "Córdoba",
+    "id": "14042170",
+    "lat": -32.414,
+    "lon": -63.248,
+    "landmark": "Su Festival de Peñas se desarrolla junto al río Ctalamochita.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_Mar%C3%ADa_(C%C3%B3rdoba)"
+  },
+  {
+    "name": "Corrientes",
+    "province": "Corrientes",
+    "id": "18021020",
+    "lat": -27.463,
+    "lon": -58.839,
+    "landmark": "El puente General Manuel Belgrano la comunica con el Chaco.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Corrientes_(ciudad)"
+  },
+  {
+    "name": "Goya",
+    "province": "Corrientes",
+    "id": "18070020",
+    "lat": -29.14,
+    "lon": -59.26,
+    "landmark": "Es sede de la Fiesta Nacional del Surubí.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Goya_(Argentina)"
+  },
+  {
+    "name": "Paso de los Libres",
+    "province": "Corrientes",
+    "id": "18119030",
+    "lat": -29.714,
+    "lon": -57.085,
+    "landmark": "Un puente internacional sobre el Uruguay la une con Uruguaiana, Brasil.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Paso_de_los_Libres"
+  },
+  {
+    "name": "Mercedes",
+    "province": "Corrientes",
+    "id": "18105030",
+    "lat": -29.185,
+    "lon": -58.074,
+    "landmark": "Cerca de esta localidad está el santuario del Gauchito Gil.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Mercedes_(Corrientes)"
+  },
+  {
+    "name": "Paraná",
+    "province": "Entre Ríos",
+    "id": "30084160",
+    "lat": -31.74,
+    "lon": -60.527,
+    "landmark": "El túnel subfluvial la conecta con la provincia de Santa Fe.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Paran%C3%A1_(Argentina)"
+  },
+  {
+    "name": "Gualeguaychú",
+    "province": "Entre Ríos",
+    "id": "30056070",
+    "lat": -33.008,
+    "lon": -58.511,
+    "landmark": "El Carnaval del País reúne sus comparsas en el corsódromo.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Gualeguaych%C3%BA"
+  },
+  {
+    "name": "Concepción del Uruguay",
+    "province": "Entre Ríos",
+    "id": "30098040",
+    "lat": -32.485,
+    "lon": -58.232,
+    "landmark": "El Colegio del Uruguay Justo José de Urquiza abrió allí en 1849.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Concepci%C3%B3n_del_Uruguay"
+  },
+  {
+    "name": "Concordia",
+    "province": "Entre Ríos",
+    "id": "30015060",
+    "lat": -31.392,
+    "lon": -58.017,
+    "landmark": "El parque San Carlos alberga las ruinas de un castillo sobre el río Uruguay.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Concordia_(Argentina)"
+  },
+  {
+    "name": "Colón",
+    "province": "Entre Ríos",
+    "id": "30008020",
+    "lat": -32.225,
+    "lon": -58.142,
+    "landmark": "La Fiesta Nacional de la Artesanía se celebra junto al río Uruguay.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Col%C3%B3n_(Entre_R%C3%ADos)"
+  },
+  {
+    "name": "Formosa",
+    "province": "Formosa",
+    "id": "34014020",
+    "lat": -26.185,
+    "lon": -58.175,
+    "landmark": "Su paseo costanero se extiende sobre el río Paraguay, en la capital provincial.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Formosa_(ciudad)"
+  },
+  {
+    "name": "Clorinda",
+    "province": "Formosa",
+    "id": "34049010",
+    "lat": -25.286,
+    "lon": -57.722,
+    "landmark": "Es el paso fronterizo argentino frente a Puerto Falcón, en Paraguay.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Clorinda_(ciudad)"
+  },
+  {
+    "name": "Las Lomitas",
+    "province": "Formosa",
+    "id": "34035100",
+    "lat": -24.708,
+    "lon": -60.591,
+    "landmark": "Desde esta localidad del oeste formoseño se visita el Bañado La Estrella.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Las_Lomitas"
+  },
+  {
+    "name": "San Salvador de Jujuy",
+    "province": "Jujuy",
+    "id": "38021060",
+    "lat": -24.186,
+    "lon": -65.299,
+    "landmark": "En su Casa de Gobierno se conserva la Bandera Nacional de la Libertad Civil.",
+    "aliases": [
+      "Jujuy"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Salvador_de_Jujuy"
+  },
+  {
+    "name": "Tilcara",
+    "province": "Jujuy",
+    "id": "38094050",
+    "lat": -23.577,
+    "lon": -65.393,
+    "landmark": "Su pucará se alza sobre la Quebrada de Humahuaca.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Tilcara"
+  },
+  {
+    "name": "Purmamarca",
+    "province": "Jujuy",
+    "id": "38098030",
+    "lat": -23.747,
+    "lon": -65.499,
+    "landmark": "El Cerro de los Siete Colores se levanta detrás del pueblo.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Purmamarca"
+  },
+  {
+    "name": "Humahuaca",
+    "province": "Jujuy",
+    "id": "38028040",
+    "lat": -23.206,
+    "lon": -65.347,
+    "landmark": "El Monumento a los Héroes de la Independencia corona una gran escalinata.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Humahuaca"
+  },
+  {
+    "name": "Santa Rosa",
+    "province": "La Pampa",
+    "id": "42021020",
+    "lat": -36.62,
+    "lon": -64.291,
+    "landmark": "La laguna Don Tomás forma parte de su parque recreativo.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Santa_Rosa_(La_Pampa)"
+  },
+  {
+    "name": "General Pico",
+    "province": "La Pampa",
+    "id": "42105030",
+    "lat": -35.659,
+    "lon": -63.758,
+    "landmark": "Nació como centro ferroviario del norte pampeano y lleva el apellido de un exgobernador.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/General_Pico"
+  },
+  {
+    "name": "General Acha",
+    "province": "La Pampa",
+    "id": "42154040",
+    "lat": -37.378,
+    "lon": -64.604,
+    "landmark": "Fue capital del Territorio Nacional de La Pampa antes que Santa Rosa.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/General_Acha"
+  },
+  {
+    "name": "La Rioja",
+    "province": "La Rioja",
+    "id": "46014010",
+    "lat": -29.413,
+    "lon": -66.856,
+    "landmark": "En la capital provincial se celebra el Tinkunaco.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/La_Rioja_(Argentina)"
+  },
+  {
+    "name": "Chilecito",
+    "province": "La Rioja",
+    "id": "46042010",
+    "lat": -29.165,
+    "lon": -67.495,
+    "landmark": "Desde su estación inferior partía el cablecarril minero hacia La Mejicana.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Chilecito"
+  },
+  {
+    "name": "Villa Unión",
+    "province": "La Rioja",
+    "id": "46028050",
+    "lat": -29.318,
+    "lon": -68.228,
+    "landmark": "Es una base turística para visitar el Parque Nacional Talampaya.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_Uni%C3%B3n_(La_Rioja)"
+  },
+  {
+    "name": "Mendoza",
+    "province": "Mendoza",
+    "id": "50007010",
+    "lat": -32.89,
+    "lon": -68.844,
+    "landmark": "El parque General San Martín y su cerro de la Gloria son emblemas de la capital.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Mendoza_(Argentina)"
+  },
+  {
+    "name": "San Rafael",
+    "province": "Mendoza",
+    "id": "50105210",
+    "lat": -34.613,
+    "lon": -68.33,
+    "landmark": "Es base para excursiones al Cañón del Atuel.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Rafael_(Argentina)"
+  },
+  {
+    "name": "Malargüe",
+    "province": "Mendoza",
+    "id": "50077040",
+    "lat": -35.468,
+    "lon": -69.585,
+    "landmark": "Allí funciona el observatorio de rayos cósmicos Pierre Auger.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Malarg%C3%BCe"
+  },
+  {
+    "name": "Uspallata",
+    "province": "Mendoza",
+    "id": "50049110",
+    "lat": -32.591,
+    "lon": -69.348,
+    "landmark": "Está en un valle andino sobre la ruta internacional que lleva al Cristo Redentor.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Uspallata"
+  },
+  {
+    "name": "Posadas",
+    "province": "Misiones",
+    "id": "54028030",
+    "lat": -27.366,
+    "lon": -55.894,
+    "landmark": "Un puente sobre el Paraná la conecta con Encarnación, Paraguay.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Posadas"
+  },
+  {
+    "name": "Puerto Iguazú",
+    "province": "Misiones",
+    "id": "54063030",
+    "lat": -25.597,
+    "lon": -54.577,
+    "landmark": "Desde su Hito Tres Fronteras se ven Brasil y Paraguay.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Puerto_Iguaz%C3%BA"
+  },
+  {
+    "name": "Oberá",
+    "province": "Misiones",
+    "id": "54091080",
+    "lat": -27.487,
+    "lon": -55.12,
+    "landmark": "El Parque de las Naciones recibe la Fiesta Nacional del Inmigrante.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Ober%C3%A1"
+  },
+  {
+    "name": "San Ignacio",
+    "province": "Misiones",
+    "id": "54098110",
+    "lat": -27.259,
+    "lon": -55.539,
+    "landmark": "Conserva los restos de la reducción jesuítica misionera conocida por el calificativo Miní.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Ignacio_(Misiones)"
+  },
+  {
+    "name": "Neuquén",
+    "province": "Neuquén",
+    "id": "58035070",
+    "lat": -38.952,
+    "lon": -68.059,
+    "landmark": "La capital patagónica se asienta junto a la confluencia en la que nace el río Negro.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Neuqu%C3%A9n_(ciudad)"
+  },
+  {
+    "name": "San Martín de los Andes",
+    "province": "Neuquén",
+    "id": "58056010",
+    "lat": -40.157,
+    "lon": -71.353,
+    "landmark": "Su casco urbano se abre al lago Lácar.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Mart%C3%ADn_de_los_Andes"
+  },
+  {
+    "name": "Villa La Angostura",
+    "province": "Neuquén",
+    "id": "58070010",
+    "lat": -40.763,
+    "lon": -71.641,
+    "landmark": "Desde sus bahías se llega al bosque de arrayanes de la península de Quetrihué.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_La_Angostura"
+  },
+  {
+    "name": "Villa Pehuenia",
+    "province": "Neuquén",
+    "id": "58007020",
+    "lat": -38.882,
+    "lon": -71.173,
+    "landmark": "Se extiende entre los lagos Aluminé y Moquehue y conserva bosques de pehuenes.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_Pehuenia"
+  },
+  {
+    "name": "San Carlos de Bariloche",
+    "province": "Río Negro",
+    "id": "62021060",
+    "lat": -41.134,
+    "lon": -71.311,
+    "landmark": "Su Centro Cívico mira al lago Nahuel Huapi.",
+    "aliases": [
+      "Bariloche"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Carlos_de_Bariloche"
+  },
+  {
+    "name": "Viedma",
+    "province": "Río Negro",
+    "id": "62007090",
+    "lat": -40.808,
+    "lon": -62.995,
+    "landmark": "Frente a Carmen de Patagones, es la capital rionegrina.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Viedma"
+  },
+  {
+    "name": "General Roca",
+    "province": "Río Negro",
+    "id": "62042450",
+    "lat": -39.027,
+    "lon": -67.575,
+    "landmark": "La Fiesta Nacional de la Manzana celebra la fruticultura del Alto Valle.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/General_Roca_(R%C3%ADo_Negro)"
+  },
+  {
+    "name": "El Bolsón",
+    "province": "Río Negro",
+    "id": "62021030",
+    "lat": -41.965,
+    "lon": -71.534,
+    "landmark": "Su feria artesanal se realiza en la plaza Pagano, al pie del cerro Piltriquitrón.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/El_Bols%C3%B3n"
+  },
+  {
+    "name": "Las Grutas",
+    "province": "Río Negro",
+    "id": "62077010",
+    "lat": -40.809,
+    "lon": -65.088,
+    "landmark": "Su playa de acantilados se encuentra sobre el golfo San Matías.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Las_Grutas"
+  },
+  {
+    "name": "Salta",
+    "province": "Salta",
+    "id": "66028050",
+    "lat": -24.789,
+    "lon": -65.41,
+    "landmark": "El teleférico sube al cerro San Bernardo desde esta capital provincial.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Salta"
+  },
+  {
+    "name": "Cafayate",
+    "province": "Salta",
+    "id": "66021010",
+    "lat": -26.073,
+    "lon": -65.976,
+    "landmark": "En sus alrededores, las bodegas de los Valles Calchaquíes elaboran torrontés.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Cafayate"
+  },
+  {
+    "name": "Cachi",
+    "province": "Salta",
+    "id": "66014010",
+    "lat": -25.12,
+    "lon": -66.162,
+    "landmark": "En los Valles Calchaquíes conserva una iglesia con madera de cardón frente a su plaza.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Cachi_(localidad)"
+  },
+  {
+    "name": "San Antonio de los Cobres",
+    "province": "Salta",
+    "id": "66105020",
+    "lat": -24.216,
+    "lon": -66.321,
+    "landmark": "Es la localidad puneña vinculada al recorrido del Tren a las Nubes hacia La Polvorilla.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Antonio_de_los_Cobres"
+  },
+  {
+    "name": "San Juan",
+    "province": "San Juan",
+    "id": "70028010",
+    "lat": -31.537,
+    "lon": -68.525,
+    "landmark": "La Casa Natal de Sarmiento conserva un patio con una higuera.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Juan_(Argentina)"
+  },
+  {
+    "name": "San José de Jáchal",
+    "province": "San Juan",
+    "id": "70056080",
+    "lat": -30.242,
+    "lon": -68.746,
+    "landmark": "Allí se celebra la Fiesta Nacional de la Tradición en el anfiteatro Buenaventura Luna.",
+    "aliases": [
+      "Jáchal"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Jos%C3%A9_de_J%C3%A1chal"
+  },
+  {
+    "name": "San Agustín de Valle Fértil",
+    "province": "San Juan",
+    "id": "70119060",
+    "lat": -30.635,
+    "lon": -67.468,
+    "landmark": "Es una base habitual para visitar el parque provincial Ischigualasto.",
+    "aliases": [
+      "Villa San Agustín"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_San_Agust%C3%ADn"
+  },
+  {
+    "name": "San Luis",
+    "province": "San Luis",
+    "id": "74056150",
+    "lat": -33.302,
+    "lon": -66.337,
+    "landmark": "Es una capital cuyana de la ruta nacional 7, al oeste de Villa Mercedes.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Luis_(Argentina)"
+  },
+  {
+    "name": "Villa Mercedes",
+    "province": "San Luis",
+    "id": "74035070",
+    "lat": -33.674,
+    "lon": -65.462,
+    "landmark": "La Calle Angosta, popularizada por una cueca, está en su barrio ferroviario.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_Mercedes_(San_Luis)"
+  },
+  {
+    "name": "Merlo",
+    "province": "San Luis",
+    "id": "74049060",
+    "lat": -32.343,
+    "lon": -65.014,
+    "landmark": "La villa turística se recuesta sobre la ladera occidental de los Comechingones.",
+    "aliases": [
+      "Villa de Merlo"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Villa_de_Merlo"
+  },
+  {
+    "name": "Río Gallegos",
+    "province": "Santa Cruz",
+    "id": "78021040",
+    "lat": -51.623,
+    "lon": -69.216,
+    "landmark": "La capital provincial se asienta en el estuario del río homónimo.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/R%C3%ADo_Gallegos"
+  },
+  {
+    "name": "El Calafate",
+    "province": "Santa Cruz",
+    "id": "78028010",
+    "lat": -50.338,
+    "lon": -72.261,
+    "landmark": "Desde esta ciudad junto al lago Argentino se visita el glaciar Perito Moreno.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/El_Calafate"
+  },
+  {
+    "name": "El Chaltén",
+    "province": "Santa Cruz",
+    "id": "78028020",
+    "lat": -49.333,
+    "lon": -72.886,
+    "landmark": "Al pie del Fitz Roy, sus senderos conducen a la Laguna de los Tres.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/El_Chalt%C3%A9n"
+  },
+  {
+    "name": "Puerto Deseado",
+    "province": "Santa Cruz",
+    "id": "78014080",
+    "lat": -47.752,
+    "lon": -65.901,
+    "landmark": "La ría de su nombre es refugio de fauna marina.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Puerto_Deseado"
+  },
+  {
+    "name": "Santa Fe",
+    "province": "Santa Fe",
+    "id": "82063170",
+    "lat": -31.657,
+    "lon": -60.71,
+    "landmark": "Su puente colgante cruza la laguna Setúbal.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Santa_Fe_(Argentina)"
+  },
+  {
+    "name": "Rosario",
+    "province": "Santa Fe",
+    "id": "82084270",
+    "lat": -32.947,
+    "lon": -60.633,
+    "landmark": "El Monumento Nacional a la Bandera se alza sobre su barranca del Paraná.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Rosario_%28Argentina%29"
+  },
+  {
+    "name": "Rafaela",
+    "province": "Santa Fe",
+    "id": "82021310",
+    "lat": -31.253,
+    "lon": -61.492,
+    "landmark": "Es una ciudad del centro-oeste santafesino conocida como La Perla del Oeste.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Rafaela"
+  },
+  {
+    "name": "Esperanza",
+    "province": "Santa Fe",
+    "id": "82070050",
+    "lat": -31.449,
+    "lon": -60.93,
+    "landmark": "El ciclo de colonización agrícola de 1856 marcó la historia de esta localidad de Las Colonias.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Esperanza_%28Santa_Fe%29"
+  },
+  {
+    "name": "Reconquista",
+    "province": "Santa Fe",
+    "id": "82049180",
+    "lat": -29.145,
+    "lon": -59.644,
+    "landmark": "Su concurso de pesca del surubí se celebra frente a su puerto santafesino.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Reconquista_%28ciudad%29"
+  },
+  {
+    "name": "Santiago del Estero",
+    "province": "Santiago del Estero",
+    "id": "86049110",
+    "lat": -27.788,
+    "lon": -64.26,
+    "landmark": "Se la conoce como Madre de Ciudades.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Santiago_del_Estero"
+  },
+  {
+    "name": "Termas de Río Hondo",
+    "province": "Santiago del Estero",
+    "id": "86147130",
+    "lat": -27.499,
+    "lon": -64.861,
+    "landmark": "Es conocida por las aguas termales y por su autódromo internacional.",
+    "aliases": [
+      "Las Termas de Río Hondo"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/relajarse-en-termas-de-rio-hondo"
+  },
+  {
+    "name": "La Banda",
+    "province": "Santiago del Estero",
+    "id": "86035090",
+    "lat": -27.731,
+    "lon": -64.243,
+    "landmark": "Frente a la capital provincial, cruzando el río Dulce, se la llama Cuna de Poetas y Cantores.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/La_Banda"
+  },
+  {
+    "name": "Ushuaia",
+    "province": "Tierra del Fuego",
+    "id": "94015020",
+    "lat": -54.807,
+    "lon": -68.304,
+    "landmark": "Su puerto sobre el canal Beagle es punto de partida de viajes a la Antártida.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Ushuaia"
+  },
+  {
+    "name": "Río Grande",
+    "province": "Tierra del Fuego",
+    "id": "94008010",
+    "lat": -53.786,
+    "lon": -67.696,
+    "landmark": "En la costa atlántica fueguina, se destaca por la pesca de truchas en el río homónimo.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/R%C3%ADo_Grande_(Tierra_del_Fuego)"
+  },
+  {
+    "name": "Ciudad Autónoma de Buenos Aires",
+    "province": "Ciudad Autónoma de Buenos Aires",
+    "id": "02",
+    "lat": -34.614,
+    "lon": -58.446,
+    "landmark": "El Obelisco se levanta en la intersección de las avenidas Corrientes y 9 de Julio.",
+    "aliases": [
+      "Buenos Aires",
+      "CABA",
+      "Capital Federal"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/provincias.csv",
+    "reference": "https://es.wikipedia.org/wiki/Buenos_Aires"
+  },
+  {
+    "name": "San Miguel de Tucumán",
+    "province": "Tucumán",
+    "id": "90084010",
+    "lat": -26.83,
+    "lon": -65.204,
+    "landmark": "En su Casa Histórica se declaró la Independencia en 1816.",
+    "aliases": [
+      "Tucumán"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Miguel_de_Tucum%C3%A1n"
+  },
+  {
+    "name": "Tafí del Valle",
+    "province": "Tucumán",
+    "id": "90098040",
+    "lat": -26.852,
+    "lon": -65.711,
+    "landmark": "Está junto al embalse La Angostura y celebra la Fiesta Nacional del Queso.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Taf%C3%AD_del_Valle"
+  },
+  {
+    "name": "Amaicha del Valle",
+    "province": "Tucumán",
+    "id": "90098010",
+    "lat": -26.594,
+    "lon": -65.92,
+    "landmark": "En los Valles Calchaquíes celebra su Fiesta Nacional de la Pachamama.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Amaicha_del_Valle"
+  },
+  {
+    "name": "Balcarce",
+    "province": "Buenos Aires",
+    "id": "06063010",
+    "lat": -37.846,
+    "lon": -58.255,
+    "landmark": "Su museo homenajea al quíntuple campeón mundial de automovilismo Juan Manuel Fangio.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Balcarce_(ciudad)"
+  },
+  {
+    "name": "Capilla del Monte",
+    "province": "Córdoba",
+    "id": "14091040",
+    "lat": -30.857,
+    "lon": -64.526,
+    "landmark": "Desde esta localidad de Punilla se accede al cerro Uritorco.",
+    "aliases": [],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/Capilla_del_Monte"
+  },
+  {
+    "name": "San Ramón de la Nueva Orán",
+    "province": "Salta",
+    "id": "66126070",
+    "lat": -23.136,
+    "lon": -64.323,
+    "landmark": "Fundada en 1794 en el norte salteño, lleva el nombre de una ciudad del norte de África.",
+    "aliases": [
+      "Orán"
+    ],
+    "source": "https://infra.datos.gob.ar/georef/localidades.csv",
+    "reference": "https://es.wikipedia.org/wiki/San_Ram%C3%B3n_de_la_Nueva_Or%C3%A1n"
+  }
+]

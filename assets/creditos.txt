@@ -1,0 +1,7 @@
+Íconos del catálogo: Twemoji, Twitter, Inc. y colaboradores.
+https://github.com/twitter/twemoji
+https://github.com/jdecked/twemoji
+Gráficos bajo licencia Creative Commons Atribución 4.0 Internacional.
+https://creativecommons.org/licenses/by/4.0/
+Empaquetados como símbolos SVG a partir de @twemoji/svg 15.0.0.
+Licencia del empaquetado: ../games/cinearg/emoji/LICENSE.txt

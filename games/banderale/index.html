@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banderale · Cheche Games</title><link rel="stylesheet" href="../challenge.css"><link rel="stylesheet" href="style.css"></head>
+<body><header><a href="../../">cheche games</a><a href="../../">Todos los juegos ↗</a></header>
+<main><h1>Banderale</h1><p class="intro">Reconocé una bandera argentina a medida que se descubre.</p>
+<nav aria-label="Modo"><button id="daily">Diario</button><button id="practice">Práctica</button><span id="date"></span></nav>
+<details><summary>Cómo jugar</summary><p>Hay 23 banderas provinciales y la de CABA. Empezás con una parte visible. Cada intento distinto revela otra parte e indica distancia aproximada, rumbo y cercanía entre jurisdicciones. Tenés seis intentos. La práctica no modifica tu diario.</p></details>
+<section class="panel"><div id="flag" role="img" aria-label="Bandera parcialmente cubierta"><img alt="" id="picture"><div id="cover" aria-hidden="true"></div></div>
+<p id="progress"></p><form id="form"><label for="guess">¿De qué jurisdicción es la bandera?</label>
+<div class="controls"><input id="guess" list="options" autocomplete="off" required><datalist id="options"></datalist><button class="primary" id="submit">Adivinar</button></div></form>
+<p id="status" role="status"></p><ol id="history" aria-label="Intentos"></ol>
+<section id="end" hidden><h2 id="answer"></h2><div class="controls"><button id="share">Compartir</button><button id="again">Otra práctica</button></div></section>
+</section><footer><a href="creditos.html">Fuentes y créditos de las banderas</a></footer></main><script type="module" src="app.js"></script></body></html>

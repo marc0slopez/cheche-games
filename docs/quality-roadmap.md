@@ -1,4 +1,7 @@
 # Cheche Games — plan de calidad por juego
+
+> Registro de una iteración anterior. Los [criterios de producto revisados](especificaciones-catalogo.md) y los [resultados de la auditoría en navegador](qa/catalogo.md) documentan la versión propuesta en las pull requests.
+
 Fuente de referencia: https://teuteuf.fr/ y reglas Statele https://statele.teuteuf.fr/rules.
 ## Criterio
 No confundir cantidad de juegos con calidad. Público argentino general; departamentos y partidos por silueta quedan fuera del modo diario general. Cada juego debe contar con instrucciones, mecánica propia, feedback, contenido revisado, persistencia y pruebas móviles.

@@ -1,10 +1,11 @@
 import {P, dayKey, directionName, feedback, fresh, resolve, restore, submit, targetFor} from './engine.js';
+import {renderExtras} from './extras.js';
 import {silhouettes} from './silhouettes.js';
 import {onDayChange, read, shareResult, write} from '../daily.js';
 
 const $ = selector => document.querySelector(selector);
 const prefix = 'argentle:v2:';
-let day = dayKey(), mode, target, state;
+let day = dayKey(), mode, target, state, extras;
 
 for (const [name] of P) $('#options').append(new Option(name, name));
 
@@ -71,6 +72,15 @@ function cell(row, text) {
   return element;
 }
 
+function extraRounds() {
+  renderExtras(target,extras,(type,choice)=>{
+    extras = {...extras,[type]:choice};
+    if (mode === 'daily') write('argentle:extras:'+day,extras);
+    extraRounds();
+    document.getElementById(type==='flag' ? 'flag-bonus' : 'neighbor-bonus').focus();
+  });
+}
+
 function render() {
   const rows = $('#rows');
   rows.replaceChildren();
@@ -108,6 +118,7 @@ function render() {
   if (state.finished) {
     $('#answer').textContent = target[0];
     bonus();
+    extraRounds();
   }
   $('#guess').disabled = $('#submit').disabled = state.finished || !silhouettes[target[0]];
   stats();
@@ -128,6 +139,8 @@ function start(next) {
     $('#'+id).classList.toggle('active',id === mode);
     $('#'+id).setAttribute('aria-pressed',String(id === mode));
   }
+  extras = mode === 'daily' ? (read('argentle:extras:'+day,{}) ?? {}) : {};
+  $('#more-bonus').open = false;
   $('#date').textContent = mode === 'daily' ? day : 'Práctica libre';
   $('#guess').value = '';
   const path = silhouettes[target[0]];

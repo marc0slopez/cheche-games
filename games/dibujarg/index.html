@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DibujARG · Cheche Games</title>
+    <link rel="stylesheet" href="../visual.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><a href="../../">cheche games</a><a href="../../">Todos los juegos</a></header>
+    <main>
+      <h1>DibujARG</h1>
+      <p class="intro">Dibujá una jurisdicción argentina de memoria y compará los contornos.</p>
+      <div class="tabs">
+        <button id="daily">Diario</button><button id="practice">Práctica</button>
+      </div>
+      <section class="panel">
+        <p id="edition"></p>
+        <h2 id="target"></h2>
+        <details>
+          <summary>Cómo jugar</summary>
+          <p>
+            Arrastrá para dibujar su perímetro con el norte arriba. Al levantar el dedo, el trazo se
+            cierra. Podés agregar islas con otro trazo o deshacer. Centraremos ambas figuras a la
+            misma escala de encuadre para comparar su superficie compartida, de 0 a 100 %. El
+            desafío se supera desde el 60 %.
+          </p>
+        </details>
+        <section id="editor">
+          <svg
+            class="stage"
+            id="pad"
+            viewBox="0 0 300 300"
+            tabindex="0"
+            role="group"
+            aria-label="Lienzo de dibujo. Flechas para mover el cursor, espacio para agregar vértices, Enter para cerrar."
+            aria-describedby="keyboard-help"
+          >
+            <defs>
+              <pattern id="paper" width="25" height="25" patternUnits="userSpaceOnUse">
+                <path d="M25 0H0V25" fill="none" stroke="#d0d7cb" />
+              </pattern>
+            </defs>
+            <rect width="300" height="300" fill="url(#paper)" />
+            <path id="ink" fill="#147a7440" stroke="#12564d" stroke-width="2" fill-rule="evenodd" />
+            <path id="live" fill="none" stroke="#12564d" stroke-width="2" />
+            <g id="cross" visibility="hidden" stroke="#aa3c1b" stroke-width="2">
+              <path d="M-7 0H7M0 -7V7" />
+            </g>
+          </svg>
+          <details>
+            <summary>Dibujar con teclado</summary>
+            <p id="keyboard-help">
+              Usá Tab hasta el lienzo. Mové el cursor con flechas (5 unidades), o Mayús y flechas
+              (20). Espacio marca un vértice. Enter cierra el trazo con al menos tres vértices.
+              Escape descarta el trazo abierto. El lienzo mide 300 por 300.
+            </p>
+          </details>
+          <div class="actions">
+            <button id="undo">Deshacer trazo</button><button id="clear">Borrar</button
+            ><button id="submit" class="primary">Comparar dibujo</button>
+          </div>
+        </section>
+        <section id="result" hidden>
+          <h2 id="score"></h2>
+          <p id="verdict"></p>
+          <svg
+            class="stage"
+            id="comparison"
+            viewBox="-5 -5 110 110"
+            role="img"
+            aria-label="Superposición del dibujo y del contorno geográfico"
+          >
+            <path
+              id="official"
+              fill="#ebaa4960"
+              stroke="#98580a"
+              stroke-width="1"
+              stroke-dasharray="2 1"
+              fill-rule="evenodd"
+            />
+            <path
+              id="mine"
+              fill="#267d7775"
+              stroke="#075f5c"
+              stroke-width=".8"
+              fill-rule="evenodd"
+            />
+          </svg>
+          <div class="actions">
+            <button id="show-mine" aria-pressed="true">Tu dibujo · línea continua</button
+            ><button id="show-official" aria-pressed="true">Referencia · línea punteada</button>
+          </div>
+          <p>
+            El porcentaje compara el área compartida con toda el área cubierta por ambas figuras. Se
+            conservan las proporciones y la orientación.
+          </p>
+          <div class="actions">
+            <button id="share">Compartir resultado</button><button id="again">Otra práctica</button>
+          </div>
+        </section>
+        <p id="status" role="status"></p>
+      </section>
+    </main>
+    <footer>
+      Siluetas adaptadas de <a href="https://simplemaps.com/gis/country/ar">SimpleMaps</a> ·
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. La cobertura sigue la
+      fuente cartográfica simplificada.
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

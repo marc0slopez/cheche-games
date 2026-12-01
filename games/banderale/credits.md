@@ -1,0 +1,30 @@
+# Banderas provinciales y de CABA
+
+Las imágenes de juego son conversiones locales de los vectores de la galería vigente de [Wikimedia Commons](https://commons.wikimedia.org/wiki/Flags_of_provinces_of_Argentina), consultada el 1 de diciembre de 2026. Se rasterizaron a 540 píxeles de ancho y se redujo la paleta. Se utiliza el anverso de la bandera de San Juan. Cada ficha de origen identifica su historial, autoría y condiciones.
+
+| Jurisdicción | Autoría acreditada | Licencia del recurso | Ficha |
+|---|---|---|---|
+| Buenos Aires | Matías Hiribarne, Facundo Bailo, Ignacio Rossi, Esteban Carrasco and Fernando Barroso (Vector graphics image by Starchild) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Buenos_Aires.svg) |
+| CABA | Juan de Garay. Vectores de Hurfer y Ginés90. | [CC BY 2.5 ar](https://creativecommons.org/licenses/by/2.5/ar/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Ciudad_de_Buenos_Aires.svg) |
+| Catamarca | Fabián Martinena (Vector graphics image by 3188a) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Catamarca.svg) |
+| Chaco | Mario Gadotti. Vector de Lu1g1-ktupq. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_del_Chaco.svg) |
+| Chubut | Roxana Vanesa Jones | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_del_Chubut.svg) |
+| Corrientes | Constituent Congress of Corrientes (Vector graphics image by Gorivero, Guilherme Paula) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Corrientes.svg) |
+| Córdoba | Cristian Baquero Lazcano | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_C%C3%B3rdoba_2014.svg) |
+| Entre Ríos | Sergio Alberto Montiel (1927–2011) | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Entre_R%C3%ADos.svg) |
+| Formosa | Honorable Convención Constituyente de Formosa (Vector graphics by Guilherme Paula) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Formosa.svg) |
+| Jujuy | Hstoops | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Jujuy.svg) |
+| La Pampa | Government of La Pampa (Ley Provincial 1513/93), vector graphics image by Jaume Ollé) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_La_Pampa.svg) |
+| La Rioja | Goverment of La Rioja Province (vector graphics by: Lu1g1-ktupq). | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_La_Rioja.svg) |
+| Mendoza | Bernardo O'Higgins (1778–1842) (Vector graphics images by B1mbo, Tonyjeff, James2813 and SamsonBVB) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Mendoza.svg) |
+| Misiones | Original: Unknown author Vector: Mysid | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Misiones.svg) |
+| Neuquén | Aldo Mástice (Vector graphics image by Lu1g1-ktupq) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_del_Neuquen.svg) |
+| Río Negro | Original: Daniel Cuomo Vector: Hellerick | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_del_R%C3%ADo_Negro.svg) |
+| Salta | Students of Nicolás Avellaneda School of Salta (Vector graphics by Gorivero) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Salta.svg) |
+| San Juan | Borja Toranzo de Zavalla, Jacinta Angulo de Rojo, and Félix de la Roza de Junco | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Flag_of_the_San_Juan_Province.svg) |
+| San Luis | SVG by Hurfer (talk · contribs) | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_San_Luis.svg) |
+| Santa Cruz | Unknown (Vector graphics image by Gorivero) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Santa_Cruz.svg) |
+| Santa Fe | Original: Estanislao López (1786–1838) Vector: Gorivero | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Santa_Fe.svg) |
+| Santiago del Estero | Government of Santiago del Estero (vector graphics by Guilherme Paula) | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Santiago_del_Estero.svg) |
+| Tierra del Fuego | Teresa Beatriz Martínez (Vector graphics image by Urmas) | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Tierra_del_Fuego.svg) |
+| Tucumán | Manuel Belgrano | [Dominio público](https://creativecommons.org/publicdomain/mark/1.0/) | [Original](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Tucum%C3%A1n.svg) |

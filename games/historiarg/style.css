@@ -1,0 +1,10 @@
+#timeline { padding:0; list-style:none; }
+#timeline li { margin:8px 0; padding:12px; display:flex; align-items:center; justify-content:space-between; gap:12px; background:#eef4f6; border-left:4px solid #7397aa; border-radius:8px; }
+#timeline li.correct { border-color:#237d51; background:#e6f4ec; }
+#timeline .card-copy { min-width:0; }
+#timeline small { display:block; color:#425b68; font-size:.8rem; }
+#timeline strong { display:block; }
+#timeline .moves { display:flex; gap:3px; }
+.moves button { min-width:44px; padding:6px; }
+.boundary { margin:.4rem 0; font-size:.85rem; font-weight:650; color:#456575; }
+@media(max-width:430px) { #timeline .moves { flex-direction:column; } #timeline li { padding:8px 10px; } }

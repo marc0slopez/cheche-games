@@ -1,0 +1,27 @@
+// Shared line segments from the same local cartography as Argentle. See CARTOGRAPHY.md.
+export const neighbors = {
+  "Buenos Aires": ["Ciudad Autónoma de Buenos Aires", "Córdoba", "Entre Ríos", "La Pampa", "Río Negro", "Santa Fe"],
+  "Catamarca": ["Córdoba", "La Rioja", "Salta", "Santiago del Estero", "Tucumán"],
+  "Chaco": ["Corrientes", "Formosa", "Salta", "Santa Fe", "Santiago del Estero"],
+  "Chubut": ["Río Negro", "Santa Cruz"],
+  "Ciudad Autónoma de Buenos Aires": ["Buenos Aires"],
+  "Corrientes": ["Chaco", "Entre Ríos", "Misiones", "Santa Fe"],
+  "Córdoba": ["Buenos Aires", "Catamarca", "La Pampa", "La Rioja", "San Luis", "Santa Fe", "Santiago del Estero"],
+  "Entre Ríos": ["Buenos Aires", "Corrientes", "Santa Fe"],
+  "Formosa": ["Chaco", "Salta"],
+  "Jujuy": ["Salta"],
+  "La Pampa": ["Buenos Aires", "Córdoba", "Mendoza", "Río Negro", "San Luis"],
+  "La Rioja": ["Catamarca", "Córdoba", "San Juan", "San Luis"],
+  "Mendoza": ["La Pampa", "Neuquén", "San Juan", "San Luis"],
+  "Misiones": ["Corrientes"],
+  "Neuquén": ["Mendoza", "Río Negro"],
+  "Río Negro": ["Buenos Aires", "Chubut", "La Pampa", "Neuquén"],
+  "Salta": ["Catamarca", "Chaco", "Formosa", "Jujuy", "Santiago del Estero", "Tucumán"],
+  "San Juan": ["La Rioja", "Mendoza", "San Luis"],
+  "San Luis": ["Córdoba", "La Pampa", "La Rioja", "Mendoza", "San Juan"],
+  "Santa Cruz": ["Chubut"],
+  "Santa Fe": ["Buenos Aires", "Chaco", "Corrientes", "Córdoba", "Entre Ríos", "Santiago del Estero"],
+  "Santiago del Estero": ["Catamarca", "Chaco", "Córdoba", "Salta", "Santa Fe", "Tucumán"],
+  "Tierra del Fuego": [],
+  "Tucumán": ["Catamarca", "Salta", "Santiago del Estero"]
+};

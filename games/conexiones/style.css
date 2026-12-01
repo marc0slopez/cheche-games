@@ -4,3 +4,5 @@
 #history { padding-inline-start:1.6rem; }
 #history li { padding:.35rem 0; }
 @media(max-width:400px) { button { min-height:44px; } }
+
+header span { color: #14658c; }

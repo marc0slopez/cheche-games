@@ -1,0 +1,27 @@
+// Enlaces de respaldo accesibles al finalizar la primera ronda.
+export const sources = {
+  'Buenos Aires':'https://www.argentina.gob.ar/capital-humano/cultura/monumentos/basilica-nacional-de-nuestra-senora-de-lujan',
+  'Catamarca':'https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/caminar-en-el-campo-de-piedra-pomez',
+  'Chaco':'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-el-impenetrable',
+  'Chubut':'https://www.argentina.gob.ar/viaja-por-argentina/que-hacer/caminar-entre-pinguinos-de-magallanes',
+  'Córdoba':'https://www.argentina.gob.ar/cultura/museos-institutos/museos',
+  'Corrientes':'https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/best-tourism-villages-argentina/colonia-carlos-pellegrini',
+  'Entre Ríos':'https://www.argentina.gob.ar/node/416475',
+  'Formosa':'https://www.argentina.gob.ar/node/90097',
+  'Jujuy':'https://www.argentina.gob.ar/capital-humano/cultura/monumentos/sitio-arqueologico-pucara-de-tilcara',
+  'La Pampa':'https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-lihue-calel',
+  'La Rioja':'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-talampaya',
+  'Mendoza':'https://www.argentina.gob.ar/viaja-por-argentina/que-hacer/hacer-trekking-en-la-cumbre-de-america',
+  'Misiones':'https://www.argentina.gob.ar/node/460042',
+  'Neuquén':'https://www.argentina.gob.ar/node/278806',
+  'Río Negro':'https://barilocheturismo.gob.ar/es/centro-civico',
+  'Salta':'https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/viajar-las-nubes-en-tren',
+  'San Juan':'https://www.argentina.gob.ar/node/417720',
+  'San Luis':'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-sierra-de-las-quijadas',
+  'Santa Cruz':'https://www.argentina.gob.ar/normativa/nacional/ley-24225-621/texto',
+  'Santa Fe':'https://www.argentina.gob.ar/cultura/monumentos/monumento-nacional-la-bandera',
+  'Santiago del Estero':'https://www.termasderiohondo.tur.ar/page/19/museo-automovil',
+  'Tierra del Fuego':'https://turismoushuaia.com/actividad/museo-maritimo-presidio-ushuaia/?lang=es_AR',
+  'Tucumán':'https://www.argentina.gob.ar/cultura/museos-institutos/museos',
+  'Ciudad Autónoma de Buenos Aires':'https://buenosaires.gob.ar/gcaba_historico/teatro-colon'
+};

@@ -1,0 +1,7 @@
+#flag { position:relative; width:min(100%,430px,calc(250px * var(--ratio,1.5))); margin:6px auto; background:#ecf2f5; }
+#picture { display:block; width:100%; height:auto; }
+#cover { display:grid; grid-template-columns:repeat(3,1fr); grid-template-rows:repeat(2,1fr); position:absolute; inset:0; }
+#cover span { background:#274559; border:1px solid #61808f; }
+#cover .open { visibility:hidden; }
+#history { padding-left:1.6em; } #history li { padding:.35em; border-bottom:1px solid #d6e3e9; }
+#progress { text-align:center; font-size:.875rem; }

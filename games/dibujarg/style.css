@@ -1,0 +1,11 @@
+#pad {
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+}
+#comparison {
+  max-width: 280px;
+}
+#editor .actions {
+  justify-content: center;
+}

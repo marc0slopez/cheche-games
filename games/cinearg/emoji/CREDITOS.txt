@@ -1,0 +1,8 @@
+Twemoji — diseños de Twitter, Inc. y colaboradores de Twemoji.
+Gráficos distribuidos bajo Creative Commons Atribución 4.0 Internacional.
+https://creativecommons.org/licenses/by/4.0/
+Proyecto original: https://github.com/twitter/twemoji
+Continuación: https://github.com/jdecked/twemoji
+Distribución utilizada: @twemoji/svg 15.0.0 (https://www.npmjs.com/package/@twemoji/svg).
+Se seleccionaron los dibujos empleados en el juego. Los SVG conservan su contenido original.
+La licencia MIT adjunta corresponde al empaquetado.

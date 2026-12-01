@@ -1,4 +1,7 @@
 # Protocolo de calidad Cheche Games
+
+> Registro de una iteración anterior. Los [criterios de producto revisados](especificaciones-catalogo.md) y los [resultados de la auditoría en navegador](qa/catalogo.md) documentan la versión propuesta en las pull requests.
+
 ## Roles y puertas de entrega
 1. Investigación: revisar reglas oficiales, flujo inicial, intentos, estados, feedback, accesibilidad y móvil. Registrar evidencia y distinguir observaciones de propuestas propias.
 2. Implementación: motor, interfaz y datos separados; recursos locales; dificultad argentina; pruebas repetibles. No modificar YENDLE sin aprobación específica.
