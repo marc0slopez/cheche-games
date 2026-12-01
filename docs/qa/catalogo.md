@@ -4,7 +4,7 @@ La primera entrega tiene su propio [informe de Argentle y Conexiones](acceptance
 
 ## Resultado de la entrega
 
-**Pasaron 27 pruebas Node y 74 ejecuciones Playwright del catálogo** (37 por tamaño). El YENDLE original pasó cuatro recorridos adicionales (CABA y GBA, móvil y escritorio). La carpeta de evidencia reúne estados de progreso, feedback y cierres de partida. La suite de accesibilidad evaluó 14 pantallas iniciales por tamaño, incluida la portada clara y oscura. No encontró infracciones en las reglas automatizadas ejecutadas.
+**Pasaron 27 pruebas Node y 74 ejecuciones Playwright del catálogo** (37 por tamaño). El YENDLE original pasó cuatro recorridos adicionales (CABA y GBA, móvil y escritorio). Las 70 imágenes se distribuyen en 64 capturas de Cheche, cuatro de YENDLE y dos comparativas de referencias. Cubren el catálogo, estados de progreso, feedback y cierres de partida. La suite de accesibilidad evaluó 14 pantallas iniciales por tamaño, incluida la portada clara y oscura. No encontró infracciones en las reglas automatizadas ejecutadas.
 
 | Suite Playwright | Casos en cada tamaño |
 |---|---:|
@@ -16,6 +16,8 @@ La primera entrega tiene su propio [informe de Argentle y Conexiones](acceptance
 | Trivia Argentina | 3 |
 | Integración de las tarjetas y las rutas anteriores | 1 |
 | Escaneo de accesibilidad del catálogo | 1 |
+
+Se probaron las 13 tarjetas del catálogo, los 12 enlaces locales canónicos y sus 12 marcadores anteriores. El destino de YENDLE conserva la URL pública original. [Portada de escritorio](evidence/portal-desktop-catalogo.png) · [Portada móvil](evidence/portal-mobile-catalogo.png)
 
 **Reproducción de las partidas.** Ejecutar `node --test tests/*.mjs` y luego, desde la raíz, usar el entorno Python de la [primera auditoría](acceptance.md#reproducir). El escaneo de accesibilidad y la prueba de YENDLE tienen instrucciones separadas más abajo.
 
