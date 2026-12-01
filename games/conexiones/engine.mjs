@@ -1,4 +1,47 @@
-export const boards=[[["Platos argentinos","Locro","Humita","Choripán","Provoleta"],["Bandas de rock","Sumo","Divididos","Serú Girán","Los Piojos"],["Ciudades costeras bonaerenses","Necochea","Miramar","Pinamar","Mar del Plata"],["Provincias con San o Santa","San Juan","San Luis","Santa Fe","Santa Cruz"]],[["Provincias con capital homónima","Córdoba","Mendoza","Salta","La Rioja"],["Instrumentos del folclore","Bombo legüero","Charango","Quena","Erke"],["Películas de Ricardo Darín","Nueve reinas","El aura","Relatos salvajes","Argentina, 1985"],["Barrios porteños","Boedo","Flores","Recoleta","Chacarita"]],[["Capitales provinciales","Resistencia","Posadas","Rawson","Viedma"],["Alfajores y golosinas: marcas","Havanna","Guaymallén","Jorgito","Fantoche"],["Parques nacionales","Iguazú","Talampaya","El Palmar","Los Alerces"],["Apellidos de autores argentinos","Borges","Cortázar","Saer","Ocampo"]],[["Clubes del fútbol rosarino","Newell’s","Rosario Central","Central Córdoba (Rosario)","Argentino de Rosario"],["Ríos argentinos","Bermejo","Pilcomayo","Salado","Colorado"],["Danzas folclóricas","Chacarera","Zamba","Gato","Malambo"],["Capitales provinciales","Ushuaia","Río Gallegos","Neuquén","Santa Rosa"]],[["Destinos serranos cordobeses","La Cumbrecita","Villa General Belgrano","Capilla del Monte","Mina Clavero"],["Actrices argentinas","Norma Aleandro","Graciela Borges","Cecilia Roth","Érica Rivas"],["Provincias del NOA","Jujuy","Tucumán","Catamarca","Santiago del Estero"],["Cortes de carne","Vacío","Entraña","Matambre","Colita de cuadril"]],[["Clubes del fútbol de Avellaneda","Racing","Independiente","Arsenal","Dock Sud"],["Lagos patagónicos","Lácar","Traful","Puelo","Nahuel Huapi"],["Canciones de Soda Stereo","Persiana americana","De música ligera","En la ciudad de la furia","Signos"],["Capitales del litoral","Corrientes","Paraná","Santa Fe","Posadas"]],[["Barrios de CABA con Villa","Villa Crespo","Villa Luro","Villa Devoto","Villa Urquiza"],["Preparaciones de masa dulce","Pastelitos","Churros","Medialunas","Bolas de fraile"],["Futbolistas campeones en 2022","Messi","Di María","De Paul","Dibu Martínez"],["Ciudades mendocinas","San Rafael","Malargüe","Tunuyán","General Alvear"]],[["Expresiones de sorpresa","¡Apa!","¡Epa!","¡Mirá vos!","¡No te puedo creer!"],["Nombres de cortes vacunos","Asado","Peceto","Nalga","Bife de chorizo"],["Personajes de Mafalda","Felipe","Manolito","Susanita","Libertad"],["Comienzan con Puerto","Madryn","Iguazú","Deseado","San Julián"]],[["Pueden seguir a 'Villa' en nombres de barrios porteños","Ortúzar","Pueyrredón","Soldati","Riachuelo"],["Nombres de estaciones del subte de la línea A","Acoyte","Puan","Carabobo","San Pedrito"],["Apodos de clubes de fútbol","Fortín","Xeneize","Ciclón","Canalla"],["Lunfardo: formas de nombrar personas","Pibe","Gil","Bacán","Ladri"]],[["Para cebar y tomar mate","Yerba","Bombilla","Termo","Mate"],["Canciones de Charly García","Demoliendo hoteles","Los dinosaurios","No voy en tren","Cerca de la revolución"],["Capitales del NOA","San Salvador de Jujuy","San Miguel de Tucumán","Salta","Santiago del Estero"],["Nombres de vientos","Zonda","Pampero","Sudestada","Norte"]],[["Pueden seguir a 'Mar' en localidades bonaerenses","de Ajó","del Tuyú","Azul","de las Pampas"],["Apellidos de campeones mundiales en 1986","Maradona","Burruchaga","Valdano","Pumpido"],["Elementos de una parrillada","Chinchulín","Molleja","Morcilla","Chorizo"],["Montañas y volcanes de Argentina","Aconcagua","Fitz Roy","Lanín","Cerro Torre"]]];
-export function fresh(){return {solved:[],errors:0,history:[],order:[]}}
-export function evaluate(board,state,selection){if(state.errors>=4||state.solved.length===4||selection.length!==4||new Set(selection).size!==4)return {state,kind:'invalid'};const remaining=board.map((g,i)=>i).filter(i=>!state.solved.includes(i));if(selection.some(w=>!remaining.some(i=>board[i].slice(1).includes(w))))return {state,kind:'invalid'};const hit=remaining.find(i=>selection.every(w=>board[i].slice(1).includes(w)));const signature=[...selection].sort().join('|');if(state.history.some(h=>h.signature===signature))return {state,kind:'repeat'};const near=remaining.some(i=>selection.filter(w=>board[i].slice(1).includes(w)).length===3);return {state:{...state,solved:hit===undefined?state.solved:[...state.solved,hit],errors:state.errors+(hit===undefined?1:0),history:[...state.history,{signature,groups:selection.map(w=>board.findIndex(g=>g.slice(1).includes(w)))}]},kind:hit!==undefined?'correct':near?'near':'wrong'}}
-export function finished(s){return s.errors>=4||s.solved.length===4}
+export {boards} from './boards.mjs';
+
+export function fresh() {
+  return {solved:[], errors:0, history:[], order:[]};
+}
+export function finished(state) {
+  return state.errors >= 4 || state.solved.length === 4;
+}
+export function evaluate(board, state, selection) {
+  const invalid = {state, kind:'invalid'};
+  if (finished(state) || selection.length !== 4 || new Set(selection).size !== 4) return invalid;
+  const groups = selection.map(word => board.findIndex(group => group.slice(1).includes(word)));
+  if (groups.some(group => group < 0 || state.solved.includes(group))) return invalid;
+  const signature = [...selection].sort().join('|');
+  if (state.history.some(move => move.signature === signature)) return {state, kind:'repeat'};
+
+  const counts = [0,0,0,0];
+  for (const group of groups) counts[group]++;
+  const hit = counts.indexOf(4);
+  const kind = hit >= 0 ? 'correct' : counts.includes(3) ? 'near' : 'wrong';
+  return {
+    kind,
+    state: {...state, solved: hit >= 0 ? [...state.solved, hit] : state.solved,
+      errors:state.errors + Number(hit < 0), history:[...state.history, {signature, groups}]}
+  };
+}
+
+export function restore(board, saved) {
+  let state = fresh();
+  if (!Array.isArray(saved?.history)) return state;
+  for (const move of saved.history.slice(0,7)) {
+    if (typeof move?.signature !== 'string') break;
+    const selection = move.signature.split('|');
+    const result = evaluate(board, state, selection);
+    if (result.state === state) break;
+    state = result.state;
+    // Original shares use the order of selected tiles, which the signature sorts.
+    const groups = result.state.history.at(-1).groups;
+    if (Array.isArray(move.groups) && move.groups.length === 4 &&
+        [...groups].sort().join() === [...move.groups].sort().join())
+      state.history.at(-1).groups = [...move.groups];
+  }
+  const words = board.flatMap(group => group.slice(1));
+  if (Array.isArray(saved.order) && saved.order.length === 16 && new Set(saved.order).size === 16 &&
+      saved.order.every(word => words.includes(word))) state.order = saved.order;
+  return state;
+}
