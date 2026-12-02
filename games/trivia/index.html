@@ -1,7 +1,38 @@
 <!doctype html>
-<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trivia Argentina · Cheche Games</title><link rel="stylesheet" href="../cultura-compartida/style.css"></head>
-<body><header><a href="../../">Cheche Games</a><a href="../../">← Todos los juegos</a></header><main>
-<h1>Trivia Argentina</h1><p>Treinta preguntas sobre el país. Una edición nueva cada jueves.</p><nav aria-label="Modalidad"><button id="daily">Semanal</button><button id="practice">Práctica</button></nav>
-<details><summary>Cómo jugar</summary><p>Cada edición tiene treinta preguntas de seis categorías. Elegí una opción, leé la explicación y avanzá a tu ritmo. Tu progreso queda guardado en este navegador.</p></details><section class="panel" aria-label="Partida">
-<p class="meta" id="edition"></p><h2 id="question"></h2><div id="choices" class="choices" aria-label="Opciones de respuesta"></div><div id="explanation"></div><button type="button" class="primary" id="next" hidden>Continuar</button><p id="status" class="status" role="status" aria-live="polite"></p><section id="end" hidden><div class="result" id="result"></div><div class="actions"><button id="share">Compartir resultado</button><button id="another">Otra práctica</button></div></section>
-</section></main><footer><a href="FUENTES.md">Fuentes de las preguntas</a></footer><script type="module" src="app.js"></script></body></html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trivia Argentina · Cheche Games</title>
+<link rel="stylesheet" href="../cultura-compartida/style.css">
+<link rel="stylesheet" href="../../assets/arcade.css">
+</head>
+<body class="trivia">
+<header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header><main class="game-page">
+<div class="intro">
+<div class="title-line">
+<span class="game-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M7 4h18v8a9 9 0 0 1-18 0V4zm0 3H2v3c0 4 3 6 7 6m16-9h5v3c0 4-3 6-7 6m-7 5v6m-6 1h12"></path></svg></span><h1>Trivia Argentina</h1>
+</div>
+<p>Treinta preguntas sobre el país. Una edición nueva cada jueves.</p>
+</div>
+<div class="game-tools">
+<nav aria-label="Modalidad"><button id="daily">Semanal</button><button id="practice">Práctica</button></nav>
+<details><summary>Cómo jugar</summary><p>Cada edición tiene treinta preguntas de seis categorías. Elegí una opción, leé la explicación y avanzá a tu ritmo. Tu progreso queda guardado en este navegador.</p></details>
+</div>
+<section class="panel" aria-label="Partida">
+<div class="quiz-stage">
+<p class="meta" id="edition"></p>
+<h2 id="question"></h2>
+<progress id="round-progress" max="30" value="0" aria-label="Preguntas respondidas"></progress>
+</div>
+<div class="quiz-floor">
+<div id="choices" class="choices" aria-label="Opciones de respuesta"></div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<div id="explanation"></div>
+<button type="button" class="primary" id="next" hidden>Continuar</button><section id="end" hidden><div class="result" id="result"></div>
+<div class="actions">
+<button id="share">Compartir resultado</button><button id="another">Otra práctica</button>
+</div></section>
+</div></section></main><footer><a href="FUENTES.md">Fuentes de las preguntas</a></footer><script type="module" src="app.js"></script>
+</body>
+</html>

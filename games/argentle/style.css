@@ -9,3 +9,44 @@
 #flag-bonus img { display:block; width:100%; height:65px; object-fit:contain; margin:4px auto; }
 #more-bonus { margin-block:20px; }
 #more-bonus a { display:inline-block; margin-top:8px; }
+
+/* Atlas: the plotting grid belongs to the silhouette, the ledger to the guesses. */
+.game-argentle { background:#faf6eb; color:#142d40; }
+.game-argentle main { max-width:880px; }
+.game-argentle .heading { text-align:left; }
+.game-argentle .heading h1 { margin:0; font:900 clamp(3rem,8vw,5.5rem)/1 Georgia,serif; letter-spacing:-.075em; }
+.game-argentle .heading p { margin:.55rem 0; color:#394d58; }
+.game-argentle .modes { justify-content:flex-start; margin:1rem 0; }
+.game-argentle .panel,.game-argentle .stats { background:#fffcf4; border:1px solid #a9a58f; border-radius:12px; padding:clamp(14px,2.8vw,25px); }
+.game-argentle .map-frame { position:relative; background:#142d40; color:#faf6eb; border:4px double #96a899; border-radius:5px; margin:14px 0 18px; }
+.game-argentle #map { background-color:transparent; background-image:linear-gradient(#8bbeb725 1px,transparent 1px),linear-gradient(90deg,#8bbeb725 1px,transparent 1px); background-size:27px 27px; margin:0; border-radius:0; min-height:240px; }
+.game-argentle #map svg { width:100%; height:240px; }
+.game-argentle #map path { fill:#ffca50; stroke:#ffedbe; stroke-width:1; filter:drop-shadow(3px 4px 0 #030f1a70); }
+.compass { position:absolute; top:12px; right:13px; color:#f6eacb; font:bold .7rem monospace; text-align:center; }
+.compass::after { content:''; display:block; width:14px; height:23px; background:linear-gradient(90deg,#ffca50 50%,#b59958 50%); clip-path:polygon(50% 0,100% 100%,50% 76%,0 100%); }
+.game-argentle .row { grid-template-columns:1.5fr .9fr .8fr .9fr; }
+.game-argentle .head { background:#eae4d3; color:#273e4d; border-bottom:2px solid #293e4b; }
+.game-argentle #rows .row { border-color:#d3ccb9; }
+.game-argentle #submit { background:#ffca50; color:#142d40; border:1px solid #142d40; box-shadow:0 2px 0 #142d40; }
+.game-argentle #message { color:#304653; }
+.game-argentle :focus-visible { outline:3px solid #9d4500; outline-offset:2px; }
+@media(min-width:720px) {
+  .game-argentle .panel { display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,1fr); column-gap:24px; align-items:start; }
+  .game-argentle .panel>.meta,.game-argentle #rules,.game-argentle #end { grid-column:1/-1; }
+  .game-argentle .map-frame { grid-column:1; grid-row:3/7; margin:0; align-self:stretch; }
+  .game-argentle #map { height:100%; min-height:326px; }
+  .game-argentle #map svg { max-width:95%; height:280px; }
+  .game-argentle #form,.game-argentle #message,.game-argentle .table { grid-column:2; }
+  .game-argentle .row { padding:6px 3px; font-size:12px; }
+}
+/* The header button controls these details in both layouts. */
+.game-argentle #rules:not([open]),.game-argentle #rules>summary { display:none; }
+@media(max-width:480px){
+  .game-argentle .heading h1{font-size:40px}
+  .game-argentle .heading p{margin:4px 0}
+  .game-argentle .modes{margin:8px 0}
+  .game-argentle .map-frame{margin:7px 0}
+  .game-argentle #map{min-height:0;padding:5px}
+  .game-argentle #map svg{height:184px}
+  .game-argentle #message{margin:8px 0}
+}

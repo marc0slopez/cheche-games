@@ -5,17 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conexiones · Cheche Games</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../../assets/arcade.css">
 </head>
-<body>
-<header>
-<a href="../../">cheche <span>games</span>
-</a>
-<a href="../../">← Juegos</a>
-</header>
+<body class="game-conexiones">
+<header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
 <main>
 <h1>Conexiones</h1>
 <p>Encontrá los cuatro grupos de cuatro palabras.</p>
-<div class="actions">
+<div class="actions modes">
 <button id="daily">Diario</button>
 <button id="practice">Práctica</button>
 </div>
@@ -25,17 +22,16 @@
 <summary>Cómo jugar</summary>
 <p>Seleccioná cuatro fichas relacionadas y confirmá. Tenés cuatro errores disponibles. Si tres fichas coinciden, recibirás una pista. Cada ficha pertenece a un solo grupo del tablero.</p>
 </details>
-<section id="solved" aria-label="Grupos descubiertos">
+<div class="word-tray"><section id="solved" aria-label="Grupos descubiertos">
 </section>
 <section id="board" aria-label="Fichas del juego">
 </section>
-<p id="selection" aria-live="polite">
-</p>
-<p id="status" role="status" aria-live="polite">
+<div class="board-reading"><p id="selection" aria-live="polite">
 </p>
 <p id="lives">
 </p>
-<div class="actions">
+</div></div>
+<p id="status" role="status" aria-live="polite"></p><div class="actions">
 <button id="shuffle">Mezclar</button>
 <button id="clear">Deseleccionar</button>
 <button id="submit">Confirmar</button>

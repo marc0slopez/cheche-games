@@ -27,7 +27,7 @@ if (requested) {
   for (const game of games) {
     const card = template.content.firstElementChild.cloneNode(true);
     card.href = destination(game);
-    card.querySelector('use').setAttribute('href', 'assets/catalogo.svg#' + game[0]);
+    card.querySelector('img').src = 'assets/portadas/' + game[0] + '.svg';
     card.querySelector('h2').textContent = game[1];
     card.querySelector('p').textContent = game[2];
     list.append(card);

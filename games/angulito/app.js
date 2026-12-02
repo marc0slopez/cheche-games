@@ -59,6 +59,9 @@ function render({ state, seed }) {
       '/4.';
   }
   $('remaining').textContent = 'Intentos usados: ' + state.guesses.length + ' de 4';
+  Array.from($('attempt-meter').children).forEach((mark, index) => {
+    mark.classList.toggle('used', index < state.guesses.length);
+  });
   $('history').replaceChildren(
     ...state.guesses.map((guess) => {
       const li = document.createElement('li');

@@ -1,3 +1,4 @@
+import { outline } from '../geoarg/outline.mjs';
 import { run, el, button, placePicker } from '../geoarg/session.mjs';
 import { places, number } from '../geoarg/atlas.mjs';
 import { puzzle,fresh,play,score } from './engine.mjs';
@@ -6,14 +7,22 @@ function render(root,p,s,act) {
   el('p','Ronda '+Math.min(3,s.phase+1)+' de 3 · '+score(p,s)+' puntos',root).className='score';
   if(s.phase===0){
     el('h2','¿Qué jurisdicción es?',root);
-    const list=el('ol',undefined,root);
-    p.clues.slice(0,s.guesses.length+1).forEach(clue=>el('li',clue,list).className='clue');
+    const list=el('ol',undefined,root);list.className='clue-list';
+    p.clues.slice(0,s.guesses.length+1).forEach((clue,i)=>{
+      const row=el('li',undefined,list);row.className='clue';
+      el('span','Pista '+(i+1)+' de 4',row).className='card-caption';
+      el('p',clue,row);
+    });
     const input=placePicker(root,places,'Jurisdicción','Adivinar',act);
     input.dataset.focus='';
     if(s.guesses.length)el('p','Intentos anteriores: '+s.guesses.join(' · '),root);
     return;
   }
-  el('h2',p.target.name,root);
+  const card=el('div',undefined,root);card.className='province-card';
+  const info=el('div',undefined,card);
+  el('span','Jurisdicción revelada',info).className='card-caption';
+  el('h2',p.target.name,info).className='current';
+  card.append(outline(p.target.name));
   el('p',(s.identified?'La descubriste en '+s.guesses.length+(s.guesses.length===1?' intento.':' intentos.'):'La jurisdicción era '+p.target.name+'.')+' Allí se encuentra '+p.target.landmark+'.',root);
   el('a','Conocé este lugar',root).href=sources[p.target.name];
   if(!s.end){

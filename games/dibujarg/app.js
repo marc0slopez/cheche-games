@@ -40,6 +40,7 @@ function render({ state, seed, practice }) {
   const target = targetFor(seed);
   $('target').textContent = 'Dibujá ' + target;
   $('ink').setAttribute('d', path(state.strokes));
+  $('stroke-count').textContent = 'Trazos cerrados: ' + state.strokes.length;
   $('undo').disabled = $('clear').disabled = state.strokes.length === 0;
   $('editor').hidden = state.finished;
   $('result').hidden = !state.finished;

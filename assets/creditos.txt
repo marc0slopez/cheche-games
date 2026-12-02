@@ -5,3 +5,11 @@ Gráficos bajo licencia Creative Commons Atribución 4.0 Internacional.
 https://creativecommons.org/licenses/by/4.0/
 Empaquetados como símbolos SVG a partir de @twemoji/svg 15.0.0.
 Licencia del empaquetado: ../games/cinearg/emoji/LICENSE.txt
+
+Ilustración panorámica de la portada generada para Cheche Games.
+Las viñetas de los juegos son composiciones propias. Las siluetas provinciales
+de las viñetas proceden de SimpleMaps (CC BY 4.0), adaptadas para el juego.
+https://simplemaps.com/gis/country/ar
+https://creativecommons.org/licenses/by/4.0/
+Fuentes locales: Barlow Condensed y DM Sans (SIL Open Font License 1.1).
+Las licencias completas están en assets/fonts/.

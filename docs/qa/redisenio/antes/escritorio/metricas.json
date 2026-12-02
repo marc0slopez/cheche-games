@@ -1,0 +1,98 @@
+{
+  "portal": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 464,
+    "desborde": false,
+    "errores": [],
+    "tarjetas_legibles": 4,
+    "tarjetas_completas": 4
+  },
+  "argentle": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 724,
+    "desborde": false,
+    "errores": [],
+    "primera_fila_fin": 904,
+    "fila_con_intento_fin": 945
+  },
+  "conexiones": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 365,
+    "desborde": false,
+    "errores": [],
+    "confirmar_fin": 865
+  },
+  "banderale": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 654,
+    "desborde": false,
+    "errores": []
+  },
+  "historiarg": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 376,
+    "desborde": false,
+    "errores": []
+  },
+  "cinearg": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 633,
+    "desborde": false,
+    "errores": []
+  },
+  "localidarg": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 469,
+    "desborde": false,
+    "errores": []
+  },
+  "grilla": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 437,
+    "desborde": false,
+    "errores": []
+  },
+  "geoarg": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 454,
+    "desborde": false,
+    "errores": []
+  },
+  "provinciale": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 521,
+    "desborde": false,
+    "errores": []
+  },
+  "dibujarg": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 401,
+    "desborde": false,
+    "errores": []
+  },
+  "trivia": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 477,
+    "desborde": false,
+    "errores": []
+  },
+  "angulito": {
+    "ancho": 1366,
+    "alto": 900,
+    "control_y": 750,
+    "desborde": false,
+    "errores": []
+  }
+}

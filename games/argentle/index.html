@@ -5,18 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Argentle · Cheche Games</title>
 <link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="../../assets/arcade.css">
 </head>
-<body>
-<header>
-<a href="../../">cheche<span> games</span>
-</a>
-<a href="../../">Todos los juegos ↗</a>
-</header>
+<body class="game-argentle">
+<header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
 <main>
 <div class="heading">
-<small>GEOGRAFÍA ARGENTINA</small>
+
 <h1>Argentle</h1>
-<p>¿Reconocés el contorno de nuestro país, provincia por provincia?</p>
+<p>Adiviná la jurisdicción argentina por su silueta.</p>
 <div class="modes">
 <button id="daily">Desafío diario</button>
 <button id="practice">Práctica libre</button>
@@ -33,7 +30,7 @@
 <p>Tenés seis intentos para identificar una de las 24 jurisdicciones. Cada intento muestra la distancia aproximada entre puntos de referencia, el rumbo hacia la respuesta y un indicador de cercanía (100% al acertar). No se descuentan respuestas inválidas ni repetidas.</p>
 <p>El modo práctica no modifica tus estadísticas diarias.</p>
 </details>
-<div id="map" aria-live="polite">Cargando cartografía…</div>
+<div class="map-frame"><div class="compass" aria-hidden="true">N</div><div id="map" aria-live="polite">Cargando cartografía…</div></div>
 <form id="form">
 <label for="guess">¿Qué provincia o jurisdicción es?</label>
 <div class="inputrow">

@@ -8,3 +8,25 @@
 .moves button { min-width:44px; padding:6px; }
 .boundary { margin:.4rem 0; font-size:.85rem; font-weight:650; color:#456575; }
 @media(max-width:430px) { #timeline .moves { flex-direction:column; } #timeline li { padding:8px 10px; } }
+
+/* Archive rail, ranked index cards and paired movement controls. */
+.game-historiarg { color:#142d40; background:#faf6eb; }
+.game-historiarg main { max-width:840px; }
+.game-historiarg h1 { font:900 clamp(3rem,8vw,5.4rem)/1 Georgia,serif; letter-spacing:-.075em; }
+.game-historiarg .panel { border:0; background:transparent; padding:0; }
+.archive { background:#142d40; padding:14px clamp(10px,2.7vw,24px); border-radius:10px; }
+.game-historiarg .boundary { font:700 .76rem/1.5 monospace; color:#ffda76; }
+.game-historiarg #timeline { border-left:2px dashed #d6ad53; margin:10px 0 10px 4px; padding-left:13px; }
+.game-historiarg #timeline li { position:relative; color:#172f40; background:#fcf3dc; border-left:0; border-radius:4px 7px 7px 4px; padding:10px 12px; margin:7px 0; }
+.game-historiarg #timeline li::before { content:''; position:absolute; width:8px; height:8px; border-radius:50%; top:50%; left:-18px; margin-top:-4px; background:#ffca50; box-shadow:0 0 0 2px #142d40; }
+.game-historiarg #timeline li.correct { background:#e4f1d7; }
+.game-historiarg #timeline small { color:#7c452b; font:700 .73rem/1.4 monospace; letter-spacing:.02em; }
+.game-historiarg #timeline strong { font:700 clamp(.94rem,2.2vw,1.12rem)/1.25 Georgia,serif; margin:2px 0; }
+.game-historiarg #timeline .moves { display:flex; flex-direction:row; gap:3px; }
+.game-historiarg .moves button { color:#142d40; background:#ffdf83; border:1px solid #817c69; border-radius:5px; font-size:1.1rem; }
+.game-historiarg #submit { background:#ffca50; color:#142d40; border:1px solid #142d40; margin-top:12px; }
+@media(max-width:430px) {
+  .game-historiarg #timeline li { padding:7px; gap:7px; }
+  .game-historiarg #timeline .moves { flex-direction:column; }
+  .game-historiarg .moves button { min-height:36px; min-width:44px; }
+}

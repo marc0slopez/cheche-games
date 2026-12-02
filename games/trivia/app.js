@@ -30,6 +30,7 @@ function start(asPractice,renew=false) {
 function render() {
   const index=state.advanced;
   const done=index===deck.length;
+  byId('round-progress').value=state.answers.length;
   const label=practice?'Práctica':'Semana del '+edition;
   byId('edition').textContent=label+(done?'':' · Pregunta '+(index+1)+' de 30 · '+deck[index].category);
   const board=byId('choices'),detail=byId('explanation');

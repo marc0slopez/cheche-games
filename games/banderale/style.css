@@ -5,3 +5,21 @@
 #cover .open { visibility:hidden; }
 #history { padding-left:1.6em; } #history li { padding:.35em; border-bottom:1px solid #d6e3e9; }
 #progress { text-align:center; font-size:.875rem; }
+
+/* Flag on a halyard. The reveal mask follows the exact intrinsic flag box. */
+.game-banderale { color:#142d40; background:#faf6eb; }
+.game-banderale main { max-width:820px; }
+.game-banderale h1 { font:900 clamp(3rem,8vw,5.4rem)/1 Georgia,serif; letter-spacing:-.075em; }
+.game-banderale .panel { background:#fffaf0; border:1px solid #aca994; padding:clamp(12px,2vw,20px); }
+.flag-stage { position:relative; background-color:#142d40; background-image:repeating-linear-gradient(135deg,transparent 0 17px,#8ab4c10b 17px 18px); border-radius:6px; padding:clamp(14px,3vw,28px); margin-bottom:18px; overflow:hidden; }
+.flag-hoist { width:min(100%,480px); margin:auto; padding:10px 8px 12px; position:relative; }
+.game-banderale #flag { box-shadow:0 6px 14px #06182699; margin:0 auto; }
+.game-banderale #flag::before { content:''; position:absolute; right:100%; top:-8px; bottom:-12px; width:5px; background:#e9c37b; border-radius:5px; }
+.game-banderale #cover span { background:repeating-linear-gradient(-45deg,#345368 0 4px,#3d5c70 4px 5px); border:1px dashed #99acb5; }
+.game-banderale #progress { color:#ffdf8c; font:700 .8rem/1.5 monospace; margin:16px 0 0; }
+.game-banderale #submit { background:#ffca50; color:#142d40; border-color:#142d40; }
+.game-banderale #history li { border-color:#d2c9ac; }
+.reveal-track { display:flex; width:min(120px,60%); gap:4px; margin:12px auto 0; }
+.reveal-track i { flex:1; height:5px; border:1px solid #96a9ad; border-radius:1px; }
+.reveal-track i.revealed { background:#ffca50; border-color:#ffca50; }
+.game-banderale #progress { margin-top:6px; }
