@@ -1,4 +1,5 @@
 import { run, el, button, placePicker } from '../geoarg/session.mjs';
+import { outline } from '../geoarg/outline.mjs';
 import { places } from '../geoarg/atlas.mjs';
 import { puzzle, fresh, play } from './engine.mjs';
 
@@ -7,7 +8,7 @@ const count = s=>s.values.filter(Boolean).length;
 function render(root,board,s,act) {
   el('p',count(s)+'/9 cruces · '+(3-s.misses.length)+' errores disponibles',root).className='score';
   const grid=el('div',undefined,root); grid.className='matrix';
-  el('span','Cruces',grid);
+  const axis=el('span','Cruces',grid);axis.className='axis-corner';
   for (const c of board.columns) el('span',c.label,grid);
   const tiles=[];
   const field=el('div',undefined,root);field.className='field';
@@ -27,7 +28,7 @@ function render(root,board,s,act) {
     board.columns.forEach((column,c)=>{
       const i=r*3+c, b=button(places.find(p=>p.name===s.values[i])?.short ?? '+',()=>pick(i),grid);
       b.setAttribute('aria-label',row.label+' × '+column.label+' · '+(s.values[i]??'vacía'));
-      if(s.values[i])b.className='filled';
+      if(s.values[i]){b.className='filled'; b.prepend(outline(s.values[i]));}
       b.disabled=s.end; tiles.push(b);
     });
   });

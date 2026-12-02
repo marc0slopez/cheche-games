@@ -19,6 +19,7 @@ function render({target,cells},state) {
     tile.classList.toggle('open',cells.slice(0,count).includes(i));
     $('cover').append(tile);
   }
+  document.querySelectorAll('.reveal-track i').forEach((marker, i) => marker.classList.toggle('revealed', i < count));
   $('progress').textContent = count+'/6 partes visibles · '+state.guesses.length+'/6 intentos';
   $('flag').setAttribute('aria-label',state.finished ? 'Bandera de '+target[0] : 'Bandera con '+count+' de 6 partes visibles');
   $('guess').disabled = $('submit').disabled = state.finished || !($('picture').complete && $('picture').naturalWidth);

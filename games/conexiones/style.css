@@ -6,3 +6,23 @@
 @media(max-width:400px) { button { min-height:44px; } }
 
 header span { color: #14658c; }
+
+/* Letterpress tiles, inked board, and a reading strip that stays with the puzzle. */
+.game-conexiones { background:#faf6eb; color:#142d40; }
+.game-conexiones main { max-width:790px; text-align:left; }
+.game-conexiones h1 { font:900 clamp(2.8rem,8.6vw,5.2rem)/1 Georgia,serif; letter-spacing:-.07em; }
+.game-conexiones .actions { justify-content:flex-start; }
+.game-conexiones .modes { display:inline-flex; margin:4px 12px 4px 0; }
+.game-conexiones #date { display:inline-block; font:700 .8rem monospace; color:#40505a; }
+.word-tray { background:#142d40; padding:clamp(9px,2vw,20px); border-radius:12px; box-shadow:inset 0 0 0 1px #142d40; }
+.game-conexiones #board { gap:clamp(4px,1vw,10px); }
+.game-conexiones .tile { background:#fff8e6; color:#172f40; border:1px solid #e0d6be; border-bottom:4px solid #b4ab92; border-radius:7px; min-height:clamp(62px,9vw,82px); padding:8px 5px; font-weight:780; line-height:1.12; font-size:clamp(.76rem,1.8vw,1.05rem); hyphens:auto; }
+.game-conexiones .tile[aria-pressed=true] { background:#ffca50; color:#152a39; border-color:#ffdd8e; border-bottom-color:#b87c18; box-shadow:inset 0 0 0 2px #393a2b; }
+.game-conexiones .tile:focus-visible { outline:3px solid #ff8f79; outline-offset:1px; }
+.game-conexiones .group { text-align:center; border-radius:6px; padding:8px 4px; }
+.board-reading { color:#eee8d6; display:flex; justify-content:space-between; gap:4px 14px; flex-wrap:wrap; padding-top:10px; font:600 .76rem/1.5 system-ui,sans-serif; }
+.game-conexiones #lives,.game-conexiones #selection { color:#fff3cf; margin:0; }
+.game-conexiones #status { min-height:1.35em; margin:.5rem 0; }
+.game-conexiones #submit { background:#ffca50; color:#142d40; border-color:#142d40; margin-left:auto; }
+.game-conexiones #submit:disabled { opacity:.66; }
+@media(max-width:400px) { .game-conexiones .actions { gap:4px; } .game-conexiones .actions button { font-size:.86rem; } }

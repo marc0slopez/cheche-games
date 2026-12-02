@@ -1,4 +1,106 @@
-*{box-sizing:border-box}body{margin:0;color:#162f3e;background:#edf4f5;font:1rem/1.45 system-ui,sans-serif}header,main{max-width:46rem;margin:auto;padding:1rem}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b6cad0}a{color:#075874}header a{font-weight:700}h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;letter-spacing:-.05em;margin:.7em 0 .15em}h2{font-size:1.45rem;line-height:1.2}p{margin:.6rem 0}nav,.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0}button,select{font:inherit;color:inherit;border-radius:.55rem;border:1px solid #94abb4;background:white;padding:.6rem .8rem;min-height:44px;max-width:100%}button{font-weight:650;cursor:pointer}button:hover:not(:disabled){background:#dcebf0}button[aria-pressed=true],button.primary{background:#14566a;color:white}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bd5b10;outline-offset:2px}button:disabled{cursor:default;background:#e9eeee;color:#4f6067}#board{background:white;padding:clamp(.65rem,2.7vw,1.3rem);border-radius:1rem;border:1px solid #c1d4d7;margin-top:.8rem}#status{min-height:1.5rem;font-weight:650}details{margin:1rem 0}summary{cursor:pointer;font-weight:650}#date{font-variant-numeric:tabular-nums}.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}.choices button{font-size:.9rem}.matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.25rem;align-items:stretch;margin:1rem 0}.matrix button,.matrix span{min-width:0;padding:.35rem;overflow-wrap:anywhere;align-content:center;text-align:center}.matrix span{font-weight:650;font-size:.84rem}.matrix button{min-height:4.2rem;font-size:.85rem}.matrix button[aria-pressed=true]{background:#14566a}.matrix button.filled{border:2px solid #288275;background:#dbf3eb;color:#17473f}.matrix button.filled[aria-pressed=true]{outline:3px solid #14566a}.score{font-weight:700;color:#175c64}.history{padding-left:1.4rem}.history li{padding:.25rem 0}.clue{border-left:4px solid #26968c;padding:.55rem .8rem;background:#edf8f5}.field{display:grid;gap:.45rem;justify-items:start}.field select{width:100%}.choices button:disabled{opacity:.65}.current{font-size:1.8rem;font-weight:750;margin:.3rem 0}.outcome{padding:.8rem;background:#e2f3eb;border-radius:.5rem}footer{margin:1.2rem 0;font-size:.85rem;color:#415d65}[hidden]{display:none!important}@media(max-width:450px){.choices{grid-template-columns:repeat(2,minmax(0,1fr))}.matrix span{font-size:.75rem}.matrix button{font-size:.78rem}main{padding:.7rem}}
-input{font:inherit;color:inherit;padding:.6rem .75rem;min-height:44px;max-width:100%;width:100%;border:1px solid #94abb4;border-radius:.55rem}input:focus-visible{outline:3px solid #bd5b10;outline-offset:2px}.field form{width:100%}
-button[aria-pressed=true]:hover:not(:disabled){background:#104555;color:white}
-@media(max-width:450px){.matrix{grid-template-columns:.82fr repeat(3,minmax(0,1fr));gap:.2rem}.matrix button{padding:.2rem .1rem;font-size:.78rem}}
+* { box-sizing: border-box }
+:root { --ink:#142d40; --paper:#fffcf2; --yellow:#ffca50; --coral:#ec795f; --line:#bdbaaa; --navy-muted:#405462 }
+body.atlas-game {
+  margin:0; color:var(--ink); background:#f8f5e9;
+  font:1rem/1.45 "DM Sans",system-ui,sans-serif;
+}
+.atlas-game header,.atlas-game main { max-width:48rem; margin:auto; padding:1rem 1.25rem }
+.atlas-game header { display:flex; align-items:center; justify-content:space-between; border-bottom:2px solid var(--ink) }
+.atlas-game a { color:#16495c; text-underline-offset:.18em }
+.atlas-game header a { font-weight:800; text-decoration:none }
+#date,.card-caption,.score,.axis-corner,.history b { font-family:"IBM Plex Mono",ui-monospace,monospace }
+#date { font-size:.82rem }
+.masthead h1 {
+  margin:.25em 0 .08em; color:var(--ink); font-family:"Archivo Black",system-ui,sans-serif;
+  font-size:clamp(2.7rem,8vw,4.6rem); line-height:1; font-weight:950; letter-spacing:-.065em;
+}
+.masthead p { font-size:1rem; max-width:42rem; margin:.45rem 0 .9rem; color:var(--navy-muted) }
+.atlas-game h2,.atlas-game h3 { color:var(--ink); line-height:1.14; letter-spacing:-.035em; font-weight:850 }
+.atlas-game h2 { margin:.85rem 0 .55rem; font-size:clamp(1.4rem,5vw,2rem) }
+.atlas-game h3 { font-size:1.05rem; margin:1rem 0 .6rem }
+.atlas-game p { margin:.5rem 0 }
+.modebar { display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:.55rem; margin:1rem 0 }
+.modebar nav { display:inline-flex; gap:.15rem; padding:.15rem; border:1px solid var(--ink); border-radius:2rem; background:var(--paper) }
+.atlas-game .modebar nav button { border:0; border-radius:2rem; font-weight:800; min-height:40px; padding:.38rem .85rem; background:transparent }
+.atlas-game .modebar nav button[aria-pressed=true] { background:var(--ink); color:white }
+.modebar details { margin:.36rem 0; max-width:100% }
+.modebar details[open] { flex-basis:100% }
+.atlas-game summary { cursor:pointer; font-weight:700; text-decoration:underline; text-underline-offset:.17em; padding:.25rem 0 }
+#board {
+  border:2px solid var(--ink); border-radius:1.05rem; padding:clamp(.8rem,3vw,1.6rem);
+  background:var(--paper); box-shadow:4px 5px 0 #142d40;
+}
+.atlas-game button,.atlas-game input {
+  color:var(--ink); background:#fffef9; font:inherit; font-weight:700;
+  border:1.5px solid var(--ink); border-radius:.55rem; min-height:44px; max-width:100%; padding:.55rem .8rem;
+}
+.atlas-game button { cursor:pointer }
+.atlas-game button:hover:not(:disabled) { background:#ffe5a0 }
+.atlas-game button:focus-visible,.atlas-game :is(input,summary,a):focus-visible { outline:3px solid #ad400f; outline-offset:3px }
+.atlas-game button:disabled { cursor:default }
+.score {
+  color:var(--ink); font-weight:750; font-size:.86rem; padding-bottom:.65rem;
+  border-bottom:1px dashed var(--line); margin:0 0 .8rem!important; font-variant-numeric:tabular-nums;
+}
+.field { display:grid; gap:.45rem; align-items:end }
+form.field { grid-template-columns:minmax(0,1fr) auto; align-items:end }
+.field label { grid-column:1/-1; font-weight:750 }
+.field input { min-width:0; width:100%; font-weight:450; background:white }
+.field button[type=submit],#share { background:var(--yellow); box-shadow:1.5px 2px 0 var(--ink) }
+.actions { display:flex; gap:.5rem; flex-wrap:wrap }
+#status { margin:1rem 0 .75rem; font-weight:650 }
+#status:empty { display:none }
+.atlas-game footer { margin:1.3rem 0; padding:.85rem 0; border-top:1px solid #c9c5b5; font-size:.8rem; color:var(--navy-muted) }
+.atlas-game [hidden] { display:none!important }
+.matrix { display:grid; grid-template-columns:.94fr repeat(3,minmax(0,1fr)); gap:.35rem; margin:.8rem 0 1rem }
+.matrix > span,.matrix > button { min-width:0; overflow-wrap:anywhere; text-align:center; align-content:center }
+.matrix > span { min-height:3.25rem; padding:.45rem; color:var(--ink); font-size:.82rem; font-weight:750; line-height:1.2; background:#eee9d7; border-radius:.4rem }
+.matrix > span.axis-corner { background:var(--ink); color:white; text-transform:uppercase; font-size:.75rem; letter-spacing:.05em }
+.atlas-game .matrix button {
+  position:relative; overflow:hidden; padding:.45rem .25rem; min-height:5.4rem; line-height:1.18;
+  background-color:white; background-image:radial-gradient(#dedaca 1px,transparent 1px); background-size:9px 9px;
+  border:1px solid #9d9c90; font-size:1.35rem; color:#50626a;
+}
+.atlas-game .matrix button[aria-pressed=true] { background:var(--yellow); color:var(--ink); border:2px solid var(--ink) }
+.atlas-game .matrix button.filled { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.1rem; color:var(--ink); background:#c8e3d1; font-size:.84rem }
+.matrix .atlas-outline { width:2.75rem; height:2rem; fill:#22615b }
+.grilla #board > .field { background:#f3eedc; padding:.8rem; border-radius:.65rem }
+.grilla #board > .field:empty { display:none }
+.province-card {
+  position:relative; display:grid; grid-template-columns:minmax(0,1fr) 34%; gap:.65rem; align-items:center;
+  overflow:hidden; isolation:isolate; padding:.85rem 1.1rem; border:1.5px solid var(--ink); border-radius:.7rem;
+  background-color:var(--yellow); background-image:linear-gradient(90deg,transparent 97%,#142d4015 97%),linear-gradient(0deg,transparent 97%,#142d4015 97%);background-size:24px 24px;
+}
+.card-caption { font-size:.75rem; font-weight:750; text-transform:uppercase; letter-spacing:.05em }
+.province-card .current { font-size:clamp(1.9rem,5vw,3.5rem); margin:.25rem 0; overflow-wrap:break-word }
+.province-card .atlas-outline { display:block; width:100%; height:clamp(6rem,16vw,9rem); fill:var(--ink); filter:drop-shadow(3px 3px 0 #fff5ce) }
+.choices { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.45rem }
+.atlas-game .choices button { display:flex; align-items:center; justify-content:space-between; gap:.4rem; line-height:1.2; min-height:3.8rem; padding:.65rem; text-align:left; font-size:.9rem }
+.atlas-game .choices button:disabled { color:#515e64; border-style:dashed; border-color:#aaa79a; background:#eeeae0 }
+.metric-mark { flex:0 0 auto; border:.12rem solid currentColor; width:.55rem;height:.55rem; transform:rotate(45deg); border-width:.13rem .13rem 0 0 }
+.choices button:disabled .metric-mark { transform:rotate(45deg); border-width:0 .13rem .13rem 0; height:.7rem; width:.4rem }
+.history {padding:0; list-style:none; border-top:1px solid var(--line)}
+.history li { padding:.6rem 0; border-bottom:1px solid var(--line); font-size:.9rem }
+.geoarg .history li { display:flex; align-items:center; justify-content:space-between; gap:.6rem }
+.history :is(strong,span) { display:block }
+.history b { white-space:nowrap; font-size:.78rem; background:#ffdcb9; border-radius:.4rem; padding:.3rem .45rem }
+.outcome { background:#d5e9d6; padding:.8rem; font-weight:700; border-left:4px solid #41765a }
+.provinciale .province-card { background-color:#ffbeaa }
+.clue-list { list-style:none; padding:0; margin:.8rem 0 1rem; display:grid; gap:.4rem }
+.clue { border:1px solid #bfbaaa; border-left:5px solid #b95943; padding:.65rem .85rem; border-radius:.5rem; background:#ffebdf }
+.clue .card-caption { color:#763b2e }
+.clue p { font-weight:650; font-size:1.05rem; margin:.2rem 0 }
+.provinciale .choices { grid-template-columns:repeat(2,minmax(0,1fr)) }
+@media(max-width:480px) {
+  .atlas-game header,.atlas-game main { padding:.75rem }
+  .choices {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .matrix {gap:.24rem;grid-template-columns:.85fr repeat(3,minmax(0,1fr))}
+  .matrix > span {font-size:.74rem; padding:.25rem}
+  .atlas-game .matrix button {min-height:3.6rem}
+  .atlas-game .matrix button.filled {font-size:.75rem;padding:.25rem .06rem}
+  .matrix .atlas-outline {width:2rem;height:1.45rem}
+  .province-card {padding:.7rem;grid-template-columns:minmax(0,1fr) 32%}
+  .province-card .current{font-size:1.8rem}
+  form.field {grid-template-columns:1fr}
+  .atlas-game .choices button {font-size:.83rem}
+}

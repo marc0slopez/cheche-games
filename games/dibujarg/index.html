@@ -5,99 +5,155 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>DibujARG · Cheche Games</title>
     <link rel="stylesheet" href="../visual.css" />
-    <link rel="stylesheet" href="style.css" />
+      <link rel="stylesheet" href="../../assets/arcade.css" />
   </head>
-  <body>
-    <header><a href="../../">cheche games</a><a href="../../">Todos los juegos</a></header>
+  <body class="dibujarg">
+    <header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
     <main>
-      <h1>DibujARG</h1>
-      <p class="intro">Dibujá una jurisdicción argentina de memoria y compará los contornos.</p>
-      <div class="tabs">
-        <button id="daily">Diario</button><button id="practice">Práctica</button>
+      <div class="hero">
+        <div>
+          <h1>DibujARG</h1>
+          <p class="intro">Dibujá una jurisdicción argentina de memoria y compará los contornos.</p>
+        </div>
+        <div class="edition-control">
+          <p id="edition"></p>
+          <div class="tabs" aria-label="Modo de juego">
+            <button id="daily">Diario</button><button id="practice">Práctica</button>
+          </div>
+        </div>
       </div>
-      <section class="panel">
-        <p id="edition"></p>
-        <h2 id="target"></h2>
-        <details>
-          <summary>Cómo jugar</summary>
-          <p>
-            Arrastrá para dibujar su perímetro con el norte arriba. Al levantar el dedo, el trazo se
-            cierra. Podés agregar islas con otro trazo o deshacer. Centraremos ambas figuras a la
-            misma escala de encuadre para comparar su superficie compartida, de 0 a 100 %. El
-            desafío se supera desde el 60 %.
-          </p>
-        </details>
-        <section id="editor">
-          <svg
-            class="stage"
-            id="pad"
-            viewBox="0 0 300 300"
-            tabindex="0"
-            role="group"
-            aria-label="Lienzo de dibujo. Flechas para mover el cursor, espacio para agregar vértices, Enter para cerrar."
-            aria-describedby="keyboard-help"
-          >
-            <defs>
-              <pattern id="paper" width="25" height="25" patternUnits="userSpaceOnUse">
-                <path d="M25 0H0V25" fill="none" stroke="#d0d7cb" />
-              </pattern>
-            </defs>
-            <rect width="300" height="300" fill="url(#paper)" />
-            <path id="ink" fill="#147a7440" stroke="#12564d" stroke-width="2" fill-rule="evenodd" />
-            <path id="live" fill="none" stroke="#12564d" stroke-width="2" />
-            <g id="cross" visibility="hidden" stroke="#aa3c1b" stroke-width="2">
-              <path d="M-7 0H7M0 -7V7" />
-            </g>
-          </svg>
-          <details>
-            <summary>Dibujar con teclado</summary>
-            <p id="keyboard-help">
-              Usá Tab hasta el lienzo. Mové el cursor con flechas (5 unidades), o Mayús y flechas
-              (20). Espacio marca un vértice. Enter cierra el trazo con al menos tres vértices.
-              Escape descarta el trazo abierto. El lienzo mide 300 por 300.
-            </p>
-          </details>
-          <div class="actions">
-            <button id="undo">Deshacer trazo</button><button id="clear">Borrar</button
-            ><button id="submit" class="primary">Comparar dibujo</button>
+      <section class="cart-table">
+        <div class="target-line"><h2 id="target"></h2></div>
+        <section id="editor" class="workbench">
+          <div class="drawing-frame">
+            <span class="ruler-x" aria-hidden="true"></span
+            ><span class="ruler-y" aria-hidden="true"></span
+            ><svg
+              class="stage"
+              id="pad"
+              viewBox="0 0 300 300"
+              tabindex="0"
+              role="group"
+              aria-label="Lienzo de dibujo. Flechas para mover el cursor, espacio para agregar vértices, Enter para cerrar."
+              aria-describedby="keyboard-help"
+            >
+              <defs>
+                <symbol id="north" viewBox="0 0 20 32">
+                  <text
+                    x="10"
+                    y="7"
+                    text-anchor="middle"
+                    font-family="sans-serif"
+                    font-size="7"
+                    font-weight="700"
+                    fill="#304951"
+                  >
+                    N
+                  </text>
+                  <path d="M10 10 L16 29 L10 25 Z" fill="#ed8b66" />
+                  <path d="M10 10 L10 25 L4 29 Z" fill="#142d40" />
+                </symbol>
+                <pattern id="paper" width="25" height="25" patternUnits="userSpaceOnUse">
+                  <path d="M25 0H0V25" fill="none" stroke="#b8c4bc" stroke-width=".65" />
+                  <circle r="1.1" fill="#9dada5" />
+                </pattern>
+              </defs>
+              <rect width="300" height="300" fill="#fffcf1" />
+              <rect width="300" height="300" fill="url(#paper)" />
+              <path
+                d="M0 150H300M150 0V300"
+                stroke="#9daba7"
+                stroke-width=".65"
+                stroke-dasharray="3 4"
+              />
+              <use href="#north" x="270" y="9" width="18" height="29" aria-hidden="true" />
+              <path
+                id="ink"
+                fill="#5b9d9b66"
+                stroke="#185659"
+                stroke-width="2.2"
+                fill-rule="evenodd"
+              />
+              <path id="live" fill="none" stroke="#185659" stroke-width="2.2" />
+              <g id="cross" visibility="hidden" stroke="#b34528" stroke-width="2">
+                <path d="M-7 0H7M0 -7V7" />
+              </g>
+            </svg>
+          </div>
+          <div class="control-panel">
+            <h3>Tu croquis</h3>
+            <p>Trazá el contorno con el norte arriba. Al levantar el dedo se cierra la figura.</p>
+            <div class="draw-tools">
+              <button id="undo"><span aria-hidden="true">↶</span> Deshacer trazo</button
+              ><button id="clear">Borrar</button>
+            </div>
+            <button id="submit" class="primary submit-answer">
+              Comparar dibujo <span aria-hidden="true">→</span>
+            </button>
+            <p id="stroke-count"></p>
+            <div class="help">
+              <details>
+                <summary>Cómo jugar</summary>
+                <p>
+                  Arrastrá para dibujar su perímetro con el norte arriba. Al levantar el dedo, el
+                  trazo se cierra. Podés agregar islas con otro trazo o deshacer. Centraremos ambas
+                  figuras a la misma escala de encuadre para comparar su superficie compartida, de 0
+                  a 100 %. El desafío se supera desde el 60 %.
+                </p>
+              </details>
+              <details>
+                <summary>Dibujar con teclado</summary>
+                <p id="keyboard-help">
+                  Usá Tab hasta el lienzo. Mové el cursor con flechas (5 unidades), o Mayús y
+                  flechas (20). Espacio marca un vértice. Enter cierra el trazo con al menos tres
+                  vértices. Escape descarta el trazo abierto. El lienzo mide 300 por 300.
+                </p>
+              </details>
+            </div>
           </div>
         </section>
-        <section id="result" hidden>
-          <h2 id="score"></h2>
-          <p id="verdict"></p>
-          <svg
-            class="stage"
-            id="comparison"
-            viewBox="-5 -5 110 110"
-            role="img"
-            aria-label="Superposición del dibujo y del contorno geográfico"
-          >
-            <path
-              id="official"
-              fill="#ebaa4960"
-              stroke="#98580a"
-              stroke-width="1"
-              stroke-dasharray="2 1"
-              fill-rule="evenodd"
-            />
-            <path
-              id="mine"
-              fill="#267d7775"
-              stroke="#075f5c"
-              stroke-width=".8"
-              fill-rule="evenodd"
-            />
-          </svg>
-          <div class="actions">
-            <button id="show-mine" aria-pressed="true">Tu dibujo · línea continua</button
-            ><button id="show-official" aria-pressed="true">Referencia · línea punteada</button>
+        <section id="result" class="workbench" hidden>
+          <div class="drawing-frame">
+            <span class="ruler-x" aria-hidden="true"></span
+            ><span class="ruler-y" aria-hidden="true"></span
+            ><svg
+              class="stage"
+              id="comparison"
+              viewbox="-5 -5 110 110"
+              role="img"
+              aria-label="Superposición del dibujo y del contorno geográfico"
+            >
+              <path
+                id="official"
+                fill="#ffaf6f66"
+                stroke="#8a450e"
+                stroke-width="1"
+                stroke-dasharray="2 1"
+                fill-rule="evenodd"
+              ></path>
+              <path
+                id="mine"
+                fill="#37868277"
+                stroke="#075f5c"
+                stroke-width=".8"
+                fill-rule="evenodd"
+              ></path>
+            </svg>
           </div>
-          <p>
-            El porcentaje compara el área compartida con toda el área cubierta por ambas figuras. Se
-            conservan las proporciones y la orientación.
-          </p>
-          <div class="actions">
-            <button id="share">Compartir resultado</button><button id="again">Otra práctica</button>
+          <div class="control-panel">
+            <h2 id="score"></h2>
+            <p id="verdict"></p>
+            <div class="overlay-keys">
+              <button id="show-mine" aria-pressed="true">Tu dibujo · línea continua</button
+              ><button id="show-official" aria-pressed="true">Referencia · línea punteada</button>
+            </div>
+            <p class="measure-note">
+              El porcentaje compara el área compartida con toda el área cubierta por ambas figuras.
+            </p>
+            <div class="actions">
+              <button id="share" class="primary">Compartir resultado</button
+              ><button id="again">Otra práctica</button>
+            </div>
           </div>
         </section>
         <p id="status" role="status"></p>

@@ -1,7 +1,41 @@
 <!doctype html>
-<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LocalidARG · Cheche Games</title><link rel="stylesheet" href="../cultura-compartida/style.css"></head>
-<body><header><a href="../../">Cheche Games</a><a href="../../">← Todos los juegos</a></header><main>
-<h1>LocalidARG</h1><p>Ubicá una localidad argentina siguiendo sus pistas.</p><nav aria-label="Modalidad"><button id="daily">Diario</button><button id="practice">Práctica</button></nav>
-<details><summary>Cómo jugar</summary><p>Tenés seis intentos. Cada uno de los dos primeros errores abre una pista nueva. Las pistas anteriores quedan visibles. Los alias y las respuestas sin tildes también valen.</p></details><section class="panel" aria-label="Partida">
-<p class="meta" id="edition"></p><div id="cue" class="cue"></div><ol id="hints" class="hints"></ol><button type="button" id="hint" hidden></button><form id="form"><label for="answer">Localidad</label><input id="answer" list="options" autocomplete="off" placeholder="Escribí o buscá en la lista"><datalist id="options"></datalist><button class="primary" type="submit">Confirmar</button></form><ol class="log" id="log" aria-label="Intentos anteriores"></ol><p id="status" class="status" role="status" aria-live="polite"></p><section id="end" hidden><div class="result" id="result"></div><div class="actions"><button id="share">Compartir resultado</button><button id="another">Otra práctica</button></div></section>
-</section></main><footer><a href="FUENTES.md">Fuentes geográficas y editoriales</a></footer><script type="module" src="app.js"></script></body></html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LocalidARG · Cheche Games</title>
+<link rel="stylesheet" href="../cultura-compartida/style.css">
+<link rel="stylesheet" href="../../assets/arcade.css">
+</head>
+<body class="localidarg">
+<header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header><main class="game-page">
+<div class="intro">
+<div class="title-line">
+<span class="game-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="16" cy="15" r="12"></circle><path d="m21 9-3 10-8 3 4-10zM16 1v4m0 20v4M2 15h4m20 0h4"></path></svg></span><h1>LocalidARG</h1>
+</div>
+<p>Ubicá una localidad argentina siguiendo sus pistas.</p>
+</div>
+<div class="game-tools">
+<nav aria-label="Modalidad"><button id="daily">Diario</button><button id="practice">Práctica</button></nav>
+<details><summary>Cómo jugar</summary><p>Tenés seis intentos. Cada uno de los dos primeros errores abre una pista nueva. Las pistas anteriores quedan visibles. Los alias y las respuestas sin tildes también valen.</p></details>
+</div>
+<section class="panel" aria-label="Partida">
+<p class="meta" id="edition"></p>
+<div class="stage">
+<div id="cue" class="cue"></div>
+<ol id="hints" class="hints"></ol>
+<button type="button" id="hint" hidden></button>
+</div>
+<div class="console">
+<form id="form">
+<label for="answer">Localidad</label><input id="answer" list="options" autocomplete="off" placeholder="Escribí o buscá en la lista"><datalist id="options"></datalist><button class="primary" type="submit">Confirmar</button>
+</form>
+<ol class="log" id="log" aria-label="Intentos anteriores"></ol>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<section id="end" hidden><div class="result" id="result"></div>
+<div class="actions">
+<button id="share">Compartir resultado</button><button id="another">Otra práctica</button>
+</div></section>
+</div></section></main><footer><a href="FUENTES.md">Fuentes geográficas y editoriales</a></footer><script type="module" src="app.js"></script>
+</body>
+</html>

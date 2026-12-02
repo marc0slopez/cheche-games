@@ -11,6 +11,8 @@ Ejecutar `python -m http.server 8000` en la raíz del repositorio y abrir <http:
 - [Argentle y Conexiones, criterios y revisión editorial](docs/auditoria-ux.md)
 - [Especificaciones individuales del catálogo](docs/especificaciones-catalogo.md)
 - [Pruebas de Argentle y Conexiones](docs/qa/acceptance.md)
+- [Comparación de diseño con YENDLE y Teuteuf](docs/qa/diseno.md)
+- [Comparación visual antes y después](docs/qa/redisenio-visual.md)
 - [Pruebas del catálogo y capturas](docs/qa/catalogo.md)
 - [Regresión de YENDLE, CABA y GBA](docs/qa/yendle.md)
 - [Verificación cartográfica](docs/qa/cartografia.md)

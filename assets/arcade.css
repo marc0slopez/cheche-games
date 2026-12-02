@@ -1,0 +1,29 @@
+@font-face{font-family:Cheche Display;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Cheche Sans;src:url(fonts/dm-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Cheche Sans;src:url(fonts/dm-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--cheche-ink:#142d40;--cheche-paper:#faf6eb;--cheche-sun:#ffca50;--cheche-display:'Cheche Display','Arial Narrow',sans-serif;--cheche-sans:'Cheche Sans',system-ui,sans-serif}
+html body{font-family:var(--cheche-sans)}
+body main h1{font-family:var(--cheche-display);font-weight:800;letter-spacing:-.012em}
+body button,body input,body select{font-family:inherit}
+body :focus-visible{outline:3px solid #1887ae;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+html body header.arcade-nav{display:block;width:100%;max-width:none;height:auto;margin:0;padding:0;border:0;border-bottom:3px solid #ffca50;background:#142d40;color:#fff4da;border-radius:0;box-shadow:none}
+.arcade-nav .arcade-nav-inner{width:min(1180px,calc(100% - 72px));margin:auto;height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+html body .arcade-nav a{color:#fff4da;text-decoration:none}
+html body .arcade-nav a.arcade-brand{display:inline-flex;align-items:center;gap:9px;font:800 27px/1 var(--cheche-display);letter-spacing:.01em;text-transform:uppercase}
+html body .arcade-nav a.arcade-return,html body .arcade-nav span.arcade-edition{font:700 13px/1.2 var(--cheche-sans);color:#fff4da;letter-spacing:0}
+.arcade-nav a:hover{text-decoration:underline}
+html body main h1:first-of-type{font-family:var(--cheche-display);letter-spacing:-.015em;line-height:.98}
+@media(max-width:620px){.arcade-nav .arcade-nav-inner{height:44px;width:calc(100% - 24px)}html body .arcade-nav a.arcade-brand{font-size:23px}.arcade-brand img{width:20px;height:20px}}
+@media(max-width:620px){
+  main,main *{min-inline-size:0;overflow-wrap:anywhere}
+  main :is(.game-tools,.game-tools nav,.modebar nav,.draw-tools,.actions,.modes){flex-wrap:wrap;max-width:100%}
+  main .game-tools details{max-width:100%}
+  .dibujarg .draw-tools button{white-space:normal}
+  .atlas-game .choices button>span{min-width:0}
+  main button,main input,main select{max-width:100%}
+}
+@media(max-width:620px){
+  .edition-control #edition{white-space:normal}
+  .game-historiarg #timeline .moves{flex:0 0 44px}
+}

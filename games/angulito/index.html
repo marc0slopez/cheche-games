@@ -5,75 +5,151 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Angulito · Cheche Games</title>
     <link rel="stylesheet" href="../visual.css" />
+      <link rel="stylesheet" href="../../assets/arcade.css" />
   </head>
-  <body>
-    <header><a href="../../">cheche games</a><a href="../../">Todos los juegos</a></header>
+  <body class="angulito">
+    <header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
     <main>
-      <h1>Angulito</h1>
-      <p class="intro">Estimá en grados el ángulo marcado. Tenés cuatro intentos.</p>
-      <div class="tabs">
-        <button id="daily">Diario</button><button id="practice">Práctica</button>
-      </div>
-      <section class="panel">
-        <p id="edition"></p>
-        <details>
-          <summary>Cómo jugar</summary>
-          <p>
-            Leé el sector sombreado desde el rayo con un punto hasta el rayo con dos puntos, en
-            sentido antihorario. El desafío puede medir entre 1° y 359°. Ingresá un entero de 0 a
-            359. Ganás si acertás el grado exacto. El primer intento vale cuatro puntos y cada
-            intento posterior vale un punto menos. Un intento repetido o inválido conserva tus
-            turnos.
-          </p>
-        </details>
-        <svg
-          class="stage"
-          id="diagram"
-          viewBox="0 0 300 300"
-          role="img"
-          aria-label="Ángulo que hay que estimar"
-          aria-describedby="description"
-        >
-          <defs>
-            <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
-              <path d="M25 0H0V25" fill="none" stroke="#d8ddd0" stroke-width="1" />
-            </pattern>
-          </defs>
-          <rect width="300" height="300" fill="url(#grid)" />
-          <path id="sector" fill="#edb35d" stroke="#8f550f" stroke-width="2" />
-          <path id="rays" fill="none" stroke="#184a45" stroke-width="4" stroke-linecap="round" />
-          <g id="dots" fill="#184a45"></g>
-          <circle cx="150" cy="150" r="5" fill="#184a45" />
-        </svg>
-        <details>
-          <summary>Descripción de la figura</summary>
-          <p id="description"></p>
-        </details>
-        <form id="form" novalidate>
-          <label for="guess">Tu estimación (°)</label
-          ><input
-            id="guess"
-            type="number"
-            inputmode="numeric"
-            min="0"
-            max="359"
-            step="1"
-            autocomplete="off"
-            required
-          /><button type="button" id="minus" aria-label="Restar un grado">−</button
-          ><button type="button" id="plus" aria-label="Sumar un grado">+</button
-          ><button class="primary">Probar</button>
-        </form>
-        <p id="status" role="status"></p>
-        <p id="remaining"></p>
-        <ol id="history" aria-label="Intentos"></ol>
-        <section id="result" hidden>
-          <h2 id="answer"></h2>
-          <p id="score"></p>
-          <div class="actions">
-            <button id="share">Compartir resultado</button><button id="again">Otra práctica</button>
+      <div class="hero">
+        <div>
+          <h1>Angulito</h1>
+          <p class="intro">Estimá en grados el ángulo marcado. Tenés cuatro intentos.</p>
+        </div>
+        <div class="edition-control">
+          <p id="edition"></p>
+          <div class="tabs" aria-label="Modo de juego">
+            <button id="daily">Diario</button><button id="practice">Práctica</button>
           </div>
-        </section>
+        </div>
+      </div>
+      <section class="workbench">
+        <div class="angle-instrument">
+          <div class="instrument protractor">
+            <i class="screws" aria-hidden="true"></i
+            ><svg
+              class="stage"
+              id="diagram"
+              viewBox="0 0 300 300"
+              role="img"
+              aria-label="Ángulo que hay que estimar"
+              aria-describedby="description"
+            >
+              <defs>
+                <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+                  <path d="M12 0H0V12" fill="none" stroke="#344957" stroke-width=".45" />
+                </pattern>
+                <radialGradient id="plate">
+                  <stop stop-color="#2a4756" />
+                  <stop offset="1" stop-color="#1b3548" />
+                </radialGradient>
+              </defs>
+              <circle cx="150" cy="150" r="140" fill="#0f2332" stroke="#5b7180" stroke-width="1" />
+              <circle
+                cx="150"
+                cy="150"
+                r="134"
+                fill="url(#plate)"
+                stroke="#7c8e96"
+                stroke-width=".4"
+              />
+              <circle
+                cx="150"
+                cy="150"
+                r="118"
+                fill="url(#grid)"
+                stroke="#56707c"
+                stroke-width=".5"
+              />
+              <path
+                d="M150.0 20.0L150.0 28.0 M163.6 20.7L163.3 23.7 M177.0 22.8L176.4 25.8 M190.2 26.4L189.2 29.2 M202.9 31.2L201.7 34.0 M215.0 37.4L211.0 44.3 M226.4 44.8L224.6 47.3 M237.0 53.4L235.0 55.6 M246.6 63.0L244.4 65.0 M255.2 73.6L252.7 75.4 M262.6 85.0L255.7 89.0 M268.8 97.1L266.0 98.3 M273.6 109.8L270.8 110.8 M277.2 123.0L274.2 123.6 M279.3 136.4L276.3 136.7 M280.0 150.0L272.0 150.0 M279.3 163.6L276.3 163.3 M277.2 177.0L274.2 176.4 M273.6 190.2L270.8 189.2 M268.8 202.9L266.0 201.7 M262.6 215.0L255.7 211.0 M255.2 226.4L252.7 224.6 M246.6 237.0L244.4 235.0 M237.0 246.6L235.0 244.4 M226.4 255.2L224.6 252.7 M215.0 262.6L211.0 255.7 M202.9 268.8L201.7 266.0 M190.2 273.6L189.2 270.8 M177.0 277.2L176.4 274.2 M163.6 279.3L163.3 276.3 M150.0 280.0L150.0 272.0 M136.4 279.3L136.7 276.3 M123.0 277.2L123.6 274.2 M109.8 273.6L110.8 270.8 M97.1 268.8L98.3 266.0 M85.0 262.6L89.0 255.7 M73.6 255.2L75.4 252.7 M63.0 246.6L65.0 244.4 M53.4 237.0L55.6 235.0 M44.8 226.4L47.3 224.6 M37.4 215.0L44.3 211.0 M31.2 202.9L34.0 201.7 M26.4 190.2L29.2 189.2 M22.8 177.0L25.8 176.4 M20.7 163.6L23.7 163.3 M20.0 150.0L28.0 150.0 M20.7 136.4L23.7 136.7 M22.8 123.0L25.8 123.6 M26.4 109.8L29.2 110.8 M31.2 97.1L34.0 98.3 M37.4 85.0L44.3 89.0 M44.8 73.6L47.3 75.4 M53.4 63.0L55.6 65.0 M63.0 53.4L65.0 55.6 M73.6 44.8L75.4 47.3 M85.0 37.4L89.0 44.3 M97.1 31.2L98.3 34.0 M109.8 26.4L110.8 29.2 M123.0 22.8L123.6 25.8 M136.4 20.7L136.7 23.7"
+                stroke="#b9c7c9"
+                stroke-width=".9"
+                fill="none"
+              />
+              <circle
+                cx="150"
+                cy="150"
+                r="76"
+                fill="none"
+                stroke="#4c6875"
+                stroke-width=".6"
+                stroke-dasharray="2 4"
+              />
+              <path
+                d="M31 150H269M150 31V269"
+                stroke="#73838a"
+                stroke-width=".5"
+                stroke-dasharray="2 4"
+              />
+              <path id="sector" fill="#eb8258" stroke="#ffb48a" stroke-width="1.3" />
+              <path
+                id="rays"
+                fill="none"
+                stroke="#ffce65"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <g id="dots" fill="#142d40" stroke="#ffce65" stroke-width="2.3"></g>
+              <circle cx="150" cy="150" r="6" fill="#152e40" stroke="#ffce65" stroke-width="2.3" />
+              <circle cx="150" cy="150" r="1.6" fill="#ffce65" />
+            </svg>
+          </div>
+          <div class="figure-caption">
+            <span class="sector-key"></span>Sector a estimar
+            <span class="caption-end">↺ Antihorario</span>
+          </div>
+        </div>
+        <div class="control-panel">
+          <form id="form" novalidate>
+            <label for="guess">Tu estimación</label>
+            <div class="numeric-control">
+              <button type="button" id="minus" aria-label="Restar un grado">−</button>
+              <div class="degree">
+                <input
+                  id="guess"
+                  type="number"
+                  inputmode="numeric"
+                  min="0"
+                  max="359"
+                  step="1"
+                  placeholder="0"
+                  autocomplete="off"
+                  required
+                /><span aria-hidden="true">°</span>
+              </div>
+              <button type="button" id="plus" aria-label="Sumar un grado">+</button>
+            </div>
+            <button class="primary submit-answer">Probar <span aria-hidden="true">↵</span></button>
+          </form>
+          <p id="remaining"></p>
+          <div id="attempt-meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <ol id="history" aria-label="Intentos"></ol>
+          <p id="status" role="status"></p>
+          <section id="result" hidden>
+            <h2 id="answer"></h2>
+            <p id="score"></p>
+            <div class="actions">
+              <button id="share" class="primary">Compartir resultado</button
+              ><button id="again">Otra práctica</button>
+            </div>
+          </section>
+          <div class="help">
+            <details>
+              <summary>Cómo jugar</summary>
+              <p>
+                Leé el sector sombreado desde el rayo con un punto hasta el rayo con dos puntos, en
+                sentido antihorario. El desafío puede medir entre 1° y 359°. Ingresá un entero de 0
+                a 359. Ganás si acertás el grado exacto. El primer intento vale cuatro puntos y cada
+                intento posterior vale un punto menos. Un intento repetido o inválido conserva tus
+                turnos.
+              </p>
+            </details>
+            <details>
+              <summary>Descripción de la figura</summary>
+              <p id="description"></p>
+            </details>
+          </div>
+        </div>
       </section>
     </main>
     <script type="module" src="app.js"></script>
