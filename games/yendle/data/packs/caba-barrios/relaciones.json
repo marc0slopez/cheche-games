@@ -1,0 +1,334 @@
+{
+  "agronomia": [
+    "parque_chas",
+    "paternal",
+    "villa_del_parque",
+    "villa_devoto",
+    "villa_pueyrredon"
+  ],
+  "almagro": [
+    "balvanera",
+    "boedo",
+    "caballito",
+    "palermo",
+    "recoleta",
+    "villa_crespo"
+  ],
+  "balvanera": [
+    "almagro",
+    "monserrat",
+    "recoleta",
+    "san_cristobal",
+    "san_nicolas"
+  ],
+  "barracas": [
+    "boca",
+    "constitucion",
+    "nueva_pompeya",
+    "parque_patricios",
+    "san_telmo"
+  ],
+  "belgrano": [
+    "coghlan",
+    "colegiales",
+    "nunez",
+    "palermo",
+    "villa_ortuzar",
+    "villa_urquiza"
+  ],
+  "boca": [
+    "barracas",
+    "puerto_madero",
+    "san_telmo"
+  ],
+  "boedo": [
+    "almagro",
+    "caballito",
+    "nueva_pompeya",
+    "parque_chacabuco",
+    "parque_patricios",
+    "san_cristobal"
+  ],
+  "caballito": [
+    "almagro",
+    "boedo",
+    "flores",
+    "parque_chacabuco",
+    "villa_crespo",
+    "villa_gral_mitre"
+  ],
+  "chacarita": [
+    "colegiales",
+    "palermo",
+    "paternal",
+    "villa_crespo",
+    "villa_ortuzar"
+  ],
+  "coghlan": [
+    "belgrano",
+    "nunez",
+    "saavedra",
+    "villa_urquiza"
+  ],
+  "colegiales": [
+    "belgrano",
+    "chacarita",
+    "palermo",
+    "villa_ortuzar"
+  ],
+  "constitucion": [
+    "barracas",
+    "monserrat",
+    "parque_patricios",
+    "san_cristobal",
+    "san_telmo"
+  ],
+  "flores": [
+    "caballito",
+    "floresta",
+    "nueva_pompeya",
+    "parque_avellaneda",
+    "parque_chacabuco",
+    "villa_gral_mitre",
+    "villa_santa_rita",
+    "villa_soldati"
+  ],
+  "floresta": [
+    "flores",
+    "monte_castro",
+    "parque_avellaneda",
+    "velez_sarsfield",
+    "villa_santa_rita"
+  ],
+  "liniers": [
+    "mataderos",
+    "versalles",
+    "villa_luro"
+  ],
+  "mataderos": [
+    "liniers",
+    "parque_avellaneda",
+    "villa_lugano",
+    "villa_luro"
+  ],
+  "monserrat": [
+    "balvanera",
+    "constitucion",
+    "puerto_madero",
+    "san_nicolas",
+    "san_telmo"
+  ],
+  "monte_castro": [
+    "floresta",
+    "velez_sarsfield",
+    "versalles",
+    "villa_del_parque",
+    "villa_devoto",
+    "villa_luro",
+    "villa_real",
+    "villa_santa_rita"
+  ],
+  "nueva_pompeya": [
+    "barracas",
+    "boedo",
+    "flores",
+    "parque_chacabuco",
+    "parque_patricios",
+    "villa_soldati"
+  ],
+  "nunez": [
+    "belgrano",
+    "coghlan",
+    "saavedra"
+  ],
+  "palermo": [
+    "almagro",
+    "belgrano",
+    "chacarita",
+    "colegiales",
+    "recoleta",
+    "villa_crespo"
+  ],
+  "parque_avellaneda": [
+    "flores",
+    "floresta",
+    "mataderos",
+    "velez_sarsfield",
+    "villa_lugano",
+    "villa_luro",
+    "villa_soldati"
+  ],
+  "parque_chacabuco": [
+    "boedo",
+    "caballito",
+    "flores",
+    "nueva_pompeya"
+  ],
+  "parque_chas": [
+    "agronomia",
+    "paternal",
+    "villa_ortuzar",
+    "villa_urquiza"
+  ],
+  "parque_patricios": [
+    "barracas",
+    "boedo",
+    "constitucion",
+    "nueva_pompeya",
+    "san_cristobal"
+  ],
+  "paternal": [
+    "agronomia",
+    "chacarita",
+    "parque_chas",
+    "villa_crespo",
+    "villa_del_parque",
+    "villa_gral_mitre",
+    "villa_ortuzar"
+  ],
+  "puerto_madero": [
+    "boca",
+    "monserrat",
+    "retiro",
+    "san_nicolas",
+    "san_telmo"
+  ],
+  "recoleta": [
+    "almagro",
+    "balvanera",
+    "palermo",
+    "retiro",
+    "san_nicolas"
+  ],
+  "retiro": [
+    "puerto_madero",
+    "recoleta",
+    "san_nicolas"
+  ],
+  "saavedra": [
+    "coghlan",
+    "nunez",
+    "villa_pueyrredon",
+    "villa_urquiza"
+  ],
+  "san_cristobal": [
+    "balvanera",
+    "boedo",
+    "constitucion",
+    "parque_patricios"
+  ],
+  "san_nicolas": [
+    "balvanera",
+    "monserrat",
+    "puerto_madero",
+    "recoleta",
+    "retiro"
+  ],
+  "san_telmo": [
+    "barracas",
+    "boca",
+    "constitucion",
+    "monserrat",
+    "puerto_madero"
+  ],
+  "velez_sarsfield": [
+    "floresta",
+    "monte_castro",
+    "parque_avellaneda",
+    "villa_luro"
+  ],
+  "versalles": [
+    "liniers",
+    "monte_castro",
+    "villa_luro",
+    "villa_real"
+  ],
+  "villa_crespo": [
+    "almagro",
+    "caballito",
+    "chacarita",
+    "palermo",
+    "paternal"
+  ],
+  "villa_del_parque": [
+    "agronomia",
+    "monte_castro",
+    "paternal",
+    "villa_devoto",
+    "villa_gral_mitre",
+    "villa_santa_rita"
+  ],
+  "villa_devoto": [
+    "agronomia",
+    "monte_castro",
+    "villa_del_parque",
+    "villa_pueyrredon",
+    "villa_real"
+  ],
+  "villa_gral_mitre": [
+    "caballito",
+    "flores",
+    "paternal",
+    "villa_del_parque",
+    "villa_santa_rita"
+  ],
+  "villa_lugano": [
+    "mataderos",
+    "parque_avellaneda",
+    "villa_riachuelo",
+    "villa_soldati"
+  ],
+  "villa_luro": [
+    "liniers",
+    "mataderos",
+    "monte_castro",
+    "parque_avellaneda",
+    "velez_sarsfield",
+    "versalles"
+  ],
+  "villa_ortuzar": [
+    "belgrano",
+    "chacarita",
+    "colegiales",
+    "parque_chas",
+    "paternal",
+    "villa_urquiza"
+  ],
+  "villa_pueyrredon": [
+    "agronomia",
+    "saavedra",
+    "villa_devoto",
+    "villa_urquiza"
+  ],
+  "villa_real": [
+    "monte_castro",
+    "versalles",
+    "villa_devoto"
+  ],
+  "villa_riachuelo": [
+    "villa_lugano",
+    "villa_soldati"
+  ],
+  "villa_santa_rita": [
+    "flores",
+    "floresta",
+    "monte_castro",
+    "villa_del_parque",
+    "villa_gral_mitre"
+  ],
+  "villa_soldati": [
+    "flores",
+    "nueva_pompeya",
+    "parque_avellaneda",
+    "villa_lugano",
+    "villa_riachuelo"
+  ],
+  "villa_urquiza": [
+    "belgrano",
+    "coghlan",
+    "parque_chas",
+    "saavedra",
+    "villa_ortuzar",
+    "villa_pueyrredon"
+  ]
+}

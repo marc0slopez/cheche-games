@@ -15,13 +15,26 @@ class Accessibility(BrowserGame):
         expect(cards).to_have_count(13)
         destinations = cards.evaluate_all("items=>items.map(a=>a.href)")
         local = [url for url in destinations if url.startswith(self.url)]
-        self.assertEqual(len(local), 12)
+        self.assertEqual(len(local), 13)
         screens = [('portada clara',self.url),('portada oscura',self.url)]
         screens.extend((url.removesuffix('/').split('/')[-1],url) for url in local)
+        yendle = self.url + "games/yendle/"
+        screens.extend((("YENDLE con ayuda", yendle),
+                        ("YENDLE partida", yendle + "yendle.html?p=caba-barrios&daily=1")))
         for label, url in screens:
             with self.subTest(screen=label):
                 self.p.goto(url)
-                expect(self.loc('h1').first).to_be_visible()
+                if label == "YENDLE partida":
+                    expect(self.loc("#mapa .barrio-path").first).to_be_attached()
+                    if self.loc("#tutorial-close-btn").is_visible():
+                        self.loc("#tutorial-close-btn").click()
+                else:
+                    expect(self.loc("h1").first).to_be_visible()
+                if label == "YENDLE con ayuda":
+                    self.loc("#home-help-btn").click()
+                    expect(self.loc("#home-how-modal")).to_be_visible()
+                elif label == "yendle":
+                    expect(self.loc("#home-how-modal")).to_be_hidden()
                 if label == 'portada oscura':
                     self.loc('#theme').click()
                 self.p.add_script_tag(path=axe)

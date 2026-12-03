@@ -25,8 +25,10 @@ export function mountGuess({id,title,items,limit,manualHints,showCue,hints,revea
     target = dailyItem(items,dayNumber(day));
     if (practice) {
       const previous = lookup(items,read(key,null)?.target);
-      const pool = items.filter(item=>item !== target && item !== previous);
-      target = lookup(items,saved?.target) ?? pool[Math.floor(Math.random()*pool.length)];
+      const resumed = lookup(items,saved?.target);
+      const daily = target;
+      const pool = items.filter(item=>item !== daily && item !== previous);
+      target = resumed && resumed !== daily ? resumed : pool[Math.floor(Math.random()*pool.length)];
     }
     state = restore(items,target,saved,limit);
     write(key,state);
@@ -92,6 +94,9 @@ export function mountGuess({id,title,items,limit,manualHints,showCue,hints,revea
     const grid=state.attempts.map(a=>a===target.name?'🟩':'⬜').join('');
     shareResult([title+' · '+label+' · '+(won?state.attempts.length:'X')+'/'+limit,grid,location.origin+location.pathname].join('\n'),byId('status'));
   };
-  onDayChange(()=>{if(!practice) enter(false);});
+  onDayChange(nextDay=>{
+    if (!practice) enter(false);
+    else if (target === dailyItem(items,dayNumber(nextDay))) enter(true,true);
+  });
   enter(new URLSearchParams(location.search).get('modo')==='practica');
 }

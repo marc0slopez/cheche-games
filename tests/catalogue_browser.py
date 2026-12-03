@@ -7,7 +7,7 @@ from browser_support import BrowserGame
 class Catalogue(BrowserGame):
     def test_entries_and_bookmarks(self):
         games = {
-            "siluetas": "argentle", "conexiones": "conexiones",
+            "rutas": "yendle", "siluetas": "argentle", "conexiones": "conexiones",
             "bandera": "banderale", "historia": "historiarg",
             "departamentos": "localidarg", "provincia": "provinciale",
             "cine": "cinearg", "trivia": "trivia", "angulo": "angulito",
@@ -28,7 +28,7 @@ class Catalogue(BrowserGame):
         self.check_large_text()
         destinations = cards.evaluate_all("(cards) => cards.map(card => card.href)")
         self.assertEqual(len(set(destinations)), 13)
-        self.assertIn("https://marc0slopez.github.io/YENDLE/web/", destinations)
+        self.assertTrue(all(link.startswith(self.url + "games/") for link in destinations))
         for previous, slug in games.items():
             with self.subTest(slug=slug):
                 target = self.url + f"games/{slug}/"

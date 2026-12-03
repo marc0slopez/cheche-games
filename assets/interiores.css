@@ -1,0 +1,193 @@
+/* Colores de tinta y encuadres seleccionados para cada estampa. */
+body[data-estampa="argentle"] { --escena: url("estampas/cordillera.webp"); --tinta: #163747; --filo: #b3d7dd; --foco: 62%; }
+body[data-estampa="conexiones"] { --escena: url("estampas/mate.webp"); --tinta: #313f2f; --filo: #d9d789; --foco: 45%; }
+body[data-estampa="banderale"] { --escena: url("estampas/ceibo.webp"); --tinta: #5b2728; --filo: #ffad86; --foco: 51%; }
+body[data-estampa="historiarg"] { --escena: url("estampas/gauchos.webp"); --tinta: #3d332e; --filo: #e5be87; --foco: 53%; }
+body[data-estampa="cinearg"] { --escena: url("estampas/tango.webp"); --tinta: #522229; --filo: #ffb18f; --foco: 47%; }
+body[data-estampa="localidarg"] { --escena: url("estampas/ciudad.webp"); --tinta: #223e49; --filo: #b1d3cd; --foco: 58%; }
+body[data-estampa="grilla"] { --escena: url("estampas/telar.webp"); --tinta: #44324d; --filo: #f4c09f; --foco: 61%; }
+body[data-estampa="geoarg"] { --escena: url("estampas/quebrada.webp"); --tinta: #363748; --filo: #e8c399; --foco: 52%; }
+body[data-estampa="provinciale"] { --escena: url("estampas/guitarras.webp"); --tinta: #48352c; --filo: #f4c779; --foco: 45%; }
+body[data-estampa="dibujarg"] { --escena: url("estampas/jacaranda.webp"); --tinta: #393550; --filo: #ded1fa; --foco: 50%; }
+body[data-estampa="trivia"] { --escena: url("estampas/tribuna.webp"); --tinta: #233b4a; --filo: #a3daef; --foco: 46%; }
+body[data-estampa="angulito"] { --escena: url("estampas/empanadas.webp"); --tinta: #4a342e; --filo: #ffd181; --foco: 50%; }
+
+/*
+ * Una estampa es la cubierta de la partida; los formularios y los datos
+ * cartográficos se apoyan siempre sobre superficies opacas.
+ */
+html body[data-estampa] .lamina-juego {
+  display: grid;
+  grid-template-columns: minmax(0, 56fr) minmax(0, 44fr);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid var(--tinta);
+  border-radius: 6px;
+  width: 100%;
+  margin: 0 0 12px;
+  padding: 0;
+  min-height: clamp(148px,15vw,202px);
+  color: #fff9ea;
+  background-color: var(--tinta);
+  text-align: left;
+}
+.lamina-estampa {
+  position: absolute;
+  inset: 0 0 0 auto;
+  display:block;
+  width: 51%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center var(--foco);
+  z-index: -2;
+}
+.lamina-tinta {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(16px,3vw,35px);
+  grid-column:1;
+}
+.lamina-juego::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(110deg,var(--tinta) 2%,color-mix(in srgb,var(--tinta) 94%,var(--filo)) 68%);
+  clip-path:polygon(0 0,57% 0,49% 100%,0 100%);
+}
+.lamina-juego::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:var(--filo);
+  clip-path:polygon(56.5% 0,57.2% 0,49.2% 100%,48.5% 100%);
+}
+html body[data-estampa] main .lamina-juego h1 {
+  white-space:normal;
+  font:800 clamp(2.8rem,6.2vw,5.7rem)/.88 var(--cheche-display);
+  letter-spacing:-.025em;
+  text-wrap:balance;
+  color:#fff9ea;
+  margin:0;
+  padding:0;
+  text-shadow:none;
+}
+html body[data-estampa] main .lamina-juego p {
+  margin:10px 0 0;
+  padding:0;
+  line-height:1.29;
+  font-family:var(--cheche-sans);
+  font-size:clamp(.84rem,1.4vw,1.02rem);
+  font-weight:400;
+  max-width:36ch;
+  color:#fff9ea;
+  text-align:left;
+}
+.lamina-juego.corte-horizonte::before {clip-path:polygon(0 0,50% 0,56% 52%,49% 100%,0 100%)}
+.lamina-juego.corte-horizonte::after {clip-path:polygon(49.4% 0,50.2% 0,56.2% 52%,49.2% 100%,48.4% 100%,55.4% 52%)}
+.corte-horizonte .lamina-tinta{padding-right:15%}
+.lamina-juego.corte-pelicula .lamina-estampa {border-block:8px dashed var(--tinta);background:var(--filo)}
+.lamina-juego.corte-postal::before {clip-path:polygon(0 0,52% 0,52% 12%,53% 14%,52% 16%,52% 28%,53% 30%,52% 32%,52% 44%,53% 46%,52% 48%,52% 60%,53% 62%,52% 64%,52% 76%,53% 78%,52% 80%,52% 92%,53% 94%,52% 96%,52% 100%,0 100%)}
+.lamina-juego.corte-postal::after {display:none}
+.lamina-juego.corte-telar::before {clip-path:polygon(0 0,53% 0,53% 20%,52% 20%,52% 40%,51% 40%,51% 60%,50% 60%,50% 80%,49% 80%,49% 100%,0 100%)}
+.lamina-juego.corte-telar::after {display:none}
+.lamina-juego.corte-estandarte::before {clip-path:polygon(0 0,51% 0,56% 50%,51% 100%,0 100%)}
+.lamina-juego.corte-estandarte::after {clip-path:polygon(50.5% 0,51.2% 0,56.2% 50%,51.2% 100%,50.5% 100%,55.5% 50%)}
+/* El modo de edición queda por fuera del póster para conservar su contraste. */
+body[data-estampa] .hero:has(.lamina-juego) {display:block; padding:12px 0 0;margin:0 0 16px;border:0}
+body[data-estampa] .hero .edition-control {display:flex;flex-direction:row;justify-content:space-between;align-items:center}
+body[data-estampa] .heading:has(.lamina-juego) {display:block;padding:0;text-align:left}
+body[data-estampa] .game-tools,body[data-estampa] .modebar{margin-top:8px}
+body[data-estampa] .heading .modes{justify-content:flex-start}
+body[data-estampa] .lamina-juego + nav {margin-top:6px}
+
+/* El motivo acompaña a la mecánica dentro del tablero, sin intervenir las pistas. */
+body[data-estampa] .map-frame {background:linear-gradient(90deg,#142d40eb,#142d40d6),var(--escena) center var(--foco)/cover}
+body[data-estampa] .word-tray {background:linear-gradient(90deg,#1d342be4,#1b302ae7),var(--escena) center var(--foco)/cover}
+body[data-estampa] .flag-stage {background:linear-gradient(110deg,#302629e8,#302629bc),var(--escena) center var(--foco)/cover}
+body[data-estampa] .archive {background:linear-gradient(90deg,#332d28cf,#332d28e6),var(--escena) center var(--foco)/cover}
+body[data-estampa] .symbols {background:linear-gradient(#391f27b8,#391f27c9),var(--escena) center var(--foco)/cover}
+body[data-estampa] .quiz-stage {background:linear-gradient(110deg,#122d40fa 0%,#173245f0 65%,#173245d9),var(--escena) center var(--foco)/cover}
+body[data-estampa] .drawing-frame {background:var(--escena) center var(--foco)/cover}
+body[data-estampa] .drawing-frame :is(.ruler-x,.ruler-y){background-color:#fffcf2d9}
+body[data-estampa] .protractor {background:linear-gradient(115deg,#282e33e0,#252b30d9),var(--escena) center var(--foco)/cover}
+body[data-estampa] .atlas-map {background-image:linear-gradient(#e9efe1d9,#e9efe1e6),var(--escena);background-size:cover;background-position:center}
+body[data-estampa] .matrix .axis-corner {background:linear-gradient(#34233acc,#34233ad9),var(--escena) center var(--foco)/cover}
+body[data-estampa] .province-card {background-image:linear-gradient(90deg,#ffdfa8 0%,#ffdfa8 51%,#ffdfa8d6 72%,#ffdfa8a8),var(--escena);background-size:cover;background-position:center}
+body[data-estampa="provinciale"] .province-card {background-image:linear-gradient(90deg,#ffd0b1 0%,#ffd0b1 51%,#ffd0b1d6 72%,#ffd0b1a8),var(--escena)}
+@media (max-width:620px) {
+  html body[data-estampa] .lamina-juego{min-height:94px;grid-template-columns:minmax(0,65fr) minmax(0,35fr);margin-bottom:8px}
+  html body[data-estampa] main .lamina-juego h1{font-size:clamp(1.95rem,8.5vw,3.5rem);line-height:.95;text-wrap:initial}
+  html body[data-estampa] main .lamina-juego p{font-size:.79rem;line-height:1.22;margin-top:4px}
+  .lamina-estampa{width:38%}
+  .lamina-tinta,.corte-horizonte .lamina-tinta{padding:10px 11px}
+  .lamina-juego:is(.corte-horizonte,.corte-papel,.corte-pelicula,.corte-estandarte,.corte-telar,.corte-postal)::before{clip-path:polygon(0 0,67% 0,62% 100%,0 100%)}
+  .lamina-juego:is(.corte-horizonte,.corte-papel,.corte-pelicula,.corte-estandarte,.corte-telar,.corte-postal)::after{display:block;clip-path:polygon(66.3% 0,67.2% 0,62.2% 100%,61.3% 100%)}
+  body[data-estampa] .hero:has(.lamina-juego){padding-top:8px;margin-bottom:10px}
+  body[data-estampa] .hero .edition-control{margin-top:0}
+}
+body[data-estampa="provinciale"] .clue {
+  border-left:0;
+  padding-left:calc(.85rem + 10px);
+  background:linear-gradient(90deg,transparent 10px,#ffebdf 10px),var(--escena) left center / 130px auto;
+}
+@media(max-width:620px) {
+  body[data-estampa] .edition-control .tabs {flex-shrink:0}
+  body[data-estampa] .edition-control .tabs button {white-space:nowrap}
+  body[data-estampa="conexiones"] .word-tray {padding-inline:6px}
+  body[data-estampa="conexiones"] #board {gap:4px}
+  body[data-estampa="conexiones"] .tile {
+    padding-inline:1px;
+    hyphens:manual;
+    overflow-wrap:anywhere;
+    letter-spacing:-.015em;
+    font-size:clamp(.76rem,3.3vw,.91rem);
+  }
+}
+/* La hoja de juego ocupa el centro de un mural continuo al desplazarse. */
+@media(min-width:1050px) {
+  body[data-estampa] {--hoja:58rem; isolation:isolate}
+  body[data-estampa="conexiones"] {--hoja:790px}
+  body[data-estampa="banderale"], body[data-estampa="historiarg"] {--hoja:840px}
+  body[data-estampa="geoarg"],body[data-estampa="grilla"],body[data-estampa="provinciale"] {--hoja:48rem}
+  body[data-estampa="dibujarg"],body[data-estampa="angulito"] {--hoja:1030px}
+  body[data-estampa]::before,body[data-estampa]::after {
+    content:"";
+    position:fixed;
+    top:0;
+    bottom:0;
+    width:max(0px,calc((100vw - var(--hoja))/2 - 12px));
+    pointer-events:none;
+    z-index:-1;
+    background-size:100% 100%,100% 100%,auto max(100%,860px);
+    background-repeat:no-repeat;
+  }
+  body[data-estampa]::before {
+    left:0;
+    background-image:linear-gradient(90deg,transparent 45%,#faf6eb66 69%,#faf6eb 100%),linear-gradient(#faf6eb29,#faf6eb45),var(--escena);
+    background-position:center,center,21% center;
+  }
+  body[data-estampa]::after {
+    right:0;
+    background-image:linear-gradient(270deg,transparent 45%,#faf6eb66 69%,#faf6eb 100%),linear-gradient(#faf6eb29,#faf6eb45),var(--escena);
+    background-position:center,center,83% center;
+  }
+}
+@media(max-width:340px) {
+  body[data-estampa="conexiones"] main {padding-inline:5px}
+  body[data-estampa="conexiones"] .word-tray {padding-inline:4px}
+  body[data-estampa="conexiones"] #board {gap:3px}
+}
+
+@media(max-width:420px) {
+  body[data-estampa="conexiones"] #board .tile.long-word {
+    font-family:var(--cheche-display);
+    font-weight:800;
+    font-size:clamp(.78rem,3.65vw,.93rem);
+  }
+}

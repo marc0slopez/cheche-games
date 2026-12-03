@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YENDLE · Cheche Games</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="../../assets/arcade.css">
+  <link rel="stylesheet" href="cheche.css">
+</head>
+
+<body class="yendle-home">
+  <header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
+
+
+  <main class="home-shell">
+    <section class="intro" aria-labelledby="title">
+      <div class="sprite-field" id="sprite-field" aria-hidden="true"></div>
+
+      <button id="home-help-btn" class="help-button" type="button" aria-label="Cómo jugar">Cómo jugar</button>
+      <div class="cover-art" aria-hidden="true"></div>
+      <div class="hero-copy">
+
+        <h1 id="title" class="brand">YENDLE <span id="home-region-label">x CABA</span></h1>
+        <p class="copy">Conectá la salida y la llegada por la ruta más corta. Elegí tu mapa para jugar la ruta de hoy.</p>
+      </div>
+
+      <div class="home-bottom">
+        <div class="home-play" aria-label="Elegir mapa y jugar">
+          <div class="map-options" role="group" aria-label="Elegir mapa">
+            <button class="map-option is-active" type="button" data-pack="caba-barrios"><span>CABA</span><small>48 barrios</small></button>
+            <button class="map-option" type="button" data-pack="gba-partidos"><span>GBA</span><small>34 partidos</small></button>
+          </div>
+          <button id="daily-route-btn" class="daily-option" type="button">
+            <span><strong>Jugar</strong><span id="daily-copy">Ruta Diaria para CABA</span></span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+        <footer>YENDLE · Desarrollado por Marcos</footer>
+      </div>
+    </section>
+  </main>
+
+  <div id="home-how-modal" class="how-modal" hidden>
+    <div class="how-card" role="dialog" aria-modal="true" aria-labelledby="home-how-title">
+      <button id="home-how-close" class="how-close" type="button" aria-label="Cerrar instrucciones">x</button>
+      <p class="how-kicker">Cómo jugar</p>
+      <h2 id="home-how-title">YENDLE es ir yendo</h2>
+      <p>Te damos una salida y una llegada. Tu objetivo es completar la ruta más corta usando solo lugares vecinos.</p>
+      <ol class="how-steps">
+        <li><strong>1. Mirá el origen y el destino</strong>La ruta empieza en el lugar rosa y termina en el celeste.</li>
+        <li><strong>2. Encontrá los lugares intermedios</strong>Podés ingresarlos en cualquier orden. Cada tramo del camino une dos barrios o partidos vecinos.</li>
+        <li><strong>3. Completá la ruta mínima</strong>Tenés tres ayudas en total, compartidas entre pistas escritas y siluetas. Si te rendís, se revela el camino.</li>
+      </ol>
+      <button id="home-how-start" class="how-primary" type="button">Jugar</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/home.js"></script>
+</body>
+
+</html>

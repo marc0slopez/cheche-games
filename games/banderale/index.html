@@ -1,9 +1,13 @@
 <!doctype html>
 <html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Banderale · Cheche Games</title><link rel="stylesheet" href="../challenge.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../../assets/arcade.css">
+<link rel="stylesheet" href="../../assets/interiores.css">
 </head>
-<body class="game-banderale"><header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
-<main><h1>Banderale</h1><p class="intro">Reconocé una bandera argentina a medida que se descubre.</p>
+<body data-estampa="banderale" class="game-banderale"><header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
+<main><div class="lamina-juego corte-estandarte">
+  <img class="lamina-estampa" src="../../assets/estampas/ceibo.webp" width="718" height="960" alt="" decoding="async" fetchpriority="high">
+  <div class="lamina-tinta"><h1>Banderale</h1><p>Reconocé una bandera argentina a medida que se descubre.</p></div>
+</div>
 <nav aria-label="Modo"><button id="daily">Diario</button><button id="practice">Práctica</button><span id="date"></span></nav>
 <details><summary>Cómo jugar</summary><p>Hay 23 banderas provinciales y la de CABA. Empezás con una parte visible. Cada intento distinto revela otra parte e indica distancia aproximada, rumbo y cercanía entre jurisdicciones. Tenés seis intentos. La práctica no modifica tu diario.</p></details>
 <section class="panel"><div class="flag-stage"><div class="flag-hoist"><div id="flag" role="img" aria-label="Bandera parcialmente cubierta"><img alt="" id="picture"><div id="cover" aria-hidden="true"></div></div>
