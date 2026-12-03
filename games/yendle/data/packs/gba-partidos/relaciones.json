@@ -1,0 +1,194 @@
+{
+  "almirante_brown": [
+    "esteban_echeverria",
+    "florencio_varela",
+    "lomas_de_zamora",
+    "presidente_peron",
+    "quilmes"
+  ],
+  "avellaneda": [
+    "lanus",
+    "quilmes"
+  ],
+  "berazategui": [
+    "florencio_varela"
+  ],
+  "berisso": [
+    "ensenada",
+    "la_plata"
+  ],
+  "canuelas": [
+    "ezeiza",
+    "marcos_paz",
+    "san_vicente"
+  ],
+  "ensenada": [
+    "berisso",
+    "la_plata"
+  ],
+  "escobar": [
+    "malvinas_argentinas",
+    "pilar",
+    "tigre"
+  ],
+  "esteban_echeverria": [
+    "almirante_brown",
+    "ezeiza",
+    "lomas_de_zamora",
+    "presidente_peron"
+  ],
+  "ezeiza": [
+    "canuelas",
+    "esteban_echeverria",
+    "la_matanza"
+  ],
+  "florencio_varela": [
+    "almirante_brown",
+    "berazategui",
+    "presidente_peron",
+    "quilmes",
+    "san_vicente"
+  ],
+  "general_rodriguez": [
+    "marcos_paz",
+    "moreno",
+    "pilar"
+  ],
+  "hurlingham": [
+    "ituzaingo",
+    "moron",
+    "san_miguel",
+    "tres_de_febrero"
+  ],
+  "ituzaingo": [
+    "hurlingham",
+    "merlo",
+    "moreno",
+    "moron"
+  ],
+  "jose_c_paz": [
+    "malvinas_argentinas",
+    "moreno",
+    "pilar",
+    "san_miguel"
+  ],
+  "la_matanza": [
+    "ezeiza",
+    "lomas_de_zamora",
+    "marcos_paz",
+    "merlo",
+    "moron",
+    "tres_de_febrero"
+  ],
+  "la_plata": [
+    "berisso",
+    "ensenada",
+    "san_vicente"
+  ],
+  "lanus": [
+    "avellaneda",
+    "lomas_de_zamora",
+    "quilmes"
+  ],
+  "lomas_de_zamora": [
+    "almirante_brown",
+    "esteban_echeverria",
+    "la_matanza",
+    "lanus",
+    "quilmes"
+  ],
+  "malvinas_argentinas": [
+    "escobar",
+    "jose_c_paz",
+    "pilar",
+    "san_miguel",
+    "tigre"
+  ],
+  "marcos_paz": [
+    "canuelas",
+    "general_rodriguez",
+    "la_matanza",
+    "merlo"
+  ],
+  "merlo": [
+    "ituzaingo",
+    "la_matanza",
+    "marcos_paz",
+    "moreno"
+  ],
+  "moreno": [
+    "general_rodriguez",
+    "ituzaingo",
+    "jose_c_paz",
+    "merlo",
+    "pilar",
+    "san_miguel"
+  ],
+  "moron": [
+    "hurlingham",
+    "ituzaingo",
+    "la_matanza"
+  ],
+  "pilar": [
+    "escobar",
+    "general_rodriguez",
+    "jose_c_paz",
+    "malvinas_argentinas",
+    "moreno"
+  ],
+  "presidente_peron": [
+    "almirante_brown",
+    "esteban_echeverria",
+    "florencio_varela",
+    "san_vicente"
+  ],
+  "quilmes": [
+    "almirante_brown",
+    "avellaneda",
+    "florencio_varela",
+    "lanus",
+    "lomas_de_zamora"
+  ],
+  "san_fernando": [
+    "san_isidro",
+    "tigre"
+  ],
+  "san_isidro": [
+    "san_fernando",
+    "san_martin",
+    "vicente_lopez"
+  ],
+  "san_martin": [
+    "san_isidro",
+    "san_miguel",
+    "tres_de_febrero",
+    "vicente_lopez"
+  ],
+  "san_miguel": [
+    "hurlingham",
+    "jose_c_paz",
+    "malvinas_argentinas",
+    "moreno",
+    "san_martin"
+  ],
+  "san_vicente": [
+    "canuelas",
+    "florencio_varela",
+    "la_plata",
+    "presidente_peron"
+  ],
+  "tigre": [
+    "escobar",
+    "malvinas_argentinas",
+    "san_fernando"
+  ],
+  "tres_de_febrero": [
+    "hurlingham",
+    "la_matanza",
+    "san_martin"
+  ],
+  "vicente_lopez": [
+    "san_isidro",
+    "san_martin"
+  ]
+}

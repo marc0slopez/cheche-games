@@ -13,3 +13,7 @@ https://simplemaps.com/gis/country/ar
 https://creativecommons.org/licenses/by/4.0/
 Fuentes locales: Barlow Condensed y DM Sans (SIL Open Font License 1.1).
 Las licencias completas están en assets/fonts/.
+
+Estampas de interiores: ilustraciones suministradas por Marcos para Cheche Games. Copias WebP locales, reencuadradas por la interfaz según el dispositivo.
+
+YENDLE: juego original desarrollado por Marcos. Mapas y fuentes documentados en games/yendle/README.md.

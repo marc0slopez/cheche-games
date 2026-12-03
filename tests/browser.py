@@ -9,7 +9,7 @@ class Acceptance(BrowserGame):
     def test_portal_and_legacy_links(self):
         self.p.goto(self.url)
         yendle = self.p.get_by_role("link", name="YENDLE", exact=False)
-        expect(yendle).to_have_attribute("href", "https://marc0slopez.github.io/YENDLE/web/")
+        expect(yendle).to_have_attribute("href", "games/yendle/")
         for slug, old in [("argentle", "siluetas"), ("conexiones", "conexiones")]:
             self.p.get_by_role("link", name=slug, exact=False).click()
             self.p.wait_for_url(f"**/games/{slug}/")

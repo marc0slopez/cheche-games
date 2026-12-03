@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YENDLE · Ruta diaria · Cheche Games</title>
+  <link rel="stylesheet" href="route.css">
+  <link rel="stylesheet" href="../../assets/arcade.css">
+  <link rel="stylesheet" href="cheche.css">
+</head>
+
+<body class="yendle-route">
+  <header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
+  <div class="main-split">
+    <div id="map-container">
+      <div id="mapa"></div>
+    </div>
+
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <div class="catalog-map-art" aria-hidden="true"></div>
+        <div class="brand-row">
+          <div class="header-actions">
+            <a class="brand" href="index.html">YENDLE <span id="brand-region">x CABA</span></a>
+            <button id="stats-btn" class="icon-btn stats-icon-btn" type="button" aria-label="Ver estad&iacute;sticas" title="Estad&iacute;sticas">
+              <span class="stats-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+            </button>
+            <button id="instructions-btn" class="icon-btn help-icon-btn" type="button" aria-label="Ver instrucciones" title="C&oacute;mo jugar">?</button>
+          </div>
+        </div>
+        <div class="route-info" aria-live="polite">
+          <span class="route-node start-node" id="info-partida">...</span>
+          <span aria-hidden="true">→</span>
+          <span class="route-node end-node" id="info-llegada">...</span>
+        </div>
+        <div id="progress-counter">0 / ? barrios</div>
+        <div id="mode-badge" class="mode-badge">Ruta diaria</div>
+      </header>
+
+      <section class="sidebar-content">
+        <div>
+          <form id="guess-form" class="input-group">
+            <input id="guess-input" aria-label="Ingresá un barrio o partido" type="text" placeholder="Barrio..." autocomplete="off" />
+            <button type="submit" id="guess-btn">Adivinar</button>
+          </form>
+          <div id="status" aria-live="polite"></div>
+        </div>
+
+        <div id="endgame-panel" class="endgame-panel" hidden aria-live="polite">
+          <div class="endgame-kicker">Partida finalizada</div>
+          <h2 id="endgame-title">Ruta completada</h2>
+          <p id="endgame-message">Elegí cómo querés seguir jugando.</p>
+          <div class="endgame-actions">
+            <button id="share-result-btn" class="endgame-action endgame-share" type="button">Compartir</button>
+            <a class="endgame-action endgame-secondary" href="index.html">Inicio</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="history-label">Intentos anteriores</div>
+          <div id="guesses-history"></div>
+        </div>
+
+      </section>
+
+      <footer class="sidebar-footer">
+        <div class="row-tools">
+          <button id="silhouette-btn" class="tool-btn" type="button">Ver Silueta</button>
+          <button id="sound-toggle-btn" class="tool-btn" type="button" aria-pressed="false">Sonido off</button>
+        </div>
+        <div class="row-tools">
+          <button id="hint-btn" class="tool-btn" type="button">Pista</button>
+          <button id="reset-btn" class="tool-btn" type="button">Pistas usadas</button>
+        </div>
+        <button id="giveup-btn" class="tool-btn" type="button">Rendirse</button>
+      </footer>
+    </aside>
+  </div>
+
+  <div id="tutorial-modal" class="tutorial-modal" hidden>
+    <div class="tutorial-card" role="dialog" aria-modal="true" aria-labelledby="tutorial-title">
+      <button id="tutorial-close-x-btn" class="tutorial-close-x" type="button" aria-label="Cerrar instrucciones">x</button>
+      <p class="tutorial-kicker">Instrucciones</p>
+      <h2 id="tutorial-title">C&oacute;mo jugar YENDLE</h2>
+      <p class="tutorial-lead">La idea es ir yendo desde la salida hasta la llegada usando solo barrios o partidos vecinos.</p>
+      <ol>
+        <li>Mir&aacute; el lugar rosa de salida y el celeste de llegada.</li>
+        <li>Escribí los lugares intermedios de la ruta más corta en cualquier orden.</li>
+        <li>Si una respuesta es correcta, queda marcada en el mapa.</li>
+        <li>Tenés tres ayudas en total. Las pistas escritas y las siluetas usan el mismo contador.</li>
+      </ol>
+      <button id="tutorial-close-btn" class="endgame-action" type="button">Entendido</button>
+    </div>
+  </div>
+
+  <div id="stats-modal" class="stats-modal" hidden>
+    <section class="pro-stats stats-card" role="dialog" aria-modal="true" aria-labelledby="stats-modal-title">
+      <button id="stats-close-btn" class="stats-close-x" type="button" aria-label="Cerrar estad&iacute;sticas">x</button>
+      <div class="section-title" id="stats-modal-title">Estad&iacute;sticas</div>
+      <div class="stats-grid">
+        <div><span id="stat-played">0</span><small>Jugadas</small></div>
+        <div><span id="stat-wins">0</span><small>Ganadas</small></div>
+        <div><span id="stat-streak">0 / 0</span><small>Racha</small></div>
+        <div><span id="stat-average">-</span><small>Promedio</small></div>
+      </div>
+      <div class="ranking-title">Ranking local</div>
+      <ol id="local-ranking" class="local-ranking"></ol>
+    </section>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

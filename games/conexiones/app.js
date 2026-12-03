@@ -52,6 +52,7 @@ function render() {
   if (!end) for (const word of state.order.filter(word => !removed.has(word))) {
     const button = document.createElement('button');
     button.className = 'tile';
+    button.classList.toggle('long-word', word.split(/\s+/).some(part => part.length >= 12));
     button.textContent = word;
     button.onclick = () => {
       if (selected.has(word)) selected.delete(word);

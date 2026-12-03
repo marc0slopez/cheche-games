@@ -1,6 +1,5 @@
-const yendle = 'https://marc0slopez.github.io/YENDLE/web/';
 const games = [
-  ['rutas', 'YENDLE', 'Uní barrios o partidos vecinos por la ruta más corta.', yendle],
+  ['rutas', 'YENDLE', 'Uní barrios o partidos vecinos por la ruta más corta.', 'yendle'],
   ['siluetas', 'Argentle', 'Reconocé una jurisdicción argentina por su silueta.', 'argentle'],
   ['departamentos', 'LocalidARG', 'Descubrí una ciudad argentina con pistas progresivas.', 'localidarg'],
   ['provincia', 'Provinciale', 'Poné a prueba lo que sabés de las provincias.', 'provinciale'],
@@ -15,7 +14,7 @@ const games = [
   ['dibujo', 'DibujARG', 'Dibujá un contorno de memoria y comparalo con el real.', 'dibujarg']
 ];
 
-const destination = game => game[3] === yendle ? yendle : 'games/' + game[3] + '/';
+const destination = game => 'games/' + game[3] + '/';
 const previous = new URLSearchParams(location.search).get('g');
 const requested = previous && games.find(game => game[0] === previous);
 

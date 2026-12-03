@@ -1,8 +1,12 @@
 <!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HistoriARG · Cheche Games</title><link rel="stylesheet" href="../challenge.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../../assets/arcade.css">
+<link rel="stylesheet" href="../../assets/interiores.css">
 </head>
-<body class="game-historiarg"><header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
-<main><h1>HistoriARG</h1><p class="intro">Ordená seis hechos argentinos del más antiguo al más reciente.</p>
+<body data-estampa="historiarg" class="game-historiarg"><header class="arcade-nav"><div class="arcade-nav-inner"><a class="arcade-brand" href="../../"><img src="../../assets/wordmark.svg" width="24" height="24" alt="">Cheche Games</a><a class="arcade-return" href="../../">Volver al catálogo</a></div></header>
+<main><div class="lamina-juego corte-papel">
+  <img class="lamina-estampa" src="../../assets/estampas/gauchos.webp" width="718" height="960" alt="" decoding="async" fetchpriority="high">
+  <div class="lamina-tinta"><h1>HistoriARG</h1><p>Ordená seis hechos argentinos del más antiguo al más reciente.</p></div>
+</div>
 <nav aria-label="Modo"><button id="daily">Diario</button><button id="practice">Práctica</button><span id="date"></span></nav>
 <details><summary>Cómo jugar</summary><p>Usá las flechas de cada tarjeta para subirla o bajarla. Cuando estés conforme, confirmá el orden una sola vez. Sumás un punto por cada posición exacta y después podés consultar las fechas y las fuentes.</p></details>
 <section class="panel"><div class="archive"><p class="boundary">Más antiguo</p><ol id="timeline" aria-label="Hechos en orden cronológico"></ol><p class="boundary">Más reciente</p></div>
